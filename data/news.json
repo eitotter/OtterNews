@@ -1,7 +1,222 @@
 {
-  "last_updated": "2026-11-28T04:28:43.424653",
-  "date": "2026-11-28",
+  "last_updated": "2026-11-29T03:26:40.592497",
+  "date": "2026-11-29",
   "korean": [
+    {
+      "title": "\"내 아이돌 보러 한국방문만 여섯번\"중국 K팝 팬들, \"이제 자국에서 공연 보고 싶다\"[K-EYES] - 스타뉴스",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5YRTJQaFVkNnBfTnVsbnlFRmczMzl3YW50Y0lWeVpYZ0lZZF9jNE9rN3NGRi1QUE5xVmdrUkFVRlZ4aDdYTWpwWUg5cVEyVk1YU0VuNnlFVUJTQ21OM3JjUUJjbVU5M1dNeDNIUHVURWNnOV9a?oc=5",
+      "published": "Wed, 25 Nov 2026 06:50:07 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE5YRTJQaFVkNnBfTnVsbnlFRmczMzl3YW50Y0lWeVpYZ0lZZF9jNE9rN3NGRi1QUE5xVmdrUkFVRlZ4aDdYTWpwWUg5cVEyVk1YU0VuNnlFVUJTQ21OM3JjUUJjbVU5M1dNeDNIUHVURWNnOV9a?oc=5\" target=\"_blank\">\"내 아이돌 보러 한국방문만 여섯번\"중국 K팝 팬들, \"이제 자국에서 공연 보고 싶다\"[K-EYES]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">스타뉴스</font>",
+      "source": "스타뉴스",
+      "fullContent": {
+        "beginner": "중국의 K팝 팬들이 한국에 여섯 번 갔어요. 그들은 아이돌을 보러 갔어요. 이제 자국에서 공연을 보고 싶어요.",
+        "intermediate": "중국의 K팝 팬들은 한국을 여섯 번 방문했다고 밝혔습니다. 그들은 한국에서 좋아하는 아이돌의 공연을 보았다고 합니다. 하지만 이제 그들은 자국에서 공연을 보고 싶다고 말했습니다. 이러한 요구는 K팝의 인기가 높아지면서 생겨났습니다. 팬들은 자국에서 더 많은 공연이 열리기를 희망하고 있습니다.",
+        "advanced": "중국의 K팝 팬들이 한국을 여섯 번 방문한 이유는 그들이 좋아하는 아이돌을 보기 위해서입니다. 그러나 이제 그들은 자국에서도 K팝 공연을 보고 싶다는 의견을 내놓고 있습니다. 이러한 현상은 K팝의 글로벌 인기가 커지면서 발생했습니다. 팬들은 자국에서의 공연이 K팝 아티스트와 팬들 간의 거리를 줄일 것이라고 믿고 있습니다. 따라서 K팝 아티스트들은 해외 공연을 더욱 많이 계획해야 할 필요가 있습니다.",
+        "original": "내 아이돌 보러 한국방문만 여섯번 중국 K팝 팬들, 이제 자국에서 공연 보고 싶다[K-EYES]",
+        "titleTranslation": "「為了看我的偶像，來韓國已經六次」中國K-pop粉絲們，現在想在自己國家看演唱會",
+        "translations": {
+          "beginner": [
+            "中國的K-pop粉絲們來韓國已經六次了。",
+            "他們是為了看偶像而來的。",
+            "現在他們想在自己國家看演唱會。"
+          ],
+          "intermediate": [
+            "中國的K-pop粉絲們表示，他們已經訪問了韓國六次。",
+            "他們在韓國看了自己喜愛的偶像演出。",
+            "但是現在他們表示，希望能在自己國家看到演唱會。",
+            "這種需求是隨著K-pop人氣的上升而產生的。",
+            "粉絲們希望自己的國家能舉辦更多的演出。"
+          ],
+          "advanced": [
+            "中國的K-pop粉絲因為喜愛的偶像而來韓國六次。",
+            "然而，他們現在表示希望在自己國家也能看到K-pop演出。",
+            "這一現象是隨著K-pop的全球人氣增長而出現的。",
+            "粉絲們相信，在自己國家舉辦的演出會縮短偶像與粉絲之間的距離。",
+            "因此，K-pop藝人需要計劃更多的海外演出。",
+            "這樣才能滿足粉絲們的期待和需求。"
+          ]
+        }
+      },
+      "vocabulary": [
+        {
+          "word": "팬",
+          "reading": "paen",
+          "meaning": "粉絲",
+          "example": "나는 K팝 팬이에요.",
+          "exampleTranslation": "我是一名K-pop粉絲。",
+          "level": "2"
+        },
+        {
+          "word": "방문",
+          "reading": "bangmun",
+          "meaning": "訪問",
+          "example": "한국을 방문하고 싶어요.",
+          "exampleTranslation": "我想訪問韓國。",
+          "level": "2"
+        },
+        {
+          "word": "공연",
+          "reading": "gongyeon",
+          "meaning": "演出",
+          "example": "그들의 공연이 기대돼요.",
+          "exampleTranslation": "我期待他們的演出。",
+          "level": "3"
+        },
+        {
+          "word": "아이돌",
+          "reading": "aidol",
+          "meaning": "偶像",
+          "example": "내 아이돌은 BTS예요.",
+          "exampleTranslation": "我的偶像是BTS。",
+          "level": "2"
+        },
+        {
+          "word": "이제",
+          "reading": "ije",
+          "meaning": "現在",
+          "example": "이제 가야 해요.",
+          "exampleTranslation": "我現在必須走了。",
+          "level": "1"
+        },
+        {
+          "word": "보고 싶다",
+          "reading": "bogo sipda",
+          "meaning": "想看",
+          "example": "그 영화를 보고 싶어요.",
+          "exampleTranslation": "我想看那部電影。",
+          "level": "2"
+        },
+        {
+          "word": "국가",
+          "reading": "gukga",
+          "meaning": "國家",
+          "example": "내 국가는 중국이에요.",
+          "exampleTranslation": "我的國家是中國。",
+          "level": "2"
+        },
+        {
+          "word": "생기다",
+          "reading": "saenggida",
+          "meaning": "產生",
+          "example": "이 문제가 생겼어요.",
+          "exampleTranslation": "這個問題產生了。",
+          "level": "3"
+        },
+        {
+          "word": "요구",
+          "reading": "yogu",
+          "meaning": "要求",
+          "example": "팬들의 요구를 들어야 해요.",
+          "exampleTranslation": "我們需要滿足粉絲的要求。",
+          "level": "4"
+        },
+        {
+          "word": "계획하다",
+          "reading": "gyehoekhada",
+          "meaning": "計劃",
+          "example": "내년 여행을 계획하고 있어요.",
+          "exampleTranslation": "我在計劃明年的旅行。",
+          "level": "3"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "Verb + 고 싶다",
+          "explanation": "表示想要做某事。",
+          "example": "나는 한국어를 배우고 싶다.",
+          "exampleTranslation": "我想學習韓文。",
+          "level": "2"
+        },
+        {
+          "pattern": "Noun + 이다/가 아니다",
+          "explanation": "用於斷定名詞的身份或狀態。",
+          "example": "그는 학생이다.",
+          "exampleTranslation": "他是學生。",
+          "level": "1"
+        },
+        {
+          "pattern": "Verb + (으)면",
+          "explanation": "表示條件，若…則…。",
+          "example": "비가 오면 집에 있을 거예요.",
+          "exampleTranslation": "如果下雨，我會待在家裡。",
+          "level": "3"
+        },
+        {
+          "pattern": "Noun + 때문에",
+          "explanation": "表示原因或理由。",
+          "example": "늦게 일어났기 때문에 지각했어요.",
+          "exampleTranslation": "因為起晚了，所以遲到了。",
+          "level": "3"
+        },
+        {
+          "pattern": "Verb + (으)러 가다/오다",
+          "explanation": "表示去/來做某事。",
+          "example": "나는 친구를 만나러 간다.",
+          "exampleTranslation": "我去見朋友。",
+          "level": "3"
+        }
+      ],
+      "quiz": [
+        {
+          "type": "choice",
+          "question": "중국의 K팝 팬들은 몇 번 한국을 방문했나요?",
+          "options": [
+            "다섯 번",
+            "여섯 번",
+            "일곱 번",
+            "네 번"
+          ],
+          "correctAnswer": 1,
+          "optionsTranslation": [
+            "五次",
+            "六次",
+            "七次",
+            "四次"
+          ],
+          "explanation": "根據新聞標題，中國的K-pop粉絲們來韓國已經六次。",
+          "translation": "中國的K-pop粉絲們來韓國已經幾次？"
+        },
+        {
+          "type": "choice",
+          "question": "팬들은 이제 무엇을 보고 싶다고 했나요?",
+          "options": [
+            "한국에서 공연",
+            "중국에서 공연",
+            "일본에서 공연",
+            "미국에서 공연"
+          ],
+          "correctAnswer": 1,
+          "optionsTranslation": [
+            "在韓國的演出",
+            "在中國的演出",
+            "在日本的演出",
+            "在美國的演出"
+          ],
+          "explanation": "粉絲們表示希望在自己的國家看到演出。",
+          "translation": "粉絲們現在想看什麼？"
+        },
+        {
+          "type": "choice",
+          "question": "K팝의 인기가 무엇을 증가시켰나요?",
+          "options": [
+            "방문",
+            "공연",
+            "팬",
+            "요구"
+          ],
+          "correctAnswer": 3,
+          "optionsTranslation": [
+            "訪問",
+            "演出",
+            "粉絲",
+            "要求"
+          ],
+          "explanation": "K-pop的流行使得粉絲的要求增加了。",
+          "translation": "K-pop的流行使什麼增加了？"
+        }
+      ],
+      "added_date": "2026-11-29"
+    },
     {
       "title": "리센느 콘서트 직접 연다...쿠팡플레이, K팝으로 찾은 새 영토 [엔터그알] - MTN 머니투데이방송",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5aX1NoOV9fdWhyNmhmWG1WMWdLWngyaFdIZ1F5Y2lla0p0N1Q3ZVVvMkpFLUxpZEVnVmZ1TVA5T0x2ajRONEtPWndHTFVwNk9oN3RqblBRUUh6MnA4Sm5j?oc=5",
@@ -3843,6 +4058,230 @@
   ],
   "japanese": [
     {
+      "title": "偽の音楽フェス情報がネットに 大物アーティストの名並ぶ チケット4万5000円以上 - テレ朝NEWS",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5DalFTdlRWVGxudnpiUGdDeUd3YUg1WXI0UVNCaks2RWFVTHQzU0lYRzhvdE5qQVdBQzFOWHpBNG1jYWJyU3VRcXJnMVZqb3N1WS1yWnU1a2Q1VkpYd2NuV2xaQm5sT2tmYmFfd0ZwaGd0Zw?oc=5",
+      "published": "Sat, 28 Nov 2026 03:56:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE5DalFTdlRWVGxudnpiUGdDeUd3YUg1WXI0UVNCaks2RWFVTHQzU0lYRzhvdE5qQVdBQzFOWHpBNG1jYWJyU3VRcXJnMVZqb3N1WS1yWnU1a2Q1VkpYd2NuV2xaQm5sT2tmYmFfd0ZwaGd0Zw?oc=5\" target=\"_blank\">偽の音楽フェス情報がネットに 大物アーティストの名並ぶ チケット4万5000円以上</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">テレ朝NEWS</font>",
+      "source": "テレ朝NEWS",
+      "fullContent": {
+        "beginner": "ネットに偽の音楽フェス情報があります。大物アーティストの名前が出ています。チケットは高いです。",
+        "intermediate": "最近、インターネット上に偽の音楽フェス情報が流れています。多くの人が有名なアーティストの名前を見ています。しかし、チケットの値段は非常に高いです。4万5000円以上のチケットもあります。",
+        "advanced": "最近、インターネット上で偽の音楽フェス情報が出回っています。大物アーティストの名前が並んでおり、多くのファンがこのフェスを楽しみにしています。しかし、実際にはこのフェスは存在せず、詐欺の可能性があります。チケットは4万5000円以上と非常に高価で、警察は注意を呼びかけています。このような情報に騙されないように気をつけましょう。",
+        "original": "偽の音楽フェス情報がネットに 大物アーティストの名並ぶ チケット4万5000円以上",
+        "titleTranslation": "假音樂節資訊在網路上 大牌藝術家的名字並列 票價超過4萬5000日圓",
+        "translations": {
+          "beginner": [
+            "網路上有假音樂節資訊。",
+            "大牌藝術家的名字出現了。",
+            "票價很高。"
+          ],
+          "intermediate": [
+            "最近，網路上有假音樂節資訊流出。",
+            "許多人看到有名的藝術家的名字。",
+            "但是，票價非常高。",
+            "有些票價超過4萬5000日圓。"
+          ],
+          "advanced": [
+            "最近，網路上出現了偽造的音樂節資訊。",
+            "許多大牌藝術家的名字被列出，吸引了不少粉絲的注意。",
+            "然而，實際上這個音樂節並不存在，可能是詐騙的手法。",
+            "票價高達4萬5000日圓以上，讓人驚訝。",
+            "警方已經發出警告，提醒大家不要受騙。",
+            "面對這樣的假資訊，我們必須保持警覺。",
+            "希望大家能夠謹慎行事，避免損失。"
+          ]
+        }
+      },
+      "vocabulary": [
+        {
+          "word": "音楽フェス",
+          "reading": "ongaku fesu",
+          "meaning": "音樂節",
+          "example": "音楽フェスに行く予定です。",
+          "exampleTranslation": "我打算去音樂節。"
+        },
+        {
+          "word": "偽",
+          "reading": "nise",
+          "meaning": "假，偽造",
+          "example": "これは偽の情報です。",
+          "exampleTranslation": "這是假的資訊。"
+        },
+        {
+          "word": "情報",
+          "reading": "jouhou",
+          "meaning": "資訊",
+          "example": "新しい情報が必要です。",
+          "exampleTranslation": "我需要新的資訊。",
+          "level": "N3"
+        },
+        {
+          "word": "アーティスト",
+          "reading": "aatisuto",
+          "meaning": "藝術家",
+          "example": "彼は有名なアーティストです。",
+          "exampleTranslation": "他是有名的藝術家。"
+        },
+        {
+          "word": "チケット",
+          "reading": "chiketto",
+          "meaning": "票",
+          "example": "チケットを買いました。",
+          "exampleTranslation": "我買了票。"
+        },
+        {
+          "word": "値段",
+          "reading": "nedan",
+          "meaning": "價格",
+          "example": "この商品の値段は高いです。",
+          "exampleTranslation": "這個商品的價格很高。",
+          "level": "N4"
+        },
+        {
+          "word": "存在",
+          "reading": "sonzai",
+          "meaning": "存在",
+          "example": "その店は存在しません。",
+          "exampleTranslation": "那家店不存在。",
+          "level": "N3"
+        },
+        {
+          "word": "詐欺",
+          "reading": "sagi",
+          "meaning": "詐騙",
+          "example": "詐欺に注意してください。",
+          "exampleTranslation": "請注意詐騙。",
+          "level": "N1"
+        },
+        {
+          "word": "警察",
+          "reading": "keisatsu",
+          "meaning": "警察",
+          "example": "警察が調査しています。",
+          "exampleTranslation": "警察正在調查。",
+          "level": "N4"
+        },
+        {
+          "word": "注意",
+          "reading": "chuui",
+          "meaning": "注意",
+          "example": "注意してください。",
+          "exampleTranslation": "請小心。",
+          "level": "N4"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "～があります",
+          "explanation": "用於表達某物的存在。",
+          "example": "ネットに情報があります。",
+          "exampleTranslation": "網路上有資訊。",
+          "level": "N5"
+        },
+        {
+          "pattern": "～は～です",
+          "explanation": "用於表達主題和描述。",
+          "example": "チケットは高いです。",
+          "exampleTranslation": "票價很高。",
+          "level": "N5"
+        },
+        {
+          "pattern": "～が流れています",
+          "explanation": "用於表示某種情況正在進行中。",
+          "example": "情報が流れています。",
+          "exampleTranslation": "資訊正在流傳。",
+          "level": "N5"
+        },
+        {
+          "pattern": "～に気をつける",
+          "explanation": "用於提醒注意某事。",
+          "example": "詐欺に気をつけてください。",
+          "exampleTranslation": "請注意詐騙。",
+          "level": "N3"
+        },
+        {
+          "pattern": "～が必要です",
+          "explanation": "用於表達需要某物。",
+          "example": "新しい情報が必要です。",
+          "exampleTranslation": "我需要新的資訊。",
+          "level": "N4"
+        }
+      ],
+      "quiz": [
+        {
+          "type": "choice",
+          "question": "偽の音楽フェス情報がネットに______。",
+          "options": [
+            "あります",
+            "ありません",
+            "行きます",
+            "見えます"
+          ],
+          "correctAnswer": 0,
+          "optionsTranslation": [
+            "有",
+            "沒有",
+            "去",
+            "看見"
+          ],
+          "explanation": "根據文章，網路上有假音樂節資訊。",
+          "translation": "網路上有假音樂節資訊______。"
+        },
+        {
+          "type": "choice",
+          "question": "チケットは______です。",
+          "options": [
+            "安い",
+            "高い",
+            "安くない",
+            "高くない"
+          ],
+          "correctAnswer": 1,
+          "optionsTranslation": [
+            "便宜",
+            "貴",
+            "不便宜",
+            "不貴"
+          ],
+          "explanation": "根據文章，票價是非常高的。",
+          "translation": "票價______。"
+        },
+        {
+          "type": "choice",
+          "question": "警察は______を呼びかけています。",
+          "options": [
+            "注意",
+            "行動",
+            "情報",
+            "ニュース"
+          ],
+          "correctAnswer": 0,
+          "optionsTranslation": [
+            "注意",
+            "行動",
+            "資訊",
+            "新聞"
+          ],
+          "explanation": "根據文章，警察提醒大家要注意。",
+          "translation": "警察______。"
+        },
+        {
+          "type": "reorder",
+          "question": "請重組以下句子",
+          "words": [
+            "高い",
+            "は",
+            "チケット",
+            "です"
+          ],
+          "correctAnswer": "チケットは高いです。",
+          "explanation": "正確的句子是「チケットは高いです。」",
+          "translation": "正確的句子是「票價很高。」"
+        }
+      ],
+      "added_date": "2026-11-29"
+    },
+    {
       "title": "福山雅治のライブフィルム第2弾とドーム公演がBD/DVD化、稲葉浩志とのコラボパフォーマンスも収録（音楽ナタリー） - Yahoo!ニュース",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1TNzlVNWQxa3FkcUlwbzRzUk1JUHNUZU9nRzktR29LeFltNURXbzhCbUhGaGpCZjdzbUw5T1lIRmVaX1VDRkxoR2V5S0RkM2M3NWZnWTJfZGQzX29fZ2I4N011Z1ZwMW5LOVFpV21qekI1UnJKQi1lbFgwaktNeEE?oc=5",
       "published": "Sat, 28 Nov 2026 03:52:11 GMT",
@@ -7431,245 +7870,6 @@
           "correctAnswer": "選手の素晴らしいプレイ試合。",
           "explanation": "正確的順序是「選手の素晴らしいプレイ試合」。",
           "translation": "請重組以下句子。"
-        }
-      ],
-      "added_date": "2026-11-16"
-    },
-    {
-      "title": "米中露首脳会談で日本は蚊帳の外か 大国の席は欲しいが責務は負えない中国 #エキスパートトピ（高口康太） - エキスパート - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN0hlRWo4eDNvUmhNZnV0b3dFM3dKMHIxbjNmQ1RWbHhJWEZJZ0YxX0F1SlBBZEt2U0gxZ1BEOUJqazZkSDgta2FjRFpKTE80WHJQZE12alNRTE1PTVhtLUwxV1JQb1JEdjlPZEc4b0VmMUEwU0JDRXRIRlJBekI3WGpBdGdnZkxI?oc=5",
-      "published": "Sat, 14 Nov 2026 22:00:50 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN0hlRWo4eDNvUmhNZnV0b3dFM3dKMHIxbjNmQ1RWbHhJWEZJZ0YxX0F1SlBBZEt2U0gxZ1BEOUJqazZkSDgta2FjRFpKTE80WHJQZE12alNRTE1PTVhtLUwxV1JQb1JEdjlPZEc4b0VmMUEwU0JDRXRIRlJBekI3WGpBdGdnZkxI?oc=5\" target=\"_blank\">米中露首脳会談で日本は蚊帳の外か 大国の席は欲しいが責務は負えない中国 #エキスパートトピ（高口康太） - エキスパート</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
-      "source": "Yahoo!ニュース",
-      "fullContent": {
-        "beginner": "米中露の会談があります。日本はその中に入らないかもしれません。中国は大きな国ですが、責任を持ちたくないです。",
-        "intermediate": "最近、米国、中国、ロシアの首脳会談が行われました。日本はこの会談に参加できない可能性があります。中国は大国になりたいですが、国際的な責任を負うことを嫌がっています。これにより、日本は重要な役割を果たせないかもしれません。",
-        "advanced": "米国、中国、ロシアの首脳会談が行われた際、日本は蚊帳の外に置かれる可能性が高いと指摘されています。中国は自らを大国と位置づけたい一方で、国際社会における責任を果たすことに対して消極的な姿勢を示しています。このような状況下で、日本はどのように自国の立場を強化し、国際的な影響力を確保するかが重要な課題となるでしょう。",
-        "original": "米中露首脳会談で日本は蚊帳の外か 大国の席は欲しいが責務は負えない中国 #エキスパートトピ（高口康太） - エキスパート",
-        "titleTranslation": "美中俄首腦會談中日本是否被排除在外？中國想要大國地位卻不願承擔責任",
-        "translations": {
-          "beginner": [
-            "美中露的會談舉行了。",
-            "日本可能不會參加。",
-            "中國是大國，但不想承擔責任。"
-          ],
-          "intermediate": [
-            "最近，米國、中國、俄羅斯的首腦會談舉行了。",
-            "日本可能無法參加這次會議。",
-            "中國想要成為大國，但不願意承擔國際責任。",
-            "這可能會導致日本無法發揮重要的角色。"
-          ],
-          "advanced": [
-            "在美國、中國和俄羅斯的首腦會談中，日本被指出可能會被排除在外。",
-            "中國希望自我定位為大國，",
-            "但對於承擔國際社會的責任卻顯得消極。",
-            "在這種情況下，日本如何加強自身地位，",
-            "並確保其國際影響力成為一個重要課題。"
-          ]
-        }
-      },
-      "vocabulary": [
-        {
-          "word": "会談",
-          "reading": "kaidan",
-          "meaning": "會談",
-          "example": "米中露の会談が行われました。",
-          "exampleTranslation": "美中俄的會談舉行了。",
-          "level": "N1"
-        },
-        {
-          "word": "日本",
-          "reading": "nihon",
-          "meaning": "日本",
-          "example": "日本は重要な役割を果たせません。",
-          "exampleTranslation": "日本無法發揮重要的角色。",
-          "level": "N3"
-        },
-        {
-          "word": "責任",
-          "reading": "sekinin",
-          "meaning": "責任",
-          "example": "中国は国際的な責任を負いたくないです。",
-          "exampleTranslation": "中國不想承擔國際責任。",
-          "level": "N3"
-        },
-        {
-          "word": "大国",
-          "reading": "taikoku",
-          "meaning": "大國",
-          "example": "中国は大国になりたいです。",
-          "exampleTranslation": "中國想成為大國。"
-        },
-        {
-          "word": "影響力",
-          "reading": "eikyouryoku",
-          "meaning": "影響力",
-          "example": "国際的な影響力を強化することが重要です。",
-          "exampleTranslation": "加強國際影響力是重要的。"
-        },
-        {
-          "word": "課題",
-          "reading": "kadai",
-          "meaning": "課題",
-          "example": "重要な課題となっています。",
-          "exampleTranslation": "已成為重要的課題。",
-          "level": "N1"
-        },
-        {
-          "word": "消極的",
-          "reading": "shoukyokuteki",
-          "meaning": "消極的",
-          "example": "中国は消極的な姿勢を示しています。",
-          "exampleTranslation": "中國表現出消極的姿態。",
-          "level": "N2"
-        },
-        {
-          "word": "国際社会",
-          "reading": "kokusaishakai",
-          "meaning": "國際社會",
-          "example": "国際社会における責任",
-          "exampleTranslation": "在國際社會中的責任"
-        },
-        {
-          "word": "強化",
-          "reading": "kyouka",
-          "meaning": "加強",
-          "example": "自国の立場を強化すること。",
-          "exampleTranslation": "加強自己國家的立場。",
-          "level": "N2"
-        },
-        {
-          "word": "役割",
-          "reading": "yakuwari",
-          "meaning": "角色",
-          "example": "重要な役割を果たします。",
-          "exampleTranslation": "發揮重要的角色。",
-          "level": "N3"
-        }
-      ],
-      "grammar": [
-        {
-          "pattern": "〜たくない",
-          "explanation": "表示不想做某事。",
-          "example": "責任を負いたくないです。",
-          "exampleTranslation": "不想承擔責任。",
-          "level": "N5"
-        },
-        {
-          "pattern": "〜可能性がある",
-          "explanation": "表示某事有可能發生。",
-          "example": "日本が蚊帳の外になる可能性があります。",
-          "exampleTranslation": "日本有可能被排除在外。",
-          "level": "N2"
-        },
-        {
-          "pattern": "〜たい",
-          "explanation": "表示想要做某事。",
-          "example": "大国になりたいです。",
-          "exampleTranslation": "想成為大國。",
-          "level": "N5"
-        },
-        {
-          "pattern": "〜ことができる",
-          "explanation": "表示能夠做某事。",
-          "example": "国際的な影響力を強化することができる。",
-          "exampleTranslation": "能夠加強國際的影響力。",
-          "level": "N4"
-        },
-        {
-          "pattern": "〜ている",
-          "explanation": "表示持續的狀態。",
-          "example": "中国は消極的な姿勢を示しています。",
-          "exampleTranslation": "中國表現出消極的姿態。",
-          "level": "N5"
-        }
-      ],
-      "quiz": [
-        {
-          "type": "choice",
-          "question": "日本はどのような役割を果たせませんか？",
-          "options": [
-            "重要な役割",
-            "無関係な役割",
-            "大国の役割",
-            "消極的な役割"
-          ],
-          "correctAnswer": 0,
-          "optionsTranslation": [
-            "重要的角色",
-            "無關的角色",
-            "大國的角色",
-            "消極的角色"
-          ],
-          "explanation": "文章中提到日本無法發揮重要的角色。",
-          "translation": "日本無法發揮什麼樣的角色？"
-        },
-        {
-          "type": "choice",
-          "question": "中国は何をしたがっていますか？",
-          "options": [
-            "大国になりたい",
-            "責任を負いたい",
-            "日本と協力したい",
-            "国際的な影響力を放棄したい"
-          ],
-          "correctAnswer": 0,
-          "optionsTranslation": [
-            "想成為大國",
-            "想承擔責任",
-            "想和日本合作",
-            "想放棄國際影響力"
-          ],
-          "explanation": "中國想要成為大國，但不願意承擔責任。",
-          "translation": "中國想要什麼？"
-        },
-        {
-          "type": "choice",
-          "question": "日本はどこに置かれる可能性がありますか？",
-          "options": [
-            "蚊帳の中",
-            "蚊帳の外",
-            "議論の中",
-            "会議の中"
-          ],
-          "correctAnswer": 1,
-          "optionsTranslation": [
-            "蚊帳裡",
-            "蚊帳外",
-            "討論中",
-            "會議中"
-          ],
-          "explanation": "文章中提到日本可能會被排除在外。",
-          "translation": "日本可能會被放在哪裡？"
-        },
-        {
-          "type": "reorder",
-          "question": "請重組以下句子",
-          "words": [
-            "責任",
-            "を",
-            "負いたくない",
-            "中国",
-            "は"
-          ],
-          "correctAnswer": "中国は責任を負いたくない。",
-          "explanation": "正確的句子是中國不想承擔責任。",
-          "translation": "正確的句子是什麼？"
-        },
-        {
-          "type": "reorder",
-          "question": "請重組以下句子",
-          "words": [
-            "日本",
-            "は",
-            "重要な",
-            "役割",
-            "を",
-            "果たせません"
-          ],
-          "correctAnswer": "日本は重要な役割を果たせません。",
-          "explanation": "正確的句子是日本無法發揮重要的角色。",
-          "translation": "正確的句子是什麼？"
         }
       ],
       "added_date": "2026-11-16"
