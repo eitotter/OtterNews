@@ -1,7 +1,237 @@
 {
-  "last_updated": "2026-12-03T21:57:00.724725",
-  "date": "2026-12-03",
+  "last_updated": "2026-12-04T11:24:30.835924",
+  "date": "2026-12-04",
   "korean": [
+    {
+      "title": "공연·전시로 확장하는 센트온, 비 콘서트 전담 조향 - 매일경제",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBQbFFhX0liN3hLNVJ1MFMxZlRCUmR2Ym1pbEpPaHdpaUhRb3R6YUlwNFZWU3hNYlZSSVUzOTBKUUM2MmRaZWwwcXhhcHg2dw?oc=5",
+      "published": "Fri, 04 Dec 2026 02:01:44 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTFBQbFFhX0liN3hLNVJ1MFMxZlRCUmR2Ym1pbEpPaHdpaUhRb3R6YUlwNFZWU3hNYlZSSVUzOTBKUUM2MmRaZWwwcXhhcHg2dw?oc=5\" target=\"_blank\">공연·전시로 확장하는 센트온, 비 콘서트 전담 조향</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">매일경제</font>",
+      "source": "매일경제",
+      "fullContent": {
+        "beginner": "센트온은 새로운 공연과 전시를 시작했습니다. 이 회사는 비 콘서트 조향에 집중하고 있습니다. 많은 사람들이 이 공연을 기대하고 있습니다.",
+        "intermediate": "센트온은 최근 공연과 전시로 사업을 확장하고 있습니다. 특히 비 콘서트에 전담하는 조향 팀을 만들었습니다. 이 팀은 다양한 이벤트에서 향기를 제공합니다. 많은 사람들이 이러한 새로운 시도를 기대하고 있습니다. 센트온의 향기는 특별합니다.",
+        "advanced": "센트온이 비 콘서트 전담 조향 팀을 통해 공연과 전시로 사업을 확장하고 있습니다. 이 회사는 향기를 통해 다양한 감각적 경험을 제공하려고 합니다. 최근 몇 년간 센트온은 향기 산업에서 두각을 나타내며, 비 콘서트 분야에서도 성공적으로 진출하고 있습니다. 이들은 고객의 요구에 맞춰 특별한 향기를 만들어내고, 많은 사람들에게 새로운 경험을 제공합니다. 앞으로도 센트온의 다양한 프로젝트가 기대됩니다.",
+        "original": "공연·전시로 확장하는 센트온, 비 콘서트 전담 조향",
+        "titleTranslation": "擴展至表演和展覽的Centon，專注於非音樂會的香氛",
+        "translations": {
+          "beginner": [
+            "Centon開始了新的表演和展覽。",
+            "這家公司專注於非音樂會的香氛調配。",
+            "很多人期待這場表演。"
+          ],
+          "intermediate": [
+            "Centon最近正在擴展到表演和展覽業務。",
+            "特別是他們成立了一個專門負責非音樂會的香氛團隊。",
+            "這個團隊在各種活動中提供香氛。",
+            "許多人對這些新的嘗試感到期待。",
+            "Centon的香氛是特別的。"
+          ],
+          "advanced": [
+            "Centon正在通過專注於非音樂會的香氛團隊來擴展其表演和展覽業務。",
+            "這家公司試圖通過香氛提供各種感官體驗。",
+            "在過去幾年中，Centon在香氛行業中脫穎而出，並成功進入非音樂會領域。",
+            "他們根據客戶的需求創造特製的香氛，",
+            "為許多人提供新的體驗。",
+            "未來Centon的各種項目令人期待。"
+          ]
+        }
+      },
+      "vocabulary": [
+        {
+          "word": "공연",
+          "reading": "gongyeon",
+          "meaning": "表演",
+          "example": "이 공연은 정말 재미있어요.",
+          "exampleTranslation": "這場表演真的很有趣。",
+          "level": "3"
+        },
+        {
+          "word": "전시",
+          "reading": "jeonshi",
+          "meaning": "展覽",
+          "example": "이번 전시는 많은 관심을 받고 있습니다.",
+          "exampleTranslation": "這次展覽受到了很多關注。",
+          "level": "4"
+        },
+        {
+          "word": "확장",
+          "reading": "hwakjang",
+          "meaning": "擴展",
+          "example": "회사가 해외로 확장하고 있습니다.",
+          "exampleTranslation": "公司正在向海外擴展。",
+          "level": "4"
+        },
+        {
+          "word": "전담",
+          "reading": "jeondam",
+          "meaning": "專責",
+          "example": "이 팀은 비 콘서트에 전담합니다.",
+          "exampleTranslation": "這個團隊專責於非音樂會。",
+          "level": "4"
+        },
+        {
+          "word": "조향",
+          "reading": "johyang",
+          "meaning": "調香",
+          "example": "그들은 새로운 향기를 조향하고 있습니다.",
+          "exampleTranslation": "他們正在調製新的香氣。",
+          "level": "6"
+        },
+        {
+          "word": "기대",
+          "reading": "gidae",
+          "meaning": "期待",
+          "example": "많은 사람들이 이 공연을 기대하고 있습니다.",
+          "exampleTranslation": "很多人期待這場表演。",
+          "level": "2"
+        },
+        {
+          "word": "향기",
+          "reading": "hyanggi",
+          "meaning": "香氣",
+          "example": "이 향기는 매우 특별합니다.",
+          "exampleTranslation": "這個香氣非常特別。",
+          "level": "3"
+        },
+        {
+          "word": "프로젝트",
+          "reading": "peurojekteu",
+          "meaning": "項目",
+          "example": "그들의 새로운 프로젝트가 흥미롭습니다.",
+          "exampleTranslation": "他們的新項目很有趣。",
+          "level": "4"
+        },
+        {
+          "word": "감각",
+          "reading": "gamgak",
+          "meaning": "感官",
+          "example": "이 향기는 감각을 자극합니다.",
+          "exampleTranslation": "這個香氣刺激感官。",
+          "level": "3"
+        },
+        {
+          "word": "성공",
+          "reading": "seonggong",
+          "meaning": "成功",
+          "example": "그들은 비 콘서트 분야에서도 성공했습니다.",
+          "exampleTranslation": "他們在非音樂會領域也取得了成功。",
+          "level": "3"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "N1은/는 N2입니다.",
+          "explanation": "用來介紹主體和屬性。",
+          "example": "센트온은 향기 조향 회사입니다.",
+          "exampleTranslation": "Centon是一家香氛調配公司。",
+          "level": "1"
+        },
+        {
+          "pattern": "V + 고 있습니다.",
+          "explanation": "表示正在進行中的動作或狀態。",
+          "example": "그들은 새로운 향기를 조향하고 있습니다.",
+          "exampleTranslation": "他們正在調製新的香氣。",
+          "level": "2"
+        },
+        {
+          "pattern": "N 때문에",
+          "explanation": "表示原因或理由。",
+          "example": "그들은 많은 관심을 받고 있기 때문에 기쁩니다.",
+          "exampleTranslation": "因為受到很多關注，他們感到高興。",
+          "level": "3"
+        },
+        {
+          "pattern": "V + ㄹ/을 것이다.",
+          "explanation": "表示未來的預測或計劃。",
+          "example": "앞으로도 많은 프로젝트가 있을 것입니다.",
+          "exampleTranslation": "未來會有很多項目。",
+          "level": "3"
+        },
+        {
+          "pattern": "N과/와 함께",
+          "explanation": "表示與某人或某物一起。",
+          "example": "그들은 고객과 함께 프로젝트를 진행합니다.",
+          "exampleTranslation": "他們與客戶一起進行項目。",
+          "level": "2"
+        }
+      ],
+      "quiz": [
+        {
+          "type": "choice",
+          "question": "센트온은 무엇을 확장하고 있습니까?",
+          "options": [
+            "공연",
+            "전시",
+            "향기",
+            "모두"
+          ],
+          "correctAnswer": 3,
+          "optionsTranslation": [
+            "表演",
+            "展覽",
+            "香氣",
+            "全部"
+          ],
+          "explanation": "센트온은 공연과 전시를 모두 확장하고 있습니다.",
+          "translation": "Centon正在擴展表演和展覽嗎？"
+        },
+        {
+          "type": "choice",
+          "question": "센트온의 비 콘서트 전담 팀은 무엇을 제공합니까?",
+          "options": [
+            "음악",
+            "향기",
+            "조명",
+            "무대"
+          ],
+          "correctAnswer": 1,
+          "optionsTranslation": [
+            "音樂",
+            "香氣",
+            "燈光",
+            "舞台"
+          ],
+          "explanation": "비 콘서트 전담 팀은 향기를 제공합니다.",
+          "translation": "Centon的非音樂會專責團隊提供什麼？"
+        },
+        {
+          "type": "choice",
+          "question": "센트온은 어떤 향기를 조향합니까?",
+          "options": [
+            "특별한 향기",
+            "일반 향기",
+            "신선한 향기",
+            "모두"
+          ],
+          "correctAnswer": 0,
+          "optionsTranslation": [
+            "特別的香氣",
+            "普通香氣",
+            "新鮮香氣",
+            "全部"
+          ],
+          "explanation": "센트온의 향기는 특별하다고 합니다.",
+          "translation": "Centon調製什麼香氣？"
+        },
+        {
+          "type": "reorder",
+          "question": "다음 문장을 재조합하세요.",
+          "words": [
+            "비",
+            "전담",
+            "콘서트",
+            "팀은",
+            "향기를",
+            "제공합니다"
+          ],
+          "correctAnswer": "비 콘서트 전담 팀은 향기를 제공합니다.",
+          "explanation": "이 문장은 주어와 서술어를 포함하여 문법적으로 올바릅니다.",
+          "translation": "請重組這句話。"
+        }
+      ],
+      "added_date": "2026-12-04"
+    },
     {
       "title": "[Opinion] 춤을 추듯 찾아 헤매는 나의 자리 - 트로피 [영화] - 아트인사이트",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBLekUyd29HTFc3S2J5Zm1CSVM3MXBYaE9OdmVyTml6V0d6X1MxRWVwLVZmbHdqeGxOVjZYM1NsWkw1MXBfaTRUdkZWLV9NSWg0SjZVczFMY2lfWVNVUG4zWA?oc=5",
@@ -2631,6 +2861,213 @@
     }
   ],
   "japanese": [
+    {
+      "title": "「RAPSTAR 2026」グループA全員集結！BabyNyca、jellyy、Joe Cupertino、Nust B、Almond_EyeがBATICAでライブ - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kV3FxZ2tMdjdZMVVJV0MzTnhlTDhyNlRDSUFBNXdtLWhWcDhuRXZuWVhnbnNKbkV2c2pScVdlQkJfeDZlUVhmOEo2dzlZY041S184dVFYN3M1eFhNR1RodWlycl93LVlnZHMxWjVVVmF0M0JoM1BjSXJubnpjTlU?oc=5",
+      "published": "Fri, 04 Dec 2026 10:00:35 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE9kV3FxZ2tMdjdZMVVJV0MzTnhlTDhyNlRDSUFBNXdtLWhWcDhuRXZuWVhnbnNKbkV2c2pScVdlQkJfeDZlUVhmOEo2dzlZY041S184dVFYN3M1eFhNR1RodWlycl93LVlnZHMxWjVVVmF0M0JoM1BjSXJubnpjTlU?oc=5\" target=\"_blank\">「RAPSTAR 2026」グループA全員集結！BabyNyca、jellyy、Joe Cupertino、Nust B、Almond_EyeがBATICAでライブ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+      "source": "Yahoo!ニュース",
+      "fullContent": {
+        "beginner": "「RAPSTAR 2026」というグループは、全員が集まりました。BabyNyca、jellyy、Joe Cupertino、Nust B、Almond_Eyeがいます。彼らはBATICAでライブをしました。",
+        "intermediate": "「RAPSTAR 2026」はグループAの全員が集結しました。BabyNyca、jellyy、Joe Cupertino、Nust B、Almond_Eyeの5人です。彼らはBATICAという場所でライブパフォーマンスを行いました。多くのファンが集まり、盛り上がりました。",
+        "advanced": "「RAPSTAR 2026」はグループAのメンバー全員が集結し、BATICAでライブを開催しました。参加したのはBabyNyca、jellyy、Joe Cupertino、Nust B、Almond_Eyeの5人です。彼らは多彩なパフォーマンスを披露し、観客を魅了しました。ライブには多くのファンが訪れ、熱い声援が送られました。音楽の力で一体感を感じる素晴らしいイベントとなりました。",
+        "original": "「RAPSTAR 2026」グループA全員集結！BabyNyca、jellyy、Joe Cupertino、Nust B、Almond_EyeがBATICAでライブ",
+        "titleTranslation": "「RAPSTAR 2026」全體成員集結！BabyNyca、jellyy、Joe Cupertino、Nust B、Almond_Eye在BATICA舉行演唱會",
+        "translations": {
+          "beginner": [
+            "「RAPSTAR 2026」這個團體全員集合了。",
+            "BabyNyca、jellyy、Joe Cupertino、Nust B、Almond_Eye在裡面。",
+            "他們在BATICA進行了現場演出。"
+          ],
+          "intermediate": [
+            "「RAPSTAR 2026」集結了組別A的全員。",
+            "參加的有BabyNyca、jellyy、Joe Cupertino、Nust B、Almond_Eye五人。",
+            "他們在BATICA這個地方進行了現場演出。",
+            "許多粉絲聚集在一起，氣氛非常熱烈。"
+          ],
+          "advanced": [
+            "「RAPSTAR 2026」的組別A全員於BATICA舉辦了現場演出。",
+            "參與這次活動的有BabyNyca、jellyy、Joe Cupertino、Nust B、Almond_Eye五位成員。",
+            "他們展現了多樣的表演，深深吸引了觀眾的目光。",
+            "這次演出吸引了大量粉絲前來，並送上熱烈的歡呼聲。",
+            "這是一場讓人感受到音樂力量的絕佳活動，帶來了難忘的團結感。"
+          ]
+        }
+      },
+      "vocabulary": [
+        {
+          "word": "グループ",
+          "reading": "guruupu",
+          "meaning": "團體",
+          "example": "彼らは音楽のグループです。",
+          "exampleTranslation": "他們是一個音樂團體。",
+          "level": "N3"
+        },
+        {
+          "word": "集結",
+          "reading": "shukke",
+          "meaning": "集合",
+          "example": "メンバーが集結しました。",
+          "exampleTranslation": "成員們集合了。"
+        },
+        {
+          "word": "ライブ",
+          "reading": "raibu",
+          "meaning": "現場演出",
+          "example": "彼らはライブを行いました。",
+          "exampleTranslation": "他們舉行了現場演出。"
+        },
+        {
+          "word": "パフォーマンス",
+          "reading": "pafōmansu",
+          "meaning": "表演",
+          "example": "素晴らしいパフォーマンスでした。",
+          "exampleTranslation": "這是一場精彩的表演。"
+        },
+        {
+          "word": "ファン",
+          "reading": "fan",
+          "meaning": "粉絲",
+          "example": "多くのファンが集まりました。",
+          "exampleTranslation": "許多粉絲聚集了。",
+          "level": "N1"
+        },
+        {
+          "word": "場所",
+          "reading": "basho",
+          "meaning": "地方",
+          "example": "この場所は特別です。",
+          "exampleTranslation": "這個地方很特別。",
+          "level": "N4"
+        },
+        {
+          "word": "観客",
+          "reading": "kankyaku",
+          "meaning": "觀眾",
+          "example": "観客は楽しんでいます。",
+          "exampleTranslation": "觀眾們很享受。",
+          "level": "N3"
+        },
+        {
+          "word": "音楽",
+          "reading": "ongaku",
+          "meaning": "音樂",
+          "example": "音楽が好きです。",
+          "exampleTranslation": "我喜歡音樂。"
+        },
+        {
+          "word": "魅了",
+          "reading": "miryou",
+          "meaning": "吸引",
+          "example": "彼らは観客を魅了しました。",
+          "exampleTranslation": "他們吸引了觀眾。"
+        },
+        {
+          "word": "イベント",
+          "reading": "ibento",
+          "meaning": "活動",
+          "example": "素晴らしいイベントでした。",
+          "exampleTranslation": "這是一場精彩的活動。"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "〜がいる",
+          "explanation": "表示某人或某物存在。",
+          "example": "BabyNycaがいる。",
+          "exampleTranslation": "有BabyNyca。",
+          "level": "N5"
+        },
+        {
+          "pattern": "〜をする",
+          "explanation": "表示進行某種行為或活動。",
+          "example": "ライブをする。",
+          "exampleTranslation": "進行演出。",
+          "level": "N5"
+        },
+        {
+          "pattern": "〜に集まる",
+          "explanation": "表示在某個地方聚集。",
+          "example": "ファンが集まる。",
+          "exampleTranslation": "粉絲聚集。",
+          "level": "N4"
+        },
+        {
+          "pattern": "〜を披露する",
+          "explanation": "表示展示或表演某物。",
+          "example": "パフォーマンスを披露する。",
+          "exampleTranslation": "展示表演。",
+          "level": "N2"
+        },
+        {
+          "pattern": "〜となる",
+          "explanation": "表示變成某種狀態或結果。",
+          "example": "素晴らしいイベントとなる。",
+          "exampleTranslation": "變成一場精彩的活動。",
+          "level": "N2"
+        }
+      ],
+      "quiz": [
+        {
+          "type": "choice",
+          "question": "「RAPSTAR 2026」は何のグループですか？",
+          "options": [
+            "音楽",
+            "映画",
+            "スポーツ",
+            "アート"
+          ],
+          "correctAnswer": 0,
+          "optionsTranslation": [
+            "音樂",
+            "電影",
+            "運動",
+            "藝術"
+          ],
+          "explanation": "「RAPSTAR 2026」は音楽のグループです。",
+          "translation": "「RAPSTAR 2026」是什麼樣的團體？"
+        },
+        {
+          "type": "choice",
+          "question": "彼らはどこでライブをしましたか？",
+          "options": [
+            "東京",
+            "BATICA",
+            "大阪",
+            "名古屋"
+          ],
+          "correctAnswer": 1,
+          "optionsTranslation": [
+            "東京",
+            "BATICA",
+            "大阪",
+            "名古屋"
+          ],
+          "explanation": "彼らはBATICAでライブを行いました。",
+          "translation": "他們在哪裡進行演出？"
+        },
+        {
+          "type": "choice",
+          "question": "参加したメンバーは何人ですか？",
+          "options": [
+            "3人",
+            "4人",
+            "5人",
+            "6人"
+          ],
+          "correctAnswer": 2,
+          "optionsTranslation": [
+            "3人",
+            "4人",
+            "5人",
+            "6人"
+          ],
+          "explanation": "参加したのは5人です。",
+          "translation": "參加的成員有幾位？"
+        }
+      ],
+      "added_date": "2026-12-04"
+    },
     {
       "title": "世界的サックス奏者・MALTAのライブ音楽映画が年明けに公開、「2026年ジャズ大賞」に輝く - テレ朝NEWS",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9UZzlOZ2dsREtmOTZmRVZ1MHZBMTU0dTNHeHpZazN3aG0xQlNrSm82TVVoMXV4c0hpZjcwZ1h1SV9oR1BLVm5OODNhV19QT0tfT3UzQUY0VGYteUM5UEtqb01lY1lKWlh2MjlXUFhEaEI?oc=5",
