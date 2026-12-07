@@ -1,7 +1,246 @@
 {
-  "last_updated": "2026-12-06T03:39:41.459413",
-  "date": "2026-12-06",
+  "last_updated": "2026-12-07T03:57:42.508416",
+  "date": "2026-12-07",
   "korean": [
+    {
+      "title": "광명시 \"돔구장, 365일 멈추지 않는 'K-컬처 랜드마크'로 육성\" - 뉴스핌",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1UODl3S2E3Y3NIY3ppUXdaRVZtYlVFbDVBaXJ3SXd0eUNSaEZzWXlSUXFhQXowOWZGeUF4ZVlreHctRlFCMU5oUUlmZ09DU0w4TjVFa216b0h6SE4z?oc=5",
+      "published": "Mon, 07 Dec 2026 00:48:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE1UODl3S2E3Y3NIY3ppUXdaRVZtYlVFbDVBaXJ3SXd0eUNSaEZzWXlSUXFhQXowOWZGeUF4ZVlreHctRlFCMU5oUUlmZ09DU0w4TjVFa216b0h6SE4z?oc=5\" target=\"_blank\">광명시 \"돔구장, 365일 멈추지 않는 'K-컬처 랜드마크'로 육성\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스핌</font>",
+      "source": "뉴스핌",
+      "fullContent": {
+        "beginner": "광명시는 돔구장을 만들고 있습니다. 이 곳은 K-컬처 랜드마크가 될 것입니다. 사람들이 많이 방문할 것입니다.",
+        "intermediate": "광명시는 돔구장을 365일 운영할 계획입니다. 이 돔구장은 K-컬처 랜드마크로 발전할 것입니다. 많은 문화 행사와 공연이 열릴 예정입니다. 방문객들은 다양한 경험을 할 수 있습니다. 이는 지역 경제에도 큰 도움이 될 것입니다.",
+        "advanced": "광명시는 새로운 돔구장을 통해 365일 멈추지 않는 K-컬처 랜드마크로 육성할 계획입니다. 이 돔구장은 다양한 문화 행사와 공연을 개최하여 관광객들을 유치할 것입니다. 또한, 이를 통해 지역 경제를 활성화하고, 시민들에게 더 많은 문화 혜택을 제공할 것입니다. 앞으로의 발전이 기대됩니다.",
+        "original": "광명시 \"돔구장, 365일 멈추지 않는 'K-컬처 랜드마크'로 육성\"",
+        "titleTranslation": "光明市「圓頂球場將培養為365天不間斷的K文化地標」",
+        "translations": {
+          "beginner": [
+            "光明市正在建造圓頂球場。",
+            "這裡將成為K文化地標。",
+            "人們會很多來訪。"
+          ],
+          "intermediate": [
+            "光明市計畫全年運營圓頂球場。",
+            "這個圓頂球場將發展成K文化地標。",
+            "將舉辦許多文化活動和表演。",
+            "遊客將能夠獲得各種體驗。",
+            "這對當地經濟也將有很大幫助。"
+          ],
+          "advanced": [
+            "光明市計畫透過新的圓頂球場成為365天不間斷的K文化地標。",
+            "這個圓頂球場將舉辦各種文化活動和表演以吸引遊客。",
+            "此外，這將活化當地經濟，並為市民提供更多文化福利。",
+            "未來的發展令人期待。"
+          ]
+        }
+      },
+      "vocabulary": [
+        {
+          "word": "돔구장",
+          "reading": "domgujang",
+          "meaning": "圓頂球場",
+          "example": "돔구장이 새로 생겼습니다.",
+          "exampleTranslation": "圓頂球場新建成了。",
+          "level": "3"
+        },
+        {
+          "word": "K-컬처",
+          "reading": "K-keolcheo",
+          "meaning": "K文化",
+          "example": "K-컬처가 세계적으로 유명합니다.",
+          "exampleTranslation": "K文化在世界上非常有名。",
+          "level": "6"
+        },
+        {
+          "word": "랜드마크",
+          "reading": "raendeumakeu",
+          "meaning": "地標",
+          "example": "그 건물은 유명한 랜드마크입니다.",
+          "exampleTranslation": "那棟建築是著名的地標。",
+          "level": "4"
+        },
+        {
+          "word": "운영",
+          "reading": "unyoung",
+          "meaning": "運營",
+          "example": "회사는 이 시스템을 운영하고 있습니다.",
+          "exampleTranslation": "公司正在運營這個系統。",
+          "level": "4"
+        },
+        {
+          "word": "문화",
+          "reading": "munhwa",
+          "meaning": "文化",
+          "example": "한국 문화는 다양합니다.",
+          "exampleTranslation": "韓國文化是多樣的。",
+          "level": "3"
+        },
+        {
+          "word": "관광객",
+          "reading": "gwangwanggaek",
+          "meaning": "遊客",
+          "example": "관광객이 많이 방문했습니다.",
+          "exampleTranslation": "遊客來了很多。",
+          "level": "3"
+        },
+        {
+          "word": "경제",
+          "reading": "gyeongje",
+          "meaning": "經濟",
+          "example": "경제가 성장하고 있습니다.",
+          "exampleTranslation": "經濟正在增長。",
+          "level": "3"
+        },
+        {
+          "word": "행사",
+          "reading": "haengsa",
+          "meaning": "活動",
+          "example": "다양한 행사가 열릴 예정입니다.",
+          "exampleTranslation": "將舉辦各種活動。",
+          "level": "3"
+        },
+        {
+          "word": "경험",
+          "reading": "gyeongheom",
+          "meaning": "經驗",
+          "example": "새로운 경험을 할 수 있습니다.",
+          "exampleTranslation": "可以獲得新的經驗。",
+          "level": "4"
+        },
+        {
+          "word": "발전",
+          "reading": "baljeon",
+          "meaning": "發展",
+          "example": "그 지역의 발전이 기대됩니다.",
+          "exampleTranslation": "期待那個地區的發展。",
+          "level": "4"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "을/를 계획하다",
+          "explanation": "表示計劃做某事。",
+          "example": "행사를 계획하고 있습니다.",
+          "exampleTranslation": "正在計劃舉辦活動。",
+          "level": "3"
+        },
+        {
+          "pattern": "ㄹ/을 예정이다",
+          "explanation": "表示計劃或預定的事情。",
+          "example": "다음 주에 공연이 열릴 예정입니다.",
+          "exampleTranslation": "下週將舉行表演。",
+          "level": "4"
+        },
+        {
+          "pattern": "와/과 함께",
+          "explanation": "表示與某人或某物一起。",
+          "example": "친구와 함께 갔습니다.",
+          "exampleTranslation": "和朋友一起去了。",
+          "level": "3"
+        },
+        {
+          "pattern": "기 위해서",
+          "explanation": "表示為了某個目的。",
+          "example": "성공하기 위해서 노력해야 합니다.",
+          "exampleTranslation": "為了成功必須努力。",
+          "level": "3"
+        },
+        {
+          "pattern": "에 기여하다",
+          "explanation": "表示對某事物的貢獻。",
+          "example": "이 프로젝트가 지역 경제에 기여할 것입니다.",
+          "exampleTranslation": "這個項目將對當地經濟做出貢獻。",
+          "level": "4"
+        }
+      ],
+      "quiz": [
+        {
+          "type": "choice",
+          "question": "광명시는 무엇을 만들고 있습니까?",
+          "options": [
+            "돔구장",
+            "학교",
+            "공원",
+            "영화관"
+          ],
+          "correctAnswer": 0,
+          "optionsTranslation": [
+            "圓頂球場",
+            "學校",
+            "公園",
+            "電影院"
+          ],
+          "explanation": "光明市正在建設圓頂球場。",
+          "translation": "光明市正在建設什麼？"
+        },
+        {
+          "type": "choice",
+          "question": "돔구장은 무엇으로 육성될까요?",
+          "options": [
+            "K-컬처 랜드마크",
+            "체육관",
+            "호텔",
+            "상점"
+          ],
+          "correctAnswer": 0,
+          "optionsTranslation": [
+            "K文化地標",
+            "體育館",
+            "飯店",
+            "商店"
+          ],
+          "explanation": "圓頂球場將作為K文化地標發展。",
+          "translation": "圓頂球場將被培養成什麼？"
+        },
+        {
+          "type": "choice",
+          "question": "이 돔구장은 언제 운영됩니까?",
+          "options": [
+            "365일",
+            "100일",
+            "1년",
+            "6개월"
+          ],
+          "correctAnswer": 0,
+          "optionsTranslation": [
+            "365天",
+            "100天",
+            "1年",
+            "6個月"
+          ],
+          "explanation": "這個圓頂球場將全年運營。",
+          "translation": "這個圓頂球場將在什麼時候運營？"
+        },
+        {
+          "type": "reorder",
+          "question": "다음 문장을 재배열하세요.",
+          "words": [
+            "K-컬처",
+            "가",
+            "랜드마크",
+            "이곳은"
+          ],
+          "correctAnswer": "이곳은 K-컬처 랜드마크가",
+          "explanation": "正確的句子順序是“這裡是K文化地標”。",
+          "translation": "請重組以下句子。"
+        },
+        {
+          "type": "reorder",
+          "question": "다음 문장을 재배열하세요.",
+          "words": [
+            "운영",
+            "365일",
+            "할",
+            "계획입니다"
+          ],
+          "correctAnswer": "365일 운영할 계획입니다",
+          "explanation": "正確的句子順序是“計劃全年運營”。",
+          "translation": "請重組以下句子。"
+        }
+      ],
+      "added_date": "2026-12-07"
+    },
     {
       "title": "한국인 등 3명의 프린세스가 들려주는 K팝·디즈니 인기곡 - 캐나다 한국일보",
       "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE94a0txYnh1MFpYRjdySGJMa2p1VFdVdTNneXpuQ3ozYzltWmRkTUFrWmVZZ2gzX1ZlQlMzTVlIVVhHRGdiSHUyeTJfT1VudjNIQ3Br?oc=5",
@@ -2642,223 +2881,219 @@
         }
       ],
       "added_date": "2026-11-24"
-    },
+    }
+  ],
+  "japanese": [
     {
-      "title": "삼성전자, K팝 이어 힙합 공연 생중계…FAST 콘텐츠 강화 - 뉴스핌",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1nd1NlaktwN3FLSGt3aHdBM1U2TVlnRGMzdUhkZFVDTmVGRUNIR2dXeUZFbmtJeWZqTWJGa21SSHZ3dnJiSlRvdWJyaV95NjdVcW1oblpDYlA3UFdq?oc=5",
-      "published": "Sun, 22 Nov 2026 23:24:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE1nd1NlaktwN3FLSGt3aHdBM1U2TVlnRGMzdUhkZFVDTmVGRUNIR2dXeUZFbmtJeWZqTWJGa21SSHZ3dnJiSlRvdWJyaV95NjdVcW1oblpDYlA3UFdq?oc=5\" target=\"_blank\">삼성전자, K팝 이어 힙합 공연 생중계…FAST 콘텐츠 강화</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스핌</font>",
-      "source": "뉴스핌",
+      "title": "中島卓偉が水戸市民をライブハウスに無料招待、水戸市長から感謝コメント（音楽ナタリー） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1VdXNXNlVCZ1l1VzhoVWg3WTI0RTVDaE9xN3IydUI1eUp4U25yWGk1b0lsX2hMaV9xSG55bzk5a3NIRGgwVE44VTRlcDFFYTNpclZtZGlQckxWYVAySXpLS0YyTFBmRWF3UVVLdVFXSDlvZjZYU2FaNjhMd185aVE?oc=5",
+      "published": "Mon, 07 Dec 2026 03:00:32 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE1VdXNXNlVCZ1l1VzhoVWg3WTI0RTVDaE9xN3IydUI1eUp4U25yWGk1b0lsX2hMaV9xSG55bzk5a3NIRGgwVE44VTRlcDFFYTNpclZtZGlQckxWYVAySXpLS0YyTFBmRWF3UVVLdVFXSDlvZjZYU2FaNjhMd185aVE?oc=5\" target=\"_blank\">中島卓偉が水戸市民をライブハウスに無料招待、水戸市長から感謝コメント（音楽ナタリー）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+      "source": "Yahoo!ニュース",
       "fullContent": {
-        "beginner": "삼성전자는 힙합 공연을 생중계합니다. K팝 공연도 있었습니다. 사람들은 공연을 보고 즐깁니다.",
-        "intermediate": "삼성전자는 최근에 힙합 공연을 생중계하기로 결정했습니다. 이는 K팝 공연에 이어 이루어지는 것입니다. 많은 사람들이 이 공연을 기다리고 있습니다. 삼성전자는 FAST 콘텐츠를 강화하고 있습니다. 새로운 콘텐츠로 많은 관심을 끌고 있습니다.",
-        "advanced": "삼성전자는 K팝 공연에 이어 힙합 공연을 생중계하기로 발표했습니다. 이 결정은 FAST 콘텐츠 강화의 일환으로 이루어졌습니다. 힙합 공연은 다양한 아티스트와 함께 진행될 예정입니다. 많은 팬들이 이 새로운 콘텐츠에 큰 기대를 걸고 있습니다. 삼성전자는 이러한 시도를 통해 더 많은 관객을 유치하고자 합니다.",
-        "original": "삼성전자, K팝 이어 힙합 공연 생중계…FAST 콘텐츠 강화",
-        "titleTranslation": "三星電子繼K-pop後進行嘻哈表演直播…強化FAST內容",
+        "beginner": "中島卓偉は水戸市民をライブハウスに招待しました。入場は無料です。市長は感謝しています。",
+        "intermediate": "中島卓偉は水戸市の市民をライブハウスに無料で招待しました。このイベントはとても人気があります。水戸市長は中島卓偉に感謝のコメントをしました。多くの人々が楽しみにしています。",
+        "advanced": "日本の歌手である中島卓偉は、水戸市民を対象にライブハウスでの特別なコンサートに無料で招待しました。この取り組みは地域の活性化を目的としており、水戸市長からも感謝の意が表明されました。市民たちは、中島の音楽を間近で楽しむことができる貴重な機会を喜んでいます。コンサートには多くの参加者が集まり、盛況のうちに終了することが期待されています。",
+        "original": "中島卓偉が水戸市民をライブハウスに無料招待、水戸市長から感謝コメント（音楽ナタリー） - Yahoo!ニュース",
+        "titleTranslation": "中島卓偉邀請水戶市民免費參加直播音樂會，水戶市長表達感謝",
         "translations": {
           "beginner": [
-            "三星電子將直播嘻哈表演。",
-            "也有K-pop表演。",
-            "人們看表演並享受。"
+            "中島卓偉邀請水戶市民到直播音樂會。",
+            "入場是免費的。",
+            "市長很感謝。"
           ],
           "intermediate": [
-            "三星電子最近決定直播嘻哈表演。",
-            "這是在K-pop表演之後進行的。",
-            "許多人期待這場表演。",
-            "三星電子正在加強FAST內容。",
-            "新的內容吸引了許多關注。"
+            "中島卓偉免費邀請水戶市民到直播音樂會。",
+            "這個活動非常受歡迎。",
+            "水戶市長對中島卓偉表示感謝。",
+            "許多人都很期待這個活動。"
           ],
           "advanced": [
-            "三星電子宣佈將在K-pop表演之後直播嘻哈表演。",
-            "此舉是為了加強FAST內容。",
-            "嘻哈表演將與多位藝術家共同進行。",
-            "許多粉絲對這個新內容充滿期待。",
-            "三星電子希望透過這些嘗試吸引更多觀眾。"
+            "日本的歌手中島卓偉邀請水戶市民參加免費的直播音樂會。",
+            "這項舉措旨在活化地方，並且水戶市長也表達了感謝。",
+            "市民們很高興能有機會近距離欣賞中島的音樂。",
+            "預計將會有很多參加者，這個音樂會將會圓滿成功。"
           ]
         }
       },
       "vocabulary": [
         {
-          "word": "생중계",
-          "reading": "saengjungye",
-          "meaning": "直播",
-          "example": "공연을 생중계합니다.",
-          "exampleTranslation": "進行表演直播。",
-          "level": "4"
+          "word": "招待",
+          "reading": "shoutai",
+          "meaning": "招待、邀請",
+          "example": "彼は友達を家に招待しました。",
+          "exampleTranslation": "他邀請朋友來家裡。",
+          "level": "N3"
         },
         {
-          "word": "K팝",
-          "reading": "K-pop",
-          "meaning": "K-pop",
-          "example": "K팝은 매우 인기가 있습니다.",
-          "exampleTranslation": "K-pop非常受歡迎。",
-          "level": "1"
+          "word": "無料",
+          "reading": "muryou",
+          "meaning": "免費",
+          "example": "このイベントは無料です。",
+          "exampleTranslation": "這個活動是免費的。",
+          "level": "N3"
         },
         {
-          "word": "힙합",
-          "reading": "hiphap",
-          "meaning": "嘻哈",
-          "example": "힙합 음악을 좋아합니다.",
-          "exampleTranslation": "我喜歡嘻哈音樂。",
-          "level": "3"
+          "word": "市民",
+          "reading": "shimin",
+          "meaning": "市民",
+          "example": "市民が集まりました。",
+          "exampleTranslation": "市民們聚集在一起。",
+          "level": "N4"
         },
         {
-          "word": "콘텐츠",
-          "reading": "konteuncheu",
-          "meaning": "內容",
-          "example": "새로운 콘텐츠가 나왔습니다.",
-          "exampleTranslation": "新的內容出來了。",
-          "level": "4"
+          "word": "感謝",
+          "reading": "kansha",
+          "meaning": "感謝",
+          "example": "彼は感謝の気持ちを伝えました。",
+          "exampleTranslation": "他表達了感謝之情。",
+          "level": "N3"
         },
         {
-          "word": "강화",
-          "reading": "ganghwa",
-          "meaning": "強化",
-          "example": "FAST 콘텐츠를 강화합니다.",
-          "exampleTranslation": "加強FAST內容。",
-          "level": "4"
+          "word": "音楽",
+          "reading": "ongaku",
+          "meaning": "音樂",
+          "example": "私は音楽が好きです。",
+          "exampleTranslation": "我喜歡音樂。",
+          "level": "N5"
         },
         {
-          "word": "아티스트",
-          "reading": "atiseuteu",
-          "meaning": "藝術家",
-          "example": "유명한 아티스트가 공연합니다.",
-          "exampleTranslation": "著名的藝術家將表演。",
-          "level": "4"
+          "word": "参加",
+          "reading": "sanka",
+          "meaning": "參加",
+          "example": "イベントに参加します。",
+          "exampleTranslation": "我會參加這個活動。",
+          "level": "N3"
         },
         {
-          "word": "기대",
-          "reading": "gidae",
+          "word": "特別",
+          "reading": "tokubetsu",
+          "meaning": "特別",
+          "example": "特別なイベントです。",
+          "exampleTranslation": "這是一個特別的活動。",
+          "level": "N4"
+        },
+        {
+          "word": "期待",
+          "reading": "kitai",
           "meaning": "期待",
-          "example": "사람들은 이 공연을 기대합니다.",
-          "exampleTranslation": "人們期待這場表演。",
-          "level": "2"
+          "example": "私はこのイベントを期待しています。",
+          "exampleTranslation": "我期待這個活動。",
+          "level": "N3"
         },
         {
-          "word": "관객",
-          "reading": "gwan-gyeok",
-          "meaning": "觀眾",
-          "example": "관객이 많이 모였습니다.",
-          "exampleTranslation": "觀眾聚集了很多。",
-          "level": "3"
+          "word": "活性化",
+          "reading": "kasseika",
+          "meaning": "活化、振興",
+          "example": "地域の活性化が必要です。",
+          "exampleTranslation": "需要振興地方。"
         },
         {
-          "word": "결정",
-          "reading": "gyeoljeong",
-          "meaning": "決定",
-          "example": "중요한 결정을 내렸습니다.",
-          "exampleTranslation": "做出了重要的決定。",
-          "level": "4"
-        },
-        {
-          "word": "만족",
-          "reading": "manjok",
-          "meaning": "滿足",
-          "example": "팬들이 만족하고 있습니다.",
-          "exampleTranslation": "粉絲們感到滿足。",
-          "level": "3"
+          "word": "参加者",
+          "reading": "sankasha",
+          "meaning": "參加者",
+          "example": "多くの参加者がいます。",
+          "exampleTranslation": "有很多參加者。"
         }
       ],
       "grammar": [
         {
-          "pattern": "~기 위해서",
-          "explanation": "表示目的或原因，通常用於動詞後面。",
-          "example": "사람들을 모으기 위해서 공연을 합니다.",
-          "exampleTranslation": "為了聚集人們而舉行表演。",
-          "level": "3"
+          "pattern": "〜に招待する",
+          "explanation": "表示邀請某人參加某個活動。",
+          "example": "彼は友達にパーティーに招待しました。",
+          "exampleTranslation": "他邀請朋友參加派對。",
+          "level": "N3"
         },
         {
-          "pattern": "아/어야 하다",
-          "explanation": "表示必要性或義務。",
-          "example": "공연을 잘 보려면 일찍 가야 합니다.",
-          "exampleTranslation": "為了好好欣賞表演，必須早去。",
-          "level": "3"
+          "pattern": "〜で無料",
+          "explanation": "表示某個活動的入場是免費的。",
+          "example": "この映画はで無料です。",
+          "exampleTranslation": "這部電影是免費的。",
+          "level": "N4"
         },
         {
-          "pattern": "~에 따라",
-          "explanation": "表示根據某事物或依據某些條件。",
-          "example": "관객 수에 따라 좌석이 조정됩니다.",
-          "exampleTranslation": "根據觀眾人數調整座位。",
-          "level": "4"
+          "pattern": "〜を期待する",
+          "explanation": "表示對某事感到期待。",
+          "example": "私は新しいアルバムを期待しています。",
+          "exampleTranslation": "我期待新專輯的發布。",
+          "level": "N2"
         },
         {
-          "pattern": "처럼",
-          "explanation": "表示類似或像某事物的用法。",
-          "example": "K팝처럼 인기가 많습니다.",
-          "exampleTranslation": "像K-pop一樣受歡迎。",
-          "level": "3"
+          "pattern": "〜を感謝する",
+          "explanation": "表示對某人或某事表示感謝。",
+          "example": "私は彼に感謝しています。",
+          "exampleTranslation": "我對他表示感謝。",
+          "level": "N4"
         },
         {
-          "pattern": "~고 있다",
-          "explanation": "表示正在進行的動作或狀態。",
-          "example": "사람들이 공연을 보고 있습니다.",
-          "exampleTranslation": "人們正在看表演。",
-          "level": "2"
+          "pattern": "〜が必要です",
+          "explanation": "表示某事是必要的。",
+          "example": "地域の活性化が必要です。",
+          "exampleTranslation": "需要振興地方。",
+          "level": "N4"
         }
       ],
       "quiz": [
         {
           "type": "choice",
-          "question": "삼성전자는 무엇을 생중계합니까?",
+          "question": "中島卓偉は水戸市民を___に招待しました。",
           "options": [
-            "K팝 공연",
-            "힙합 공연",
-            "영화",
-            "드라마"
-          ],
-          "correctAnswer": 1,
-          "optionsTranslation": [
-            "K-pop表演",
-            "嘻哈表演",
-            "電影",
-            "劇集"
-          ],
-          "explanation": "三星電子正在進行嘻哈表演的直播。",
-          "translation": "三星電子直播的是什麼？"
-        },
-        {
-          "type": "choice",
-          "question": "FAST 콘텐츠는 무엇을 강화합니까?",
-          "options": [
-            "기술",
-            "관객",
-            "콘텐츠",
-            "아티스트"
-          ],
-          "correctAnswer": 2,
-          "optionsTranslation": [
-            "技術",
-            "觀眾",
-            "內容",
-            "藝術家"
-          ],
-          "explanation": "FAST內容的強化是三星電子的一個策略。",
-          "translation": "FAST內容加強的是什麼？"
-        },
-        {
-          "type": "choice",
-          "question": "사람들은 공연을 어떻게 합니까?",
-          "options": [
-            "기다립니다",
-            "바로갑니다",
-            "안갑니다",
-            "잊습니다"
+            "イベント",
+            "映画",
+            "旅行",
+            "パーティー"
           ],
           "correctAnswer": 0,
           "optionsTranslation": [
-            "等待",
-            "直接去",
-            "不去",
-            "忘記"
+            "活動",
+            "電影",
+            "旅行",
+            "派對"
           ],
-          "explanation": "人們在期待表演的到來。",
-          "translation": "人們對表演怎麼做？"
+          "explanation": "中島卓偉是邀請水戶市民參加活動。",
+          "translation": "中島卓偉邀請水戶市民參加___。"
+        },
+        {
+          "type": "choice",
+          "question": "このイベントは___です。",
+          "options": [
+            "高い",
+            "楽しい",
+            "無料",
+            "遅い"
+          ],
+          "correctAnswer": 2,
+          "optionsTranslation": [
+            "昂貴的",
+            "有趣的",
+            "免費的",
+            "遲到的"
+          ],
+          "explanation": "這個活動是免費的，所以選擇正確的選項。",
+          "translation": "這個活動是___。"
+        },
+        {
+          "type": "choice",
+          "question": "市長は中島に___のコメントをしました。",
+          "options": [
+            "感謝",
+            "悪い",
+            "特別",
+            "長い"
+          ],
+          "correctAnswer": 0,
+          "optionsTranslation": [
+            "感謝",
+            "壞",
+            "特別",
+            "長"
+          ],
+          "explanation": "市長對中島卓偉表示感謝，所以選擇正確的選項。",
+          "translation": "市長對中島___的評論。"
         }
       ],
-      "added_date": "2026-11-23"
-    }
-  ],
-  "japanese": [
+      "added_date": "2026-12-07"
+    },
     {
       "title": "【ライブレポート】FUNKY MONKEY BΛBY’S、デビュー20周年のフィナーレ公演！アンコールにはDJケミカルがサプライズ出演 - Yahoo!ニュース",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tTHdBdHpsMlJ5ZVp2dVB4UWJRV1o4NElpSGNDbVBfV0Zpa2pCZF9lU3hUZzNIOVJQZW13c1J1Ym1sV1BqZ1RuQ2pTc0tORk9DWm55aDA1TndXSzVqNDAwYXBjSGtaQkNvQXd3T1JjTFpScDlLSDRBV0o1bWh4Qm8?oc=5",
