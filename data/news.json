@@ -1,7 +1,244 @@
 {
-  "last_updated": "2026-12-08T07:59:55.818550",
-  "date": "2026-12-08",
+  "last_updated": "2026-12-09T07:26:08.941583",
+  "date": "2026-12-09",
   "korean": [
+    {
+      "title": "\"K팝 아이돌 콘서트 가려고 아빠의 北훈장을 팔았어요\" - 노컷뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBSMTJnU1RaR2JSeHZ1bzZZZEIybV9SVkJJQ1d3dllhU2x0QmpyN2hGSkFwN3I5cFR3OVdSV25tWnY0cnp3cElIS2tvcGNmam96dWc?oc=5",
+      "published": "Wed, 09 Dec 2026 00:47:49 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTFBSMTJnU1RaR2JSeHZ1bzZZZEIybV9SVkJJQ1d3dllhU2x0QmpyN2hGSkFwN3I5cFR3OVdSV25tWnY0cnp3cElIS2tvcGNmam96dWc?oc=5\" target=\"_blank\">\"K팝 아이돌 콘서트 가려고 아빠의 北훈장을 팔았어요\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">노컷뉴스</font>",
+      "source": "노컷뉴스",
+      "fullContent": {
+        "beginner": "K팝 아이돌 콘서트가 너무 좋습니다. 한 학생이 아버지의 북훈장을 팔았습니다. 그 이유는 콘서트에 가기 위해서입니다.",
+        "intermediate": "한 학생이 K팝 아이돌 콘서트에 가기 위해 아버지의 북훈장을 팔았습니다. 이 학생은 콘서트를 너무 가고 싶었습니다. 그래서 부모님의 허락 없이 물건을 팔았습니다. 이 사건은 많은 사람들에게 충격을 주었습니다.",
+        "advanced": "최근에 한 학생이 K팝 아이돌 콘서트에 가기 위해 아버지의 북훈장을 팔았다는 뉴스가 전해졌습니다. 이 학생은 콘서트에 대한 열망이 매우 컸고, 아버지에게 이 사실을 숨겼습니다. 결국, 이 행동은 많은 사람들에게 논란을 일으켰고, 가족의 가치에 대한 질문을 불러일으켰습니다. 이러한 행동이 과연 정당한 것인지에 대한 다양한 의견이 제기되고 있습니다.",
+        "original": "K팝 아이돌 콘서트 가려고 아빠의 北훈장을 팔았어요",
+        "titleTranslation": "為了去K-pop偶像的演唱會，賣掉了爸爸的北勳章",
+        "translations": {
+          "beginner": [
+            "K-pop偶像演唱會很好。",
+            "一名學生賣掉了父親的北勳章。",
+            "原因是為了去演唱會。"
+          ],
+          "intermediate": [
+            "一名學生為了去K-pop偶像演唱會賣掉了父親的北勳章。",
+            "這名學生非常想去演唱會。",
+            "所以他沒有告訴父母就賣了東西。",
+            "這件事讓很多人感到震驚。"
+          ],
+          "advanced": [
+            "最近有消息稱，一名學生為了去K-pop偶像演唱會賣掉了父親的北勳章。",
+            "這名學生對於演唱會的渴望非常強烈，並且隱瞞了這件事情。",
+            "最終，這一行為引發了許多人的爭議，並引發了對家庭價值觀的質疑。",
+            "對於這種行為是否正當，各種意見被提出來。"
+          ]
+        }
+      },
+      "vocabulary": [
+        {
+          "word": "콘서트",
+          "reading": "konseoteu",
+          "meaning": "音樂會",
+          "example": "K팝 콘서트는 항상 인기가 많습니다.",
+          "exampleTranslation": "K-pop音樂會總是非常受歡迎。",
+          "level": "3"
+        },
+        {
+          "word": "아이돌",
+          "reading": "aidol",
+          "meaning": "偶像",
+          "example": "그 아이돌은 많은 팬이 있습니다.",
+          "exampleTranslation": "那位偶像有很多粉絲。",
+          "level": "2"
+        },
+        {
+          "word": "팔다",
+          "reading": "palda",
+          "meaning": "賣",
+          "example": "그는 오래된 책을 팔았습니다.",
+          "exampleTranslation": "他賣了舊書。",
+          "level": "1"
+        },
+        {
+          "word": "아버지",
+          "reading": "abeoji",
+          "meaning": "父親",
+          "example": "아버지는 저에게 많은 것을 가르쳐 주셨습니다.",
+          "exampleTranslation": "父親教了我很多東西。",
+          "level": "1"
+        },
+        {
+          "word": "북훈장",
+          "reading": "bukhunjang",
+          "meaning": "北勳章",
+          "example": "북훈장은 매우 귀한 상입니다.",
+          "exampleTranslation": "北勳章是一個非常珍貴的獎項。",
+          "level": "6"
+        },
+        {
+          "word": "학생",
+          "reading": "haksaeng",
+          "meaning": "學生",
+          "example": "그 학생은 매우 열심히 공부합니다.",
+          "exampleTranslation": "那名學生非常努力地學習。",
+          "level": "1"
+        },
+        {
+          "word": "가고 싶다",
+          "reading": "gago sipda",
+          "meaning": "想去",
+          "example": "나는 그 콘서트에 가고 싶습니다.",
+          "exampleTranslation": "我想去那場音樂會。",
+          "level": "2"
+        },
+        {
+          "word": "충격",
+          "reading": "chunggyeok",
+          "meaning": "衝擊",
+          "example": "그 사건은 많은 사람들에게 충격을 주었습니다.",
+          "exampleTranslation": "那件事件給很多人帶來了衝擊。",
+          "level": "4"
+        },
+        {
+          "word": "가족",
+          "reading": "gajok",
+          "meaning": "家庭",
+          "example": "가족은 중요한 존재입니다.",
+          "exampleTranslation": "家庭是重要的存在。",
+          "level": "1"
+        },
+        {
+          "word": "의견",
+          "reading": "uigyeon",
+          "meaning": "意見",
+          "example": "사람들은 다양한 의견을 가지고 있습니다.",
+          "exampleTranslation": "人們有各種各樣的意見。",
+          "level": "3"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "V-기 위해서",
+          "explanation": "表示為了做某事而採取的行動。",
+          "example": "콘서트에 가기 위해서 팔았습니다.",
+          "exampleTranslation": "為了去音樂會而賣了。",
+          "level": "4"
+        },
+        {
+          "pattern": "V-지 않다",
+          "explanation": "表示否定，不做某事。",
+          "example": "부모님에게 말하지 않다.",
+          "exampleTranslation": "沒有告訴父母。",
+          "level": "2"
+        },
+        {
+          "pattern": "N-에 대해",
+          "explanation": "表示關於某事的內容。",
+          "example": "이 사건에 대해 이야기합니다.",
+          "exampleTranslation": "談論這個事件。",
+          "level": "3"
+        },
+        {
+          "pattern": "A-ㄴ/은 것 같다",
+          "explanation": "表示推測，似乎是某種狀態。",
+          "example": "그 학생은 많이 긴장한 것 같다.",
+          "exampleTranslation": "那名學生似乎很緊張。",
+          "level": "4"
+        },
+        {
+          "pattern": "V-고 싶다",
+          "explanation": "表示想做某事。",
+          "example": "나는 콘서트에 가고 싶다.",
+          "exampleTranslation": "我想去音樂會。",
+          "level": "2"
+        }
+      ],
+      "quiz": [
+        {
+          "type": "choice",
+          "question": "학생이 무엇을 팔았어요?",
+          "options": [
+            "북훈장",
+            "책",
+            "의자",
+            "음식"
+          ],
+          "correctAnswer": 0,
+          "optionsTranslation": [
+            "北勳章",
+            "書",
+            "椅子",
+            "食物"
+          ],
+          "explanation": "學生賣掉的是北勳章。",
+          "translation": "學生賣了什麼？"
+        },
+        {
+          "type": "choice",
+          "question": "왜 학생은 북훈장을 팔았어요?",
+          "options": [
+            "친구를 위해서",
+            "여행을 위해서",
+            "콘서트를 위해서",
+            "공부를 위해서"
+          ],
+          "correctAnswer": 2,
+          "optionsTranslation": [
+            "為了朋友",
+            "為了旅行",
+            "為了音樂會",
+            "為了學習"
+          ],
+          "explanation": "學生是為了去音樂會而賣掉北勳章。",
+          "translation": "為什麼學生賣掉了北勳章？"
+        },
+        {
+          "type": "choice",
+          "question": "이 사건은 무엇을 일으켰어요?",
+          "options": [
+            "논란",
+            "기쁨",
+            "슬픔",
+            "무관심"
+          ],
+          "correctAnswer": 0,
+          "optionsTranslation": [
+            "爭議",
+            "快樂",
+            "悲傷",
+            "不關心"
+          ],
+          "explanation": "這件事情引發了爭議。",
+          "translation": "這件事件引發了什麼？"
+        },
+        {
+          "type": "reorder",
+          "question": "문장을 재배열하세요.",
+          "words": [
+            "팔았다",
+            "학생이",
+            "북훈장을"
+          ],
+          "correctAnswer": "학생이 북훈장을 팔았다.",
+          "explanation": "正確的語序是：學生賣掉了北勳章。",
+          "translation": "請重組以下句子。"
+        },
+        {
+          "type": "reorder",
+          "question": "문장을 재배열하세요.",
+          "words": [
+            "콘서트에",
+            "가고",
+            "싶다",
+            "학생이"
+          ],
+          "correctAnswer": "학생이 콘서트에 가고 싶다.",
+          "explanation": "正確的語序是：學生想去音樂會。",
+          "translation": "請重組以下句子。"
+        }
+      ],
+      "added_date": "2026-12-09"
+    },
     {
       "title": "[K-팝] BTS 동남아 투어 경제 효과…항공·호텔 급증 속 베트남은 왜 제외됐나 - 굿모닝베트남미디어",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9kNzFMS3NtbzV0YXFHSUdyNXA1RS1zcGFmVGYzOXlGcUZBS2xZSUxxeU10aERRZE0wZjd6NjlKR1l1RHdwNGhfWmpXMHlTNGZHRXMzUGJXVVMzT3p2MklPWUs1Ti11NW1XOEVZMlEwZ0o?oc=5",
@@ -1783,221 +2020,6 @@
       "added_date": "2026-12-01"
     },
     {
-      "title": "\"내 아이돌 보러 한국방문만 여섯번\"중국 K팝 팬들, \"이제 자국에서 공연 보고 싶다\"[K-EYES] - 스타뉴스",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5YRTJQaFVkNnBfTnVsbnlFRmczMzl3YW50Y0lWeVpYZ0lZZF9jNE9rN3NGRi1QUE5xVmdrUkFVRlZ4aDdYTWpwWUg5cVEyVk1YU0VuNnlFVUJTQ21OM3JjUUJjbVU5M1dNeDNIUHVURWNnOV9a?oc=5",
-      "published": "Wed, 25 Nov 2026 06:50:07 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE5YRTJQaFVkNnBfTnVsbnlFRmczMzl3YW50Y0lWeVpYZ0lZZF9jNE9rN3NGRi1QUE5xVmdrUkFVRlZ4aDdYTWpwWUg5cVEyVk1YU0VuNnlFVUJTQ21OM3JjUUJjbVU5M1dNeDNIUHVURWNnOV9a?oc=5\" target=\"_blank\">\"내 아이돌 보러 한국방문만 여섯번\"중국 K팝 팬들, \"이제 자국에서 공연 보고 싶다\"[K-EYES]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">스타뉴스</font>",
-      "source": "스타뉴스",
-      "fullContent": {
-        "beginner": "중국의 K팝 팬들이 한국에 여섯 번 갔어요. 그들은 아이돌을 보러 갔어요. 이제 자국에서 공연을 보고 싶어요.",
-        "intermediate": "중국의 K팝 팬들은 한국을 여섯 번 방문했다고 밝혔습니다. 그들은 한국에서 좋아하는 아이돌의 공연을 보았다고 합니다. 하지만 이제 그들은 자국에서 공연을 보고 싶다고 말했습니다. 이러한 요구는 K팝의 인기가 높아지면서 생겨났습니다. 팬들은 자국에서 더 많은 공연이 열리기를 희망하고 있습니다.",
-        "advanced": "중국의 K팝 팬들이 한국을 여섯 번 방문한 이유는 그들이 좋아하는 아이돌을 보기 위해서입니다. 그러나 이제 그들은 자국에서도 K팝 공연을 보고 싶다는 의견을 내놓고 있습니다. 이러한 현상은 K팝의 글로벌 인기가 커지면서 발생했습니다. 팬들은 자국에서의 공연이 K팝 아티스트와 팬들 간의 거리를 줄일 것이라고 믿고 있습니다. 따라서 K팝 아티스트들은 해외 공연을 더욱 많이 계획해야 할 필요가 있습니다.",
-        "original": "내 아이돌 보러 한국방문만 여섯번 중국 K팝 팬들, 이제 자국에서 공연 보고 싶다[K-EYES]",
-        "titleTranslation": "「為了看我的偶像，來韓國已經六次」中國K-pop粉絲們，現在想在自己國家看演唱會",
-        "translations": {
-          "beginner": [
-            "中國的K-pop粉絲們來韓國已經六次了。",
-            "他們是為了看偶像而來的。",
-            "現在他們想在自己國家看演唱會。"
-          ],
-          "intermediate": [
-            "中國的K-pop粉絲們表示，他們已經訪問了韓國六次。",
-            "他們在韓國看了自己喜愛的偶像演出。",
-            "但是現在他們表示，希望能在自己國家看到演唱會。",
-            "這種需求是隨著K-pop人氣的上升而產生的。",
-            "粉絲們希望自己的國家能舉辦更多的演出。"
-          ],
-          "advanced": [
-            "中國的K-pop粉絲因為喜愛的偶像而來韓國六次。",
-            "然而，他們現在表示希望在自己國家也能看到K-pop演出。",
-            "這一現象是隨著K-pop的全球人氣增長而出現的。",
-            "粉絲們相信，在自己國家舉辦的演出會縮短偶像與粉絲之間的距離。",
-            "因此，K-pop藝人需要計劃更多的海外演出。",
-            "這樣才能滿足粉絲們的期待和需求。"
-          ]
-        }
-      },
-      "vocabulary": [
-        {
-          "word": "팬",
-          "reading": "paen",
-          "meaning": "粉絲",
-          "example": "나는 K팝 팬이에요.",
-          "exampleTranslation": "我是一名K-pop粉絲。",
-          "level": "2"
-        },
-        {
-          "word": "방문",
-          "reading": "bangmun",
-          "meaning": "訪問",
-          "example": "한국을 방문하고 싶어요.",
-          "exampleTranslation": "我想訪問韓國。",
-          "level": "2"
-        },
-        {
-          "word": "공연",
-          "reading": "gongyeon",
-          "meaning": "演出",
-          "example": "그들의 공연이 기대돼요.",
-          "exampleTranslation": "我期待他們的演出。",
-          "level": "3"
-        },
-        {
-          "word": "아이돌",
-          "reading": "aidol",
-          "meaning": "偶像",
-          "example": "내 아이돌은 BTS예요.",
-          "exampleTranslation": "我的偶像是BTS。",
-          "level": "2"
-        },
-        {
-          "word": "이제",
-          "reading": "ije",
-          "meaning": "現在",
-          "example": "이제 가야 해요.",
-          "exampleTranslation": "我現在必須走了。",
-          "level": "1"
-        },
-        {
-          "word": "보고 싶다",
-          "reading": "bogo sipda",
-          "meaning": "想看",
-          "example": "그 영화를 보고 싶어요.",
-          "exampleTranslation": "我想看那部電影。",
-          "level": "2"
-        },
-        {
-          "word": "국가",
-          "reading": "gukga",
-          "meaning": "國家",
-          "example": "내 국가는 중국이에요.",
-          "exampleTranslation": "我的國家是中國。",
-          "level": "2"
-        },
-        {
-          "word": "생기다",
-          "reading": "saenggida",
-          "meaning": "產生",
-          "example": "이 문제가 생겼어요.",
-          "exampleTranslation": "這個問題產生了。",
-          "level": "3"
-        },
-        {
-          "word": "요구",
-          "reading": "yogu",
-          "meaning": "要求",
-          "example": "팬들의 요구를 들어야 해요.",
-          "exampleTranslation": "我們需要滿足粉絲的要求。",
-          "level": "4"
-        },
-        {
-          "word": "계획하다",
-          "reading": "gyehoekhada",
-          "meaning": "計劃",
-          "example": "내년 여행을 계획하고 있어요.",
-          "exampleTranslation": "我在計劃明年的旅行。",
-          "level": "3"
-        }
-      ],
-      "grammar": [
-        {
-          "pattern": "Verb + 고 싶다",
-          "explanation": "表示想要做某事。",
-          "example": "나는 한국어를 배우고 싶다.",
-          "exampleTranslation": "我想學習韓文。",
-          "level": "2"
-        },
-        {
-          "pattern": "Noun + 이다/가 아니다",
-          "explanation": "用於斷定名詞的身份或狀態。",
-          "example": "그는 학생이다.",
-          "exampleTranslation": "他是學生。",
-          "level": "1"
-        },
-        {
-          "pattern": "Verb + (으)면",
-          "explanation": "表示條件，若…則…。",
-          "example": "비가 오면 집에 있을 거예요.",
-          "exampleTranslation": "如果下雨，我會待在家裡。",
-          "level": "3"
-        },
-        {
-          "pattern": "Noun + 때문에",
-          "explanation": "表示原因或理由。",
-          "example": "늦게 일어났기 때문에 지각했어요.",
-          "exampleTranslation": "因為起晚了，所以遲到了。",
-          "level": "3"
-        },
-        {
-          "pattern": "Verb + (으)러 가다/오다",
-          "explanation": "表示去/來做某事。",
-          "example": "나는 친구를 만나러 간다.",
-          "exampleTranslation": "我去見朋友。",
-          "level": "3"
-        }
-      ],
-      "quiz": [
-        {
-          "type": "choice",
-          "question": "중국의 K팝 팬들은 몇 번 한국을 방문했나요?",
-          "options": [
-            "다섯 번",
-            "여섯 번",
-            "일곱 번",
-            "네 번"
-          ],
-          "correctAnswer": 1,
-          "optionsTranslation": [
-            "五次",
-            "六次",
-            "七次",
-            "四次"
-          ],
-          "explanation": "根據新聞標題，中國的K-pop粉絲們來韓國已經六次。",
-          "translation": "中國的K-pop粉絲們來韓國已經幾次？"
-        },
-        {
-          "type": "choice",
-          "question": "팬들은 이제 무엇을 보고 싶다고 했나요?",
-          "options": [
-            "한국에서 공연",
-            "중국에서 공연",
-            "일본에서 공연",
-            "미국에서 공연"
-          ],
-          "correctAnswer": 1,
-          "optionsTranslation": [
-            "在韓國的演出",
-            "在中國的演出",
-            "在日本的演出",
-            "在美國的演出"
-          ],
-          "explanation": "粉絲們表示希望在自己的國家看到演出。",
-          "translation": "粉絲們現在想看什麼？"
-        },
-        {
-          "type": "choice",
-          "question": "K팝의 인기가 무엇을 증가시켰나요?",
-          "options": [
-            "방문",
-            "공연",
-            "팬",
-            "요구"
-          ],
-          "correctAnswer": 3,
-          "optionsTranslation": [
-            "訪問",
-            "演出",
-            "粉絲",
-            "要求"
-          ],
-          "explanation": "K-pop的流行使得粉絲的要求增加了。",
-          "translation": "K-pop的流行使什麼增加了？"
-        }
-      ],
-      "added_date": "2026-11-29"
-    },
-    {
       "title": "리센느 콘서트 직접 연다...쿠팡플레이, K팝으로 찾은 새 영토 [엔터그알] - MTN 머니투데이방송",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5aX1NoOV9fdWhyNmhmWG1WMWdLWngyaFdIZ1F5Y2lla0p0N1Q3ZVVvMkpFLUxpZEVnVmZ1TVA5T0x2ajRONEtPWndHTFVwNk9oN3RqblBRUUh6MnA4Sm5j?oc=5",
       "published": "Sat, 28 Nov 2026 00:00:30 GMT",
@@ -2659,236 +2681,218 @@
         }
       ],
       "added_date": "2026-11-26"
-    },
+    }
+  ],
+  "japanese": [
     {
-      "title": "[단독]이틀이면 야구장서 공연장 변신…도쿄돔은 327일 '쌩쌩' 풀가동[K팝 종주국의 빈 무대③] - 아시아경제",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1DWEdnWDdnZkJWdU9JQzhfaExMX3lsd2VhSWgyRS1uN005c3BDYldnVVd0eFROczBEcmZWM0JnZUR3RGQ3dnk2OTdHZTVPSFdsQU01eDRNSEs1REZhSEdUWQ?oc=5",
-      "published": "Wed, 25 Nov 2026 04:00:36 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE1DWEdnWDdnZkJWdU9JQzhfaExMX3lsd2VhSWgyRS1uN005c3BDYldnVVd0eFROczBEcmZWM0JnZUR3RGQ3dnk2OTdHZTVPSFdsQU01eDRNSEs1REZhSEdUWQ?oc=5\" target=\"_blank\">[단독]이틀이면 야구장서 공연장 변신…도쿄돔은 327일 '쌩쌩' 풀가동[K팝 종주국의 빈 무대③]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">아시아경제</font>",
-      "source": "아시아경제",
+      "title": "「カウントダウン ミュージカルコンサート 2026-2027」歌唱曲明らかに、ライブ配信も決定 - ナタリー",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9JSEs4OEtyRU9yU0t1c2NPOU5xSlF5WUtodk5kOEt0YnFQNjJzMmR5MExaYWo5SXJCSUR2TVFGZFFFYkdLbS1BQk9OeDY?oc=5",
+      "published": "Wed, 09 Dec 2026 03:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTEFVX3lxTE9JSEs4OEtyRU9yU0t1c2NPOU5xSlF5WUtodk5kOEt0YnFQNjJzMmR5MExaYWo5SXJCSUR2TVFGZFFFYkdLbS1BQk9OeDY?oc=5\" target=\"_blank\">「カウントダウン ミュージカルコンサート 2026-2027」歌唱曲明らかに、ライブ配信も決定</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ナタリー</font>",
+      "source": "ナタリー",
       "fullContent": {
-        "beginner": "도쿄돔은 야구장입니다. 그러나 공연장으로도 사용됩니다. 이틀이면 변신할 수 있습니다.",
-        "intermediate": "도쿄돔은 야구장으로 유명하지만, 공연장으로도 많이 사용됩니다. 이곳은 이틀 만에 야구장에서 공연장으로 변신할 수 있습니다. 도쿄돔은 1년 중 327일 동안 다양한 공연을 개최합니다.",
-        "advanced": "도쿄돔은 일본의 대표적인 야구장으로 잘 알려져 있지만, 최근에는 공연장으로서의 역할도 중요해지고 있습니다. 이곳은 단 이틀 만에 야구장에서 공연장으로 변신할 수 있는 놀라운 시설을 갖추고 있습니다. 도쿄돔은 1년 중 327일 동안 다양한 K-POP 공연과 이벤트를 개최하며, 이로 인해 많은 관광객이 찾는 명소로 자리 잡고 있습니다. 이러한 변화는 일본의 공연 문화에 큰 영향을 미치고 있습니다.",
-        "original": "[단독]이틀이면 야구장서 공연장 변신…도쿄돔은 327일 '쌩쌩' 풀가동[K팝 종주국의 빈 무대③]",
-        "titleTranslation": "[獨家]兩天即可從棒球場轉變為演唱會場地…東京巨蛋全年327天全力運轉[K-POP 之國的空舞台③]",
+        "beginner": "カウントダウンミュージカルコンサートがあります。2026年と2027年の歌が発表されました。ライブ配信もあります。",
+        "intermediate": "「カウントダウン ミュージカルコンサート 2026-2027」では、多くの歌唱曲が発表されました。このコンサートは、特別なイベントです。ライブ配信も決定しましたので、全国のファンが楽しめます。詳細は後日発表される予定です。",
+        "advanced": "「カウントダウン ミュージカルコンサート 2026-2027」が、今注目を集めています。このコンサートでは、多様な楽曲が披露されることが明らかになりました。加えて、ライブ配信が決定したため、全国のファンがその瞬間を共に楽しむことができるでしょう。特に、音楽や演出に関する詳細は、今後の発表が待たれます。ミュージカルファンにとっては、見逃せないイベントと言えます。",
+        "original": "「カウントダウン ミュージカルコンサート 2026-2027」歌唱曲明らかに、ライブ配信も決定 - ナタリー",
+        "titleTranslation": "「倒數音樂劇音樂會 2026-2027」演唱曲目揭曉，決定直播",
         "translations": {
           "beginner": [
-            "東京巨蛋是棒球場。",
-            "但是也用作演唱會場地。",
-            "只需兩天就能變身。"
+            "有倒數音樂劇音樂會。",
+            "2026年和2027年的歌發表了。",
+            "還有直播。"
           ],
           "intermediate": [
-            "東京巨蛋以棒球場而聞名，但也經常用作演唱會場地。",
-            "這裡可以在兩天內從棒球場變身為演唱會場地。",
-            "東京巨蛋一年中舉辦各種演出達327天。"
+            "「倒數音樂劇音樂會2026-2027」發表了許多歌曲。",
+            "這是一個特別的活動。",
+            "由於決定直播，粉絲們可以享受。",
+            "詳細資訊將在稍後公布。"
           ],
           "advanced": [
-            "東京巨蛋雖然是日本著名的棒球場，但最近在演唱會場地方面的角色也變得越來越重要。",
-            "這裡擁有在短短兩天內就能從棒球場轉變為演唱會場地的驚人設施。",
-            "東京巨蛋一年中舉辦各種K-POP演出和活動達327天，因而成為眾多遊客造訪的景點。",
-            "這一變化對日本的演出文化產生了深遠的影響。"
+            "「倒數音樂劇音樂會2026-2027」目前受到關注。",
+            "在這個音樂會上，許多歌曲將被演出。",
+            "此外，因為決定了直播，所有粉絲都能一起享受那一刻。",
+            "特別是有關音樂和演出的詳細資訊，將在未來的公告中進一步透露。",
+            "對於音樂劇迷來說，這無疑是一個不容錯過的活動。"
           ]
         }
       },
       "vocabulary": [
         {
-          "word": "야구장",
-          "reading": "yagujang",
-          "meaning": "棒球場",
-          "example": "야구장에서 경기를 봤습니다.",
-          "exampleTranslation": "我在棒球場看了比賽。",
-          "level": "3"
+          "word": "カウントダウン",
+          "reading": "kauntodaun",
+          "meaning": "倒數",
+          "example": "カウントダウンが始まります。",
+          "exampleTranslation": "倒數開始了。"
         },
         {
-          "word": "공연장",
-          "reading": "gongyeonjang",
-          "meaning": "演唱會場地",
-          "example": "공연장에서 콘서트를 열었습니다.",
-          "exampleTranslation": "在演唱會場地舉辦了音樂會。",
-          "level": "3"
+          "word": "ミュージカル",
+          "reading": "myu-jikaru",
+          "meaning": "音樂劇",
+          "example": "ミュージカルが大好きです。",
+          "exampleTranslation": "我非常喜歡音樂劇。"
         },
         {
-          "word": "변신",
-          "reading": "byeonsin",
-          "meaning": "變身",
-          "example": "그 로봇은 사람으로 변신할 수 있습니다.",
-          "exampleTranslation": "那個機器人可以變身為人。",
-          "level": "3"
+          "word": "コンサート",
+          "reading": "konsa-to",
+          "meaning": "音樂會",
+          "example": "コンサートは楽しかったです。",
+          "exampleTranslation": "音樂會非常有趣。",
+          "level": "N4"
         },
         {
-          "word": "일년",
-          "reading": "ilnyeon",
-          "meaning": "一年",
-          "example": "일년 동안 여행을 계획하고 있습니다.",
-          "exampleTranslation": "我正在計劃一年的旅行。",
-          "level": "1"
+          "word": "歌唱曲",
+          "reading": "kashoukyoku",
+          "meaning": "歌曲",
+          "example": "新しい歌唱曲が発表されました。",
+          "exampleTranslation": "新的歌曲已經發表。"
         },
         {
-          "word": "행사",
-          "reading": "haengsa",
-          "meaning": "活動",
-          "example": "행사에 참석하기 위해 갔습니다.",
-          "exampleTranslation": "我去參加活動。",
-          "level": "3"
+          "word": "ライブ配信",
+          "reading": "raibu haishin",
+          "meaning": "直播",
+          "example": "ライブ配信があります。",
+          "exampleTranslation": "將會有直播。"
         },
         {
-          "word": "관광객",
-          "reading": "gwangwanggaek",
-          "meaning": "遊客",
-          "example": "관광객이 많이 방문합니다.",
-          "exampleTranslation": "有很多遊客來訪。",
-          "level": "3"
+          "word": "ファン",
+          "reading": "fan",
+          "meaning": "粉絲",
+          "example": "多くのファンが集まりました。",
+          "exampleTranslation": "很多粉絲聚集在一起。",
+          "level": "N1"
         },
         {
-          "word": "문화",
-          "reading": "munhwa",
-          "meaning": "文化",
-          "example": "한국 문화를 배우고 싶습니다.",
-          "exampleTranslation": "我想學習韓國文化。",
-          "level": "3"
+          "word": "特別",
+          "reading": "tokubetsu",
+          "meaning": "特別",
+          "example": "特別なイベントです。",
+          "exampleTranslation": "這是一個特別的活動。",
+          "level": "N4"
         },
         {
-          "word": "영향",
-          "reading": "yeonghyang",
-          "meaning": "影響",
-          "example": "그 사건은 큰 영향을 미쳤습니다.",
-          "exampleTranslation": "那件事件產生了很大的影響。",
-          "level": "4"
+          "word": "詳細",
+          "reading": "shousai",
+          "meaning": "詳細",
+          "example": "詳細は後日発表されます。",
+          "exampleTranslation": "詳細會在以後公布。",
+          "level": "N1"
         },
         {
-          "word": "시설",
-          "reading": "siseol",
-          "meaning": "設施",
-          "example": "이곳은 좋은 시설이 있습니다.",
-          "exampleTranslation": "這裡有很好的設施。",
-          "level": "3"
+          "word": "楽しむ",
+          "reading": "tanoshimu",
+          "meaning": "享受",
+          "example": "皆で楽しむことができます。",
+          "exampleTranslation": "大家可以一起享受。",
+          "level": "N4"
         },
         {
-          "word": "주요",
-          "reading": "juyo",
-          "meaning": "主要的",
-          "example": "그는 주요 인물입니다.",
-          "exampleTranslation": "他是主要人物。",
-          "level": "4"
+          "word": "発表",
+          "reading": "happyou",
+          "meaning": "發表",
+          "example": "新しい情報を発表します。",
+          "exampleTranslation": "將發表新的資訊。",
+          "level": "N3"
         }
       ],
       "grammar": [
         {
-          "pattern": "V-(으)ㄹ 수 있다",
-          "explanation": "表示能力或可能性，可以翻譯為「能夠」或「可以」。",
-          "example": "그는 수영을 할 수 있습니다.",
-          "exampleTranslation": "他能游泳。",
-          "level": "3"
+          "pattern": "〜があります",
+          "explanation": "表示存在或發生某事。",
+          "example": "コンサートがあります。",
+          "exampleTranslation": "將舉行音樂會。",
+          "level": "N5"
         },
         {
-          "pattern": "N(이)다",
-          "explanation": "用來表示主語的狀態或性質，翻譯為「是」。",
-          "example": "이것은 책이다.",
-          "exampleTranslation": "這是一本書。",
-          "level": "1"
+          "pattern": "〜が決定する",
+          "explanation": "表示某事已經決定。",
+          "example": "ライブ配信が決定しました。",
+          "exampleTranslation": "直播已經決定。",
+          "level": "N2"
         },
         {
-          "pattern": "V-(으)면서",
-          "explanation": "同時進行兩個動作，翻譯為「一邊...一邊...」。",
-          "example": "음악을 들으면서 공부합니다.",
-          "exampleTranslation": "我一邊聽音樂一邊學習。",
-          "level": "3"
+          "pattern": "〜は〜です",
+          "explanation": "表示主題和描述的關係。",
+          "example": "これは特別なイベントです。",
+          "exampleTranslation": "這是一個特別的活動。",
+          "level": "N5"
         },
         {
-          "pattern": "V-(으)려고 하다",
-          "explanation": "表示意圖或計劃，翻譯為「打算...」。",
-          "example": "여행을 가려고 합니다.",
-          "exampleTranslation": "我打算去旅行。",
-          "level": "3"
+          "pattern": "〜が発表される",
+          "explanation": "表示某事被發表。",
+          "example": "詳細が発表されます。",
+          "exampleTranslation": "詳細將被發表。",
+          "level": "N2"
         },
         {
-          "pattern": "N에 대해",
-          "explanation": "表示對某事物的主題或話題，翻譯為「關於...」。",
-          "example": "이 책은 역사에 대해 이야기합니다.",
-          "exampleTranslation": "這本書講的是歷史。",
-          "level": "3"
+          "pattern": "〜ことができる",
+          "explanation": "表示能夠做某事。",
+          "example": "楽しむことができます。",
+          "exampleTranslation": "可以享受。",
+          "level": "N3"
         }
       ],
       "quiz": [
         {
           "type": "choice",
-          "question": "도쿄돔은 무엇으로 유명합니까?",
+          "question": "カウントダウンミュージカルコンサートは何年ですか？",
           "options": [
-            "영화관",
-            "야구장",
-            "공원",
-            "학교"
+            "2025年と2026年",
+            "2026年と2027年",
+            "2027年と2028年",
+            "2028年と2029年"
           ],
           "correctAnswer": 1,
           "optionsTranslation": [
-            "電影院",
-            "棒球場",
-            "公園",
-            "學校"
+            "2025年和2026年",
+            "2026年和2027年",
+            "2027年和2028年",
+            "2028年和2029年"
           ],
-          "explanation": "東京巨蛋以棒球場而聞名。",
-          "translation": "東京巨蛋是因為什麼而出名？"
+          "explanation": "正確な年は2026年と2027年です。",
+          "translation": "倒數音樂劇音樂會是什麼年份？"
         },
         {
           "type": "choice",
-          "question": "도쿄돔은 몇 일 동안 공연을 합니까?",
+          "question": "ライブ配信はどうなりましたか？",
           "options": [
-            "200일",
-            "300일",
-            "327일",
-            "365일"
-          ],
-          "correctAnswer": 2,
-          "optionsTranslation": [
-            "200天",
-            "300天",
-            "327天",
-            "365天"
-          ],
-          "explanation": "東京巨蛋一年中舉辦各種演出達327天。",
-          "translation": "東京巨蛋一年舉辦多少天的演出？"
-        },
-        {
-          "type": "choice",
-          "question": "야구장과 공연장을 무엇으로 변신할 수 있습니까?",
-          "options": [
-            "이틀",
-            "하루",
-            "일주일",
-            "한 달"
+            "決定した",
+            "中止された",
+            "延期された",
+            "発表された"
           ],
           "correctAnswer": 0,
           "optionsTranslation": [
-            "兩天",
-            "一天",
-            "一週",
-            "一個月"
+            "決定了",
+            "取消了",
+            "延遲了",
+            "發表了"
           ],
-          "explanation": "東京巨蛋可以在兩天內變身為演唱會場地。",
-          "translation": "棒球場可以在多少天內變成演唱會場地？"
+          "explanation": "ライブ配信は決定しました。",
+          "translation": "直播的情況如何？"
         },
         {
-          "type": "reorder",
-          "question": "다음 문장을 재조합하세요.",
-          "words": [
-            "공연",
-            "을",
-            "다양한",
-            "개최",
-            "한다",
-            "도쿄돔",
-            "에서"
+          "type": "choice",
+          "question": "このコンサートは特別ですか？",
+          "options": [
+            "はい、特別です",
+            "いいえ、普通です",
+            "はい、面白くないです",
+            "いいえ、興味がないです"
           ],
-          "correctAnswer": "도쿄돔에서 다양한 공연을 개최한다.",
-          "explanation": "正確的句子是「東京巨蛋舉辦各種演出。」",
-          "translation": "請重組以下句子。"
+          "correctAnswer": 0,
+          "optionsTranslation": [
+            "是的，很特別",
+            "不，普通",
+            "是的，不有趣",
+            "不，不感興趣"
+          ],
+          "explanation": "このコンサートは特別なイベントです。",
+          "translation": "這場音樂會特別嗎？"
         }
       ],
-      "added_date": "2026-11-25"
-    }
-  ],
-  "japanese": [
+      "added_date": "2026-12-09"
+    },
     {
       "title": "細野晴臣の両国国技館ライブOA決定、余韻に浸りたいあなたへ - ナタリー",
       "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE14R2MybzhlVUpjUEc5WmNhbHhXNUxncGxJT2lwakdYeDkzREdJcmtqcFBkWk9ZOGxMMTMzT1R2TDdqeXQ2Z2VNWFV1dFY?oc=5",
@@ -5708,215 +5712,6 @@
         }
       ],
       "added_date": "2026-11-26"
-    },
-    {
-      "title": "【ライブレポート】観客が世界の命運を決める、未来古代楽団が描く音楽ライブの物語体験（BARKS） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE14T3hFUUMzc25IbHBxSFZrRnJQZDZYVHVTMFNBSnB0N0d1dUx0S2VDMG5GclJpTmNyV1BuLVotNHJLbUtWSGwzOEgwRUJzNzlQRjhFNGE5eERSS2k0TnRqV0piaGN2aUtiMEdtX1o0cDNzUTB2Tm1qVE1uY1Rhd0E?oc=5",
-      "published": "Wed, 25 Nov 2026 00:46:46 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE14T3hFUUMzc25IbHBxSFZrRnJQZDZYVHVTMFNBSnB0N0d1dUx0S2VDMG5GclJpTmNyV1BuLVotNHJLbUtWSGwzOEgwRUJzNzlQRjhFNGE5eERSS2k0TnRqV0piaGN2aUtiMEdtX1o0cDNzUTB2Tm1qVE1uY1Rhd0E?oc=5\" target=\"_blank\">【ライブレポート】観客が世界の命運を決める、未来古代楽団が描く音楽ライブの物語体験（BARKS）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
-      "source": "Yahoo!ニュース",
-      "fullContent": {
-        "beginner": "未来古代楽団は音楽のグループです。観客はライブに来ます。彼らは楽しい時間を過ごします。",
-        "intermediate": "未来古代楽団は、観客が参加する音楽ライブを行います。このライブでは、観客の選択が世界の命運を決めることになります。音楽の力で、物語が進んでいきます。観客は様々なパフォーマンスを楽しむことができます。",
-        "advanced": "未来古代楽団の音楽ライブは、観客が物語の進行に影響を与えるユニークな体験を提供します。このライブイベントでは、観客の選択が直接的に世界の命運を左右するというコンセプトが採用されており、参加者は音楽を通じて一体感を感じることができます。新しい時代の音楽表現を通じて、未来と過去が交錯する瞬間を体感できる貴重な機会です。観客はその場での選択によって、さまざまなエンディングを楽しむことができ、まさにインタラクティブな演出が魅力となっています。",
-        "original": "【ライブレポート】観客が世界の命運を決める、未来古代楽団が描く音楽ライブの物語体験（BARKS）",
-        "titleTranslation": "【現場報告】觀眾決定世界的命運，未來古代樂團描繪的音樂現場故事體驗",
-        "translations": {
-          "beginner": [
-            "未來古代樂團是音樂的團體。",
-            "觀眾來到現場。",
-            "他們度過愉快的時光。"
-          ],
-          "intermediate": [
-            "未來古代樂團舉行觀眾參加的音樂現場表演。",
-            "在這次現場中，觀眾的選擇將決定世界的命運。",
-            "透過音樂的力量，故事將進展。",
-            "觀眾可以享受各種表演。"
-          ],
-          "advanced": [
-            "未來古代樂團的音樂現場提供了一種獨特的體驗，讓觀眾影響故事的進行。",
-            "此現場活動採用觀眾的選擇直接左右世界命運的概念，參加者能夠感受到音樂帶來的凝聚力。",
-            "透過新的時代音樂表達，觀眾能體驗到未來與過去交錯的瞬間。",
-            "觀眾可以通過當場選擇享受不同的結局，這正是互動演出的魅力所在。"
-          ]
-        }
-      },
-      "vocabulary": [
-        {
-          "word": "観客",
-          "reading": "kankyaku",
-          "meaning": "觀眾",
-          "example": "観客がたくさん来ました。",
-          "exampleTranslation": "很多觀眾來了。",
-          "level": "N3"
-        },
-        {
-          "word": "運命",
-          "reading": "unmei",
-          "meaning": "命運",
-          "example": "運命を変えることができます。",
-          "exampleTranslation": "可以改變命運。",
-          "level": "N1"
-        },
-        {
-          "word": "音楽",
-          "reading": "ongaku",
-          "meaning": "音樂",
-          "example": "音楽は私の好きなものです。",
-          "exampleTranslation": "音樂是我喜歡的東西。",
-          "level": "N5"
-        },
-        {
-          "word": "体験",
-          "reading": "taiken",
-          "meaning": "體驗",
-          "example": "新しい体験をしました。",
-          "exampleTranslation": "我有了一個新的體驗。",
-          "level": "N1"
-        },
-        {
-          "word": "物語",
-          "reading": "monogatari",
-          "meaning": "故事",
-          "example": "この物語は面白いです。",
-          "exampleTranslation": "這個故事很有趣。",
-          "level": "N3"
-        },
-        {
-          "word": "選択",
-          "reading": "sentaku",
-          "meaning": "選擇",
-          "example": "選択は重要です。",
-          "exampleTranslation": "選擇很重要。",
-          "level": "N3"
-        },
-        {
-          "word": "未来",
-          "reading": "mirai",
-          "meaning": "未來",
-          "example": "未来は明るいです。",
-          "exampleTranslation": "未來是光明的。",
-          "level": "N3"
-        },
-        {
-          "word": "パフォーマンス",
-          "reading": "pafōmansu",
-          "meaning": "表演",
-          "example": "彼のパフォーマンスは素晴らしかった。",
-          "exampleTranslation": "他的表演非常精彩。"
-        },
-        {
-          "word": "交錯",
-          "reading": "kōsaku",
-          "meaning": "交錯",
-          "example": "過去と未来が交錯します。",
-          "exampleTranslation": "過去和未來交錯。"
-        },
-        {
-          "word": "一体感",
-          "reading": "ittai kan",
-          "meaning": "一體感",
-          "example": "観客と一体感を感じました。",
-          "exampleTranslation": "感受到了與觀眾的共鳴。"
-        }
-      ],
-      "grammar": [
-        {
-          "pattern": "〜ことができる",
-          "explanation": "表示能夠做某事。",
-          "example": "運命を変えることができます。",
-          "exampleTranslation": "可以改變命運。",
-          "level": "N3"
-        },
-        {
-          "pattern": "〜に参加する",
-          "explanation": "表示參加某活動或事件。",
-          "example": "観客が音楽ライブに参加します。",
-          "exampleTranslation": "觀眾參加音樂現場。",
-          "level": "N4"
-        },
-        {
-          "pattern": "〜を通じて",
-          "explanation": "表示通過某種方式或媒介。",
-          "example": "音楽を通じて物語が進みます。",
-          "exampleTranslation": "透過音樂故事將進展。",
-          "level": "N2"
-        },
-        {
-          "pattern": "〜によって",
-          "explanation": "表示因為某事而導致的結果。",
-          "example": "観客の選択によって結末が変わります。",
-          "exampleTranslation": "結局因觀眾的選擇而改變。",
-          "level": "N2"
-        },
-        {
-          "pattern": "〜のような",
-          "explanation": "表示像某事物一樣。",
-          "example": "未来のような音楽です。",
-          "exampleTranslation": "像未來的音樂。",
-          "level": "N3"
-        }
-      ],
-      "quiz": [
-        {
-          "type": "choice",
-          "question": "未来古代楽団は何を描く？",
-          "options": [
-            "物語",
-            "映画",
-            "絵",
-            "漫画"
-          ],
-          "correctAnswer": 0,
-          "optionsTranslation": [
-            "故事",
-            "電影",
-            "畫",
-            "漫畫"
-          ],
-          "explanation": "未來古代樂團描繪的是音樂直播中的故事。",
-          "translation": "未來古代樂團描繪的是什麼？"
-        },
-        {
-          "type": "choice",
-          "question": "観客は何を決めますか？",
-          "options": [
-            "運命",
-            "未来",
-            "過去",
-            "音楽"
-          ],
-          "correctAnswer": 0,
-          "optionsTranslation": [
-            "命運",
-            "未來",
-            "過去",
-            "音樂"
-          ],
-          "explanation": "觀眾的選擇決定了世界的命運。",
-          "translation": "觀眾決定什麼？"
-        },
-        {
-          "type": "choice",
-          "question": "このライブの体験は何ですか？",
-          "options": [
-            "静かな",
-            "インタラクティブ",
-            "楽しくない",
-            "普通"
-          ],
-          "correctAnswer": 1,
-          "optionsTranslation": [
-            "安靜的",
-            "互動式的",
-            "不有趣的",
-            "普通的"
-          ],
-          "explanation": "這場音樂直播是互動式的，觀眾能夠參與進來。",
-          "translation": "這場現場體驗是什麼？"
-        }
-      ],
-      "added_date": "2026-11-25"
     }
   ]
 }
