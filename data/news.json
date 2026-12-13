@@ -1,7 +1,218 @@
 {
-  "last_updated": "2026-12-12T12:06:00.896878",
-  "date": "2026-12-12",
+  "last_updated": "2026-12-13T09:54:08.217116",
+  "date": "2026-12-13",
   "korean": [
+    {
+      "title": "RESCENE의 콘서트는 매진되었고, 재판매 가격은 엄청나게 높았습니다. - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB4RFJReTY5LVRDbHNHVG4wRF9kNENoRjA3eFAzYmhrSWo3TmZTOFoyZGNRNjVUVUhmS3Nuam01U0JqRmFTaXJ6cjhxVlVUbWMteXVzaUltWEc3UTVmZkFrUDBWeUVRQmZDT20wcXVBSExXMHFRU25qdXFnTGg?oc=5",
+      "published": "Sun, 13 Dec 2026 08:12:07 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTFB4RFJReTY5LVRDbHNHVG4wRF9kNENoRjA3eFAzYmhrSWo3TmZTOFoyZGNRNjVUVUhmS3Nuam01U0JqRmFTaXJ6cjhxVlVUbWMteXVzaUltWEc3UTVmZkFrUDBWeUVRQmZDT20wcXVBSExXMHFRU25qdXFnTGg?oc=5\" target=\"_blank\">RESCENE의 콘서트는 매진되었고, 재판매 가격은 엄청나게 높았습니다.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Vietnam.vn</font>",
+      "source": "Vietnam.vn",
+      "fullContent": {
+        "beginner": "RESCENE의 콘서트는 매우 인기가 많습니다. 많은 사람들이 티켓을 구매했습니다. 그래서 매진되었습니다.",
+        "intermediate": "RESCENE의 콘서트는 많은 팬들의 관심을 끌었습니다. 티켓은 빠르게 매진되었고, 재판매 가격이 매우 비쌌습니다. 팬들은 콘서트를 기다리고 있었습니다.",
+        "advanced": "RESCENE의 콘서트는 예상보다 훨씬 더 큰 인기를 끌었습니다. 모든 티켓이 빠르게 매진되었고, 그로 인해 재판매 시장에서 가격이 엄청나게 높아졌습니다. 많은 팬들이 원하는 자리의 티켓을 구하기 위해 경쟁이 치열했습니다. 콘서트에 대한 기대감이 커지면서, 사람들은 더욱더 티켓을 찾기 위해 노력하고 있습니다.",
+        "original": "RESCENE의 콘서트는 매진되었고, 재판매 가격은 엄청나게 높았습니다.",
+        "titleTranslation": "RESCENE的演唱會已經售罄，轉售價格極高。",
+        "translations": {
+          "beginner": [
+            "RESCENE的演唱會非常受歡迎。",
+            "很多人購買了票。",
+            "所以售罄了。"
+          ],
+          "intermediate": [
+            "RESCENE的演唱會吸引了許多粉絲的關注。",
+            "票很快就售罄了，轉售價格非常高。",
+            "粉絲們期待著演唱會。"
+          ],
+          "advanced": [
+            "RESCENE的演唱會比預期更受歡迎。",
+            "所有票很快就售罄了，因此轉售市場上的價格非常高。",
+            "許多粉絲為了獲得理想的位置正在激烈競爭。",
+            "隨著對演唱會的期待加大，人們也更加努力地尋找票。"
+          ]
+        }
+      },
+      "vocabulary": [
+        {
+          "word": "콘서트",
+          "reading": "konseoteu",
+          "meaning": "演唱會",
+          "example": "나는 콘서트에 갈 거예요.",
+          "exampleTranslation": "我將去演唱會。",
+          "level": "3"
+        },
+        {
+          "word": "매진",
+          "reading": "maejin",
+          "meaning": "售罄",
+          "example": "티켓이 매진되었습니다.",
+          "exampleTranslation": "票已經售罄。",
+          "level": "4"
+        },
+        {
+          "word": "재판매",
+          "reading": "jae panmae",
+          "meaning": "轉售",
+          "example": "재판매 가격이 비쌉니다.",
+          "exampleTranslation": "轉售價格很高。",
+          "level": "4"
+        },
+        {
+          "word": "팬",
+          "reading": "paen",
+          "meaning": "粉絲",
+          "example": "그는 RESCENE의 열렬한 팬입니다.",
+          "exampleTranslation": "他是RESCENE的熱情粉絲。",
+          "level": "2"
+        },
+        {
+          "word": "가격",
+          "reading": "gagyeok",
+          "meaning": "價格",
+          "example": "이 제품의 가격은 얼마인가요?",
+          "exampleTranslation": "這個產品的價格是多少？",
+          "level": "2"
+        },
+        {
+          "word": "인기",
+          "reading": "ingi",
+          "meaning": "人氣",
+          "example": "그 영화는 큰 인기를 끌었습니다.",
+          "exampleTranslation": "那部電影獲得了很高的人氣。",
+          "level": "3"
+        },
+        {
+          "word": "기대감",
+          "reading": "gidae-gam",
+          "meaning": "期待感",
+          "example": "그의 공연에 대한 기대감이 높습니다.",
+          "exampleTranslation": "對他的演出期待感高漲。",
+          "level": "4"
+        },
+        {
+          "word": "경쟁",
+          "reading": "gyeongjaeng",
+          "meaning": "競爭",
+          "example": "티켓을 얻기 위한 경쟁이 치열합니다.",
+          "exampleTranslation": "獲得票的競爭非常激烈。",
+          "level": "4"
+        },
+        {
+          "word": "자리",
+          "reading": "jari",
+          "meaning": "座位",
+          "example": "좋은 자리를 원합니다.",
+          "exampleTranslation": "我想要一個好的座位。",
+          "level": "2"
+        },
+        {
+          "word": "관심",
+          "reading": "gwansim",
+          "meaning": "關注",
+          "example": "많은 사람들이 그 콘서트에 관심을 가지고 있습니다.",
+          "exampleTranslation": "許多人對那場演唱會感興趣。",
+          "level": "3"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "는/은",
+          "explanation": "主題標記，表示句子的主題。",
+          "example": "RESCENE의 콘서트는 매진되었습니다.",
+          "exampleTranslation": "RESCENE的演唱會已經售罄。",
+          "level": "1"
+        },
+        {
+          "pattern": "고",
+          "explanation": "連接詞，用來連接兩個動作或狀態。",
+          "example": "팬들은 콘서트를 기대하고 있습니다.",
+          "exampleTranslation": "粉絲們期待著演唱會。",
+          "level": "2"
+        },
+        {
+          "pattern": "때문에",
+          "explanation": "因為，表示原因。",
+          "example": "매진되었기 때문에 재판매 가격이 높습니다.",
+          "exampleTranslation": "因為售罄，所以轉售價格高。",
+          "level": "4"
+        },
+        {
+          "pattern": "려고 하다",
+          "explanation": "表示意圖或計劃。",
+          "example": "나는 콘서트에 가려고 합니다.",
+          "exampleTranslation": "我打算去演唱會。",
+          "level": "3"
+        },
+        {
+          "pattern": "다시",
+          "explanation": "再次，表示重複或重新開始。",
+          "example": "다시 티켓을 구매하려고 합니다.",
+          "exampleTranslation": "我想再次購買票。",
+          "level": "1"
+        }
+      ],
+      "quiz": [
+        {
+          "type": "choice",
+          "question": "RESCENE의 콘서트는 어떤 상태였나요?",
+          "options": [
+            "매진",
+            "비어",
+            "취소",
+            "연기"
+          ],
+          "correctAnswer": 0,
+          "optionsTranslation": [
+            "售罄",
+            "空的",
+            "取消",
+            "延遲"
+          ],
+          "explanation": "這是對文章中提到的主要事實的問題。",
+          "translation": "RESCENE的演唱會是什麼狀態？"
+        },
+        {
+          "type": "choice",
+          "question": "재판매 가격은 어떻게 되었나요?",
+          "options": [
+            "낮았다",
+            "비쌌다",
+            "정상이다",
+            "없었다"
+          ],
+          "correctAnswer": 1,
+          "optionsTranslation": [
+            "便宜",
+            "昂貴",
+            "正常",
+            "沒有"
+          ],
+          "explanation": "根據文章，轉售價格非常高。",
+          "translation": "轉售價格怎麼樣？"
+        },
+        {
+          "type": "choice",
+          "question": "팬들은 무엇을 기다리고 있었나요?",
+          "options": [
+            "콘서트",
+            "영화",
+            "음악",
+            "전시회"
+          ],
+          "correctAnswer": 0,
+          "optionsTranslation": [
+            "演唱會",
+            "電影",
+            "音樂",
+            "展覽"
+          ],
+          "explanation": "這是根據文章中粉絲的期待來的問題。",
+          "translation": "粉絲們在等待什麼？"
+        }
+      ],
+      "added_date": "2026-12-13"
+    },
     {
       "title": "BTS가 키운 K팝 공연 체급...후발 주자 찾아보니 [엔터코노미] - MTN 머니투데이방송",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE80SHlGXzhXcWxtUzVKNzA3aUR3RzMzblhBb21wa21qR1JkdGh2cmRiNHRsVGtzak9odXR0UlhHTDFzcG82OHB4NmJDVml4S2k2MlIxNlZsbHVnc1lH?oc=5",
@@ -2655,6 +2866,215 @@
     }
   ],
   "japanese": [
+    {
+      "title": "＜ライブレポート＞丸山隆平＆休日課長による【Groove-Method LIVE】東京公演 丸山の誕生日がベース愛に彩られた一夜 - Billboard JAPAN",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9IUHZaQ2d4cGFQQ1dhaGtvUkFpYkU4NHJfWnhxczR0U0U3T1JOeVl4MVlGenhNMmZabG52NnVSWUk5bDVTc0o1T2cwNl93ckxJaHpFTTJKQ0Z1akQtYmVDZkJn?oc=5",
+      "published": "Fri, 11 Dec 2026 23:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE9IUHZaQ2d4cGFQQ1dhaGtvUkFpYkU4NHJfWnhxczR0U0U3T1JOeVl4MVlGenhNMmZabG52NnVSWUk5bDVTc0o1T2cwNl93ckxJaHpFTTJKQ0Z1akQtYmVDZkJn?oc=5\" target=\"_blank\">＜ライブレポート＞丸山隆平＆休日課長による【Groove-Method LIVE】東京公演 丸山の誕生日がベース愛に彩られた一夜</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Billboard JAPAN</font>",
+      "source": "Billboard JAPAN",
+      "fullContent": {
+        "beginner": "丸山隆平さんの誕生日にライブがありました。休日課長さんと一緒に演奏しました。楽しい夜でした。",
+        "intermediate": "東京で丸山隆平さんと休日課長さんによるライブが開かれました。丸山さんの誕生日を祝う特別なイベントでした。観客はとても盛り上がりました。",
+        "advanced": "東京で、丸山隆平さんと休日課長さんによる「Groove-Method LIVE」が開催されました。このライブは、丸山さんの誕生日を祝うために特別に企画され、多くのファンが集まりました。演奏中、丸山さんはベースへの愛を表現し、観客を魅了しました。素晴らしい音楽と共に、心温まる一夜となりました。",
+        "original": "＜ライブレポート＞丸山隆平＆休日課長による【Groove-Method LIVE】東京公演 丸山の誕生日がベース愛に彩られた一夜",
+        "titleTranslation": "＜現場報導＞丸山隆平與假日課長的【Groove-Method LIVE】東京公演，丸山的生日在貝斯的愛中綻放色彩",
+        "translations": {
+          "beginner": [
+            "丸山隆平的生日有一場演唱會。",
+            "和假日課長一起演奏。",
+            "是愉快的一夜。"
+          ],
+          "intermediate": [
+            "東京舉行了丸山隆平和假日課長的演唱會。",
+            "這是慶祝丸山生日的特別活動。",
+            "觀眾們非常熱情高漲。"
+          ],
+          "advanced": [
+            "在東京舉行的「Groove-Method LIVE」中，丸山隆平與假日課長共同演出。",
+            "這場演出特別為了慶祝丸山的生日而舉行，吸引了眾多粉絲。",
+            "在演出過程中，丸山表達了他對貝斯的熱愛，吸引了觀眾的目光。",
+            "這是一個充滿音樂和溫暖的夜晚，讓人難以忘懷。",
+            "音樂的魅力與熱情的氛圍相互交織，創造出難得的經歷。"
+          ]
+        }
+      },
+      "vocabulary": [
+        {
+          "word": "誕生日",
+          "reading": "tanjoubi",
+          "meaning": "生日",
+          "example": "今日が私の誕生日です。",
+          "exampleTranslation": "今天是我的生日。",
+          "level": "N5"
+        },
+        {
+          "word": "ライブ",
+          "reading": "raibu",
+          "meaning": "演唱會",
+          "example": "彼のライブはとても楽しかったです。",
+          "exampleTranslation": "他的演唱會非常有趣。"
+        },
+        {
+          "word": "演奏",
+          "reading": "ensou",
+          "meaning": "演奏",
+          "example": "彼はギターを演奏します。",
+          "exampleTranslation": "他演奏吉他。",
+          "level": "N3"
+        },
+        {
+          "word": "東京",
+          "reading": "Toukyou",
+          "meaning": "東京",
+          "example": "東京は日本の首都です。",
+          "exampleTranslation": "東京是日本的首都。"
+        },
+        {
+          "word": "特別",
+          "reading": "tokubetsu",
+          "meaning": "特別",
+          "example": "今日は特別な日です。",
+          "exampleTranslation": "今天是特別的一天。",
+          "level": "N4"
+        },
+        {
+          "word": "観客",
+          "reading": "kankyaku",
+          "meaning": "觀眾",
+          "example": "観客が拍手しました。",
+          "exampleTranslation": "觀眾鼓掌了。",
+          "level": "N3"
+        },
+        {
+          "word": "音楽",
+          "reading": "ongaku",
+          "meaning": "音樂",
+          "example": "音楽が好きです。",
+          "exampleTranslation": "我喜歡音樂。",
+          "level": "N5"
+        },
+        {
+          "word": "夜",
+          "reading": "yoru",
+          "meaning": "夜晚",
+          "example": "夜に友達と会います。",
+          "exampleTranslation": "晚上我會見朋友。",
+          "level": "N3"
+        },
+        {
+          "word": "愛",
+          "reading": "ai",
+          "meaning": "愛",
+          "example": "愛は大切です。",
+          "exampleTranslation": "愛是重要的。",
+          "level": "N3"
+        },
+        {
+          "word": "魅了",
+          "reading": "miryou",
+          "meaning": "吸引",
+          "example": "彼の演奏は人々を魅了しました。",
+          "exampleTranslation": "他的演奏吸引了人們。"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "〜があります",
+          "explanation": "表示某物的存在或發生的事情。",
+          "example": "ライブがあります。",
+          "exampleTranslation": "有演唱會。",
+          "level": "N5"
+        },
+        {
+          "pattern": "〜にとって",
+          "explanation": "表示對某人或某事的看法或感受。",
+          "example": "特別な日です。",
+          "exampleTranslation": "對我來說是特別的一天。",
+          "level": "N2"
+        },
+        {
+          "pattern": "〜を祝う",
+          "explanation": "表示慶祝某事。",
+          "example": "誕生日を祝います。",
+          "exampleTranslation": "慶祝生日。",
+          "level": "N4"
+        },
+        {
+          "pattern": "〜ながら",
+          "explanation": "表示同時進行的動作。",
+          "example": "演奏しながら歌います。",
+          "exampleTranslation": "邊演奏邊唱。",
+          "level": "N4"
+        },
+        {
+          "pattern": "〜たい",
+          "explanation": "表示想做某事的願望。",
+          "example": "音楽を聴きたいです。",
+          "exampleTranslation": "我想聽音樂。",
+          "level": "N5"
+        }
+      ],
+      "quiz": [
+        {
+          "type": "choice",
+          "question": "丸山隆平さんの誕生日に何がありましたか？",
+          "options": [
+            "コンサート",
+            "映画",
+            "旅行",
+            "展覧会"
+          ],
+          "correctAnswer": 0,
+          "optionsTranslation": [
+            "音樂會",
+            "電影",
+            "旅行",
+            "展覽會"
+          ],
+          "explanation": "文章中提到在丸山隆平的誕生日舉行了演唱會。",
+          "translation": "在丸山隆平的生日發生了什麼事？"
+        },
+        {
+          "type": "choice",
+          "question": "ライブはどこで行われましたか？",
+          "options": [
+            "大阪",
+            "東京",
+            "福岡",
+            "名古屋"
+          ],
+          "correctAnswer": 1,
+          "optionsTranslation": [
+            "大阪",
+            "東京",
+            "福岡",
+            "名古屋"
+          ],
+          "explanation": "文章中指出演唱會是在東京舉行的。",
+          "translation": "演唱會在哪裡舉行？"
+        },
+        {
+          "type": "choice",
+          "question": "誰が演奏しましたか？",
+          "options": [
+            "休日課長",
+            "丸山隆平",
+            "ファン",
+            "歌手"
+          ],
+          "correctAnswer": 0,
+          "optionsTranslation": [
+            "假日課長",
+            "丸山隆平",
+            "粉絲",
+            "歌手"
+          ],
+          "explanation": "文章提到假日課長和丸山隆平一起演奏。",
+          "translation": "誰來演奏？"
+        }
+      ],
+      "added_date": "2026-12-13"
+    },
     {
       "title": "【PAUL SIMON / ポール・サイモン】来日公演決定！生ける伝説が、日本のステージに帰ってくる。 - ウドー音楽事務所",
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1tYURLRnNGYVBWeXdraWo1MkdGUzJVWXVKa3EtV1VUQUVBWC00ZHJaMWRJZUtOazVnamNoVU0yT2syNFk5dWN6SzNqeW5vY2xybVdYdDBvTQ?oc=5",
