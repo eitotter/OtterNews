@@ -1,7 +1,236 @@
 {
-  "last_updated": "2026-12-15T16:22:53.147674",
-  "date": "2026-12-15",
+  "last_updated": "2026-12-16T10:03:19.039949",
+  "date": "2026-12-16",
   "korean": [
+    {
+      "title": "대형 K-pop 콘서트, 우리가 바꿀 수 있는 녹색 변화부터 함께 만들어 주세요. - 캠페인즈",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBPTXU4bFB2WWwzc2dUTmgtOTMxYmFsMUdNeHRteTBxczRmcmc2aUdqSGk4RjFJT1hTYTRsMmxuV19zMTRkRXBOdlFwdw?oc=5",
+      "published": "Mon, 14 Dec 2026 14:30:37 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTFBPTXU4bFB2WWwzc2dUTmgtOTMxYmFsMUdNeHRteTBxczRmcmc2aUdqSGk4RjFJT1hTYTRsMmxuV19zMTRkRXBOdlFwdw?oc=5\" target=\"_blank\">대형 K-pop 콘서트, 우리가 바꿀 수 있는 녹색 변화부터 함께 만들어 주세요.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">캠페인즈</font>",
+      "source": "캠페인즈",
+      "fullContent": {
+        "beginner": "대형 K-pop 콘서트가 열립니다. 우리는 녹색 변화를 원합니다. 모두 함께 참여해 주세요.",
+        "intermediate": "대형 K-pop 콘서트가 다가오고 있습니다. 이 콘서트는 환경을 생각하는 캠페인입니다. 우리는 녹색 변화를 만들어야 합니다. 여러분의 참여가 필요합니다. 함께 변화합시다.",
+        "advanced": "대형 K-pop 콘서트가 곧 개최됩니다. 이번 콘서트는 환경 보호를 위한 특별한 캠페인입니다. 우리는 녹색 변화를 추구하고 있으며, 여러분의 참여가 중요합니다. 많은 사람들이 함께 참여하여 환경을 생각하는 문화를 만들어야 합니다. 이러한 노력은 우리의 미래를 밝게 할 것입니다.",
+        "original": "대형 K-pop 콘서트, 우리가 바꿀 수 있는 녹색 변화부터 함께 만들어 주세요.",
+        "titleTranslation": "大型 K-pop 演唱會，請讓我們一起創造可以改變的綠色變化。",
+        "translations": {
+          "beginner": [
+            "大型 K-pop 演唱會將舉行。",
+            "我們想要綠色變化。",
+            "請大家一起參加。"
+          ],
+          "intermediate": [
+            "大型 K-pop 演唱會即將來臨。",
+            "這場演唱會是關注環境的活動。",
+            "我們必須創造綠色變化。",
+            "需要大家的參與。",
+            "讓我們一起改變。"
+          ],
+          "advanced": [
+            "大型 K-pop 演唱會將很快舉行。",
+            "此次演唱會是一個特別的環保活動。",
+            "我們追求綠色變化，您的參與至關重要。",
+            "許多人應該一起參與，創造關注環境的文化。",
+            "這些努力將使我們的未來更加光明。"
+          ]
+        }
+      },
+      "vocabulary": [
+        {
+          "word": "콘서트",
+          "reading": "콘서트",
+          "meaning": "音樂會",
+          "example": "이번 콘서트는 정말 기대됩니다.",
+          "exampleTranslation": "這次音樂會真的讓人期待。",
+          "level": "3"
+        },
+        {
+          "word": "변화",
+          "reading": "변화",
+          "meaning": "變化",
+          "example": "우리는 긍정적인 변화를 원합니다.",
+          "exampleTranslation": "我們想要積極的變化。",
+          "level": "3"
+        },
+        {
+          "word": "환경",
+          "reading": "환경",
+          "meaning": "環境",
+          "example": "환경 보호는 중요합니다.",
+          "exampleTranslation": "環保是很重要的。",
+          "level": "3"
+        },
+        {
+          "word": "참여",
+          "reading": "참여",
+          "meaning": "參與",
+          "example": "많은 사람들이 참여해야 합니다.",
+          "exampleTranslation": "很多人應該參加。",
+          "level": "3"
+        },
+        {
+          "word": "기대",
+          "reading": "기대",
+          "meaning": "期待",
+          "example": "이번 프로젝트에 대한 기대가 큽니다.",
+          "exampleTranslation": "對這個項目的期待很高。",
+          "level": "2"
+        },
+        {
+          "word": "문화",
+          "reading": "문화",
+          "meaning": "文化",
+          "example": "우리는 다양한 문화를 존중해야 합니다.",
+          "exampleTranslation": "我們應該尊重多元文化。",
+          "level": "3"
+        },
+        {
+          "word": "미래",
+          "reading": "미래",
+          "meaning": "未來",
+          "example": "우리는 밝은 미래를 만들어야 합니다.",
+          "exampleTranslation": "我們應該創造光明的未來。",
+          "level": "3"
+        },
+        {
+          "word": "생각하다",
+          "reading": "생각하다",
+          "meaning": "思考",
+          "example": "당신은 어떻게 생각하나요?",
+          "exampleTranslation": "你怎麼想？",
+          "level": "2"
+        },
+        {
+          "word": "모두",
+          "reading": "모두",
+          "meaning": "所有人",
+          "example": "모두 함께 하세요.",
+          "exampleTranslation": "大家一起來吧。",
+          "level": "1"
+        },
+        {
+          "word": "노력",
+          "reading": "노력",
+          "meaning": "努力",
+          "example": "우리는 더 많은 노력이 필요합니다.",
+          "exampleTranslation": "我們需要更多的努力。",
+          "level": "3"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "~(으)면",
+          "explanation": "假設句，用於表示條件。若...則...",
+          "example": "우리가 함께하면 더 많은 변화를 만들 수 있습니다.",
+          "exampleTranslation": "如果我們一起的話，可以創造更多的變化。",
+          "level": "3"
+        },
+        {
+          "pattern": "아/어야 하다",
+          "explanation": "表示必須做某事的語法。",
+          "example": "우리는 환경을 보호해야 합니다.",
+          "exampleTranslation": "我們必須保護環境。",
+          "level": "3"
+        },
+        {
+          "pattern": "고 싶다",
+          "explanation": "表示希望做某事的語法。",
+          "example": "저는 이 콘서트에 가고 싶습니다.",
+          "exampleTranslation": "我想去這場音樂會。",
+          "level": "2"
+        },
+        {
+          "pattern": "~(으)로",
+          "explanation": "表示方向或手段的接續助詞。",
+          "example": "우리는 함께 환경을 생각하는 문화로 나아가야 합니다.",
+          "exampleTranslation": "我們應該朝著一起思考環境的文化前進。",
+          "level": "3"
+        },
+        {
+          "pattern": "때문에",
+          "explanation": "表示原因的接續詞，因為...",
+          "example": "환경이 나빠졌기 때문입니다.",
+          "exampleTranslation": "因為環境變壞了。",
+          "level": "4"
+        }
+      ],
+      "quiz": [
+        {
+          "type": "choice",
+          "question": "이번 콘서트의 주제는 무엇인가요?",
+          "options": [
+            "녹색 변화",
+            "파란색 변화",
+            "빨간색 변화",
+            "노란색 변화"
+          ],
+          "correctAnswer": 0,
+          "optionsTranslation": [
+            "綠色變化",
+            "藍色變化",
+            "紅色變化",
+            "黃色變化"
+          ],
+          "explanation": "這次音樂會的主題是綠色變化，關注環境問題。",
+          "translation": "這次音樂會的主題是什麼？"
+        },
+        {
+          "type": "choice",
+          "question": "우리는 무엇을 만들어야 하나요?",
+          "options": [
+            "음악",
+            "영화",
+            "녹색 변화",
+            "책"
+          ],
+          "correctAnswer": 2,
+          "optionsTranslation": [
+            "音樂",
+            "電影",
+            "綠色變化",
+            "書籍"
+          ],
+          "explanation": "我們要創造的是綠色變化。",
+          "translation": "我們要創造什麼？"
+        },
+        {
+          "type": "choice",
+          "question": "많은 사람들이 ___.",
+          "options": [
+            "참여해야 합니다",
+            "먹어야 합니다",
+            "자야 합니다",
+            "가야 합니다"
+          ],
+          "correctAnswer": 0,
+          "optionsTranslation": [
+            "需要參與",
+            "需要吃",
+            "需要睡",
+            "需要去"
+          ],
+          "explanation": "正確答案是需要參與，因為這是參與活動的重要性。",
+          "translation": "很多人需要什麼？"
+        },
+        {
+          "type": "reorder",
+          "question": "다음 문장을 재배열하세요.",
+          "words": [
+            "변화를",
+            "우리가",
+            "만들어",
+            "함께",
+            "가야",
+            "입니다"
+          ],
+          "correctAnswer": "우리가 함께 변화를 만들어 가야입니다.",
+          "explanation": "正確的句子應該是「我們一起創造變化。」",
+          "translation": "請重組以下句子。"
+        }
+      ],
+      "added_date": "2026-12-16"
+    },
     {
       "title": "강호동 농협중앙회장, 한국협동조합협의회장 취임 - 연합뉴스",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zSTQ0Ukx2ZkdndG5seHpzS1Y4X3RvNk03UWloWFhfaUd3dE5NQ1Z0dzdpdzNmZzZaYnF0ZTI1VkJmaUZwNHQ4V3RsdzNTSTRUb2pERUxSWW1ScVHSAWBBVV95cUxOZ2ZZbEZkblJoMUszWGo0c0pVU2pCZWtCYVd5Tnd4aHBnTy1YSFZ6WkQ2MUFFYW1od2o2eG1VcENkZTZNUUVOTzREMGZES2VRek9GVTlSc0M4TVpjbGhzc3I?oc=5",
@@ -2890,6 +3119,232 @@
     }
   ],
   "japanese": [
+    {
+      "title": "【LIVE SPARKS!】「GIRLS BAND NEVER DIE」──その言葉を現実にするちゃくらの覚悟と共鳴 - rockinon.com",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1TQmZzU0hHdm1SdnYxaUx4UzIxMlcxdjlLbk05SkxaMG5OSTRBUk5NdGo3VFU0NmJFTXhqLWVJbU1lV0FMMzgtNldPTWhTOEIx?oc=5",
+      "published": "Wed, 16 Dec 2026 09:01:23 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE1TQmZzU0hHdm1SdnYxaUx4UzIxMlcxdjlLbk05SkxaMG5OSTRBUk5NdGo3VFU0NmJFTXhqLWVJbU1lV0FMMzgtNldPTWhTOEIx?oc=5\" target=\"_blank\">【LIVE SPARKS!】「GIRLS BAND NEVER DIE」──その言葉を現実にするちゃくらの覚悟と共鳴</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">rockinon.com</font>",
+      "source": "rockinon.com",
+      "fullContent": {
+        "beginner": "ちゃくらはバンドです。彼女たちは音楽が大好きです。「GIRLS BAND NEVER DIE」は彼女たちの言葉です。彼女たちはがんばります。",
+        "intermediate": "ちゃくらというバンドは「GIRLS BAND NEVER DIE」という言葉を掲げています。彼女たちは音楽の力を信じています。ライブでは、観客と一緒に楽しむことが大切です。彼女たちの覚悟が伝わってきます。",
+        "advanced": "「GIRLS BAND NEVER DIE」という言葉を掲げるちゃくらは、音楽を通じて彼女たちの存在意義を示しています。ライブパフォーマンスでは、観客との一体感を大切にし、彼女たちの強い覚悟が共鳴します。音楽の力で、男女の壁を越えた感動を創造しています。彼女たちの活動は、今後も多くのファンに影響を与えることでしょう。",
+        "original": "【LIVE SPARKS!】「GIRLS BAND NEVER DIE」──その言葉を現実にするちゃくらの覚悟と共鳴",
+        "titleTranslation": "【現場火花！】「女孩樂隊永不死」──實現這個詞的ちゃくら的決心與共鳴",
+        "translations": {
+          "beginner": [
+            "ちゃくら是樂隊。",
+            "她們非常喜歡音樂。",
+            "「GIRLS BAND NEVER DIE」是她們的話。",
+            "她們會努力。"
+          ],
+          "intermediate": [
+            "名為ちゃくら的樂隊提出了「GIRLS BAND NEVER DIE」的口號。",
+            "她們相信音樂的力量。",
+            "在演出中，和觀眾一起享受是很重要的。",
+            "她們的決心讓人感到深刻。"
+          ],
+          "advanced": [
+            "掲げる「GIRLS BAND NEVER DIE」という言葉を持つちゃくらは、音楽を通じて彼女たちの存在意義を示しています。",
+            "ライブパフォーマンスでは、観客との一体感を大切にし、彼女たちの強い覚悟が共鳴します。",
+            "音楽の力で、男女の壁を越えた感動を創造しています。",
+            "彼女たちの活動は、今後も多くのファンに影響を与えることでしょう。"
+          ]
+        }
+      },
+      "vocabulary": [
+        {
+          "word": "バンド",
+          "reading": "bando",
+          "meaning": "樂隊",
+          "example": "彼女たちはバンドです。",
+          "exampleTranslation": "她們是樂隊。",
+          "level": "N2"
+        },
+        {
+          "word": "音楽",
+          "reading": "ongaku",
+          "meaning": "音樂",
+          "example": "彼女たちは音楽が大好きです。",
+          "exampleTranslation": "她們非常喜歡音樂。",
+          "level": "N5"
+        },
+        {
+          "word": "言葉",
+          "reading": "kotoba",
+          "meaning": "詞、話",
+          "example": "「GIRLS BAND NEVER DIE」は彼女たちの言葉です。",
+          "exampleTranslation": "「GIRLS BAND NEVER DIE」是她們的話。",
+          "level": "N5"
+        },
+        {
+          "word": "がんばります",
+          "reading": "ganbarimasu",
+          "meaning": "努力",
+          "example": "彼女たちはがんばります。",
+          "exampleTranslation": "她們會努力。"
+        },
+        {
+          "word": "力",
+          "reading": "chikara",
+          "meaning": "力量",
+          "example": "音楽の力を信じています。",
+          "exampleTranslation": "她們相信音樂的力量。",
+          "level": "N4"
+        },
+        {
+          "word": "大切",
+          "reading": "taisetsu",
+          "meaning": "重要",
+          "example": "観客と一緒に楽しむことが大切です。",
+          "exampleTranslation": "和觀眾一起享受是很重要的。",
+          "level": "N5"
+        },
+        {
+          "word": "覚悟",
+          "reading": "kakugo",
+          "meaning": "決心",
+          "example": "彼女たちの覚悟が伝わってきます。",
+          "exampleTranslation": "她們的決心讓人感到深刻。",
+          "level": "N3"
+        },
+        {
+          "word": "共鳴",
+          "reading": "kyoumei",
+          "meaning": "共鳴",
+          "example": "覚悟が共鳴します。",
+          "exampleTranslation": "決心共鳴。",
+          "level": "N1"
+        },
+        {
+          "word": "パフォーマンス",
+          "reading": "pafōmansu",
+          "meaning": "表演",
+          "example": "ライブパフォーマンスでは、観客との一体感を大切にします。",
+          "exampleTranslation": "在演出中，和觀眾一起享受是很重要的。"
+        },
+        {
+          "word": "影響",
+          "reading": "eikyou",
+          "meaning": "影響",
+          "example": "彼女たちの活動は多くのファンに影響を与える。",
+          "exampleTranslation": "她們的活動將影響許多粉絲。",
+          "level": "N3"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "Vます + たい",
+          "explanation": "表示想做某事。",
+          "example": "音楽を聴きたい。",
+          "exampleTranslation": "我想聽音樂。",
+          "level": "N5"
+        },
+        {
+          "pattern": "Nが好きです",
+          "explanation": "表示喜愛某物。",
+          "example": "彼女たちは音楽が好きです。",
+          "exampleTranslation": "她們喜歡音樂。",
+          "level": "N5"
+        },
+        {
+          "pattern": "Vたことがある",
+          "explanation": "表示有過某種經歷。",
+          "example": "バンドのパフォーマンスを見たことがあります。",
+          "exampleTranslation": "我看過樂隊的表演。",
+          "level": "N3"
+        },
+        {
+          "pattern": "Nにとって",
+          "explanation": "表示對於某人或某物的看法或影響。",
+          "example": "音楽は彼女たちにとって大切です。",
+          "exampleTranslation": "音樂對她們來說很重要。",
+          "level": "N2"
+        },
+        {
+          "pattern": "Vて + います",
+          "explanation": "表示持續的動作或狀態。",
+          "example": "彼女たちはがんばっています。",
+          "exampleTranslation": "她們正在努力。",
+          "level": "N5"
+        }
+      ],
+      "quiz": [
+        {
+          "type": "choice",
+          "question": "ちゃくらは何ですか？",
+          "options": [
+            "バンド",
+            "アニメ",
+            "映画",
+            "小説"
+          ],
+          "correctAnswer": 0,
+          "optionsTranslation": [
+            "樂隊",
+            "動畫",
+            "電影",
+            "小說"
+          ],
+          "explanation": "ちゃくらは音楽のバンドです。",
+          "translation": "ちゃくら是什麼？"
+        },
+        {
+          "type": "choice",
+          "question": "「GIRLS BAND NEVER DIE」の意味は何ですか？",
+          "options": [
+            "女の子のバンドは死なない",
+            "女の子のバンドは弱い",
+            "男のバンドが強い",
+            "女の子は音楽が好き"
+          ],
+          "correctAnswer": 0,
+          "optionsTranslation": [
+            "女孩樂隊永不死",
+            "女孩樂隊很弱",
+            "男孩樂隊很強",
+            "女孩喜歡音樂"
+          ],
+          "explanation": "この言葉は女の子のバンドの強さを表しています。",
+          "translation": "「GIRLS BAND NEVER DIE」的意思是什麼？"
+        },
+        {
+          "type": "choice",
+          "question": "ちゃくらのパフォーマンスはどのようですか？",
+          "options": [
+            "楽しい",
+            "つまらない",
+            "静か",
+            "難しい"
+          ],
+          "correctAnswer": 0,
+          "optionsTranslation": [
+            "有趣",
+            "無聊",
+            "安靜",
+            "困難"
+          ],
+          "explanation": "彼女たちのパフォーマンスは楽しいです。",
+          "translation": "ちゃくら的表演是怎樣的？"
+        },
+        {
+          "type": "reorder",
+          "question": "次の文を並べ替えてください。",
+          "words": [
+            "彼女たち",
+            "共鳴",
+            "と",
+            "覚悟",
+            "の",
+            "強い"
+          ],
+          "correctAnswer": "彼女たちの強い覚悟と共鳴。",
+          "explanation": "文法的に正しい順番に並べ替えます。",
+          "translation": "請重組以下句子。"
+        }
+      ],
+      "added_date": "2026-12-16"
+    },
     {
       "title": "sumika［camp session］初のホールツアー「Live Tour 2027」開催 - ナタリー",
       "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9WRENtNTltUGhwMHFxUmxMY2t6bWRIR0hwWjdQYW1BT2p5NnZJcjFwUnI2VUE2dGVMM3lQNThpWjBNX09TeU1icG00c2s?oc=5",
