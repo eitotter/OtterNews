@@ -1,7 +1,234 @@
 {
-  "last_updated": "2026-12-16T10:03:19.039949",
-  "date": "2026-12-16",
+  "last_updated": "2026-12-17T02:58:02.677767",
+  "date": "2026-12-17",
   "korean": [
+    {
+      "title": "[샷!] \"여러분의 나라를 사랑합니다\"…'K팝 찐팬' 가족 둔 외국 정상들 - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fQ2pkcmRudlFtaVlfcnBIazBlX2IwazRubnhaMlFMcnl4SmRuVDJYMnE5d1hHVFJUbHdzcEp0eGh0NlBoSDFHQjh3Q0hWVi1vaDE2T0FFd2xCVzDSAWBBVV95cUxQQXJqVkQ1aXdRcjlNVWM3aEZHYklSS1BjZ3phdGxBbnA4TnV2MzFqVzNtZldJSkpuV256Z25qLWJHWUluU2hQVDR0SWtEWURGckpNc2VDb2plODJGYU5nNmI?oc=5",
+      "published": "Wed, 16 Dec 2026 20:50:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fQ2pkcmRudlFtaVlfcnBIazBlX2IwazRubnhaMlFMcnl4SmRuVDJYMnE5d1hHVFJUbHdzcEp0eGh0NlBoSDFHQjh3Q0hWVi1vaDE2T0FFd2xCVzDSAWBBVV95cUxQQXJqVkQ1aXdRcjlNVWM3aEZHYklSS1BjZ3phdGxBbnA4TnV2MzFqVzNtZldJSkpuV256Z25qLWJHWUluU2hQVDR0SWtEWURGckpNc2VDb2plODJGYU5nNmI?oc=5\" target=\"_blank\">[샷!] \"여러분의 나라를 사랑합니다\"…'K팝 찐팬' 가족 둔 외국 정상들</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스</font>",
+      "source": "연합뉴스",
+      "fullContent": {
+        "beginner": "외국 정상들이 K팝을 좋아합니다. 그들은 한국을 방문했습니다. 그들은 나라를 사랑한다고 말했습니다.",
+        "intermediate": "최근 외국 정상들이 한국을 방문했습니다. 이들은 K팝의 진정한 팬입니다. 그들은 '여러분의 나라를 사랑합니다'라고 말했습니다. 많은 사람들은 이들의 방문을 환영했습니다. K팝은 세계적으로 인기가 많습니다.",
+        "advanced": "최근에 외국 정상들이 한국을 방문하면서 K팝의 진정한 팬임을 드러냈습니다. 이들은 '여러분의 나라를 사랑합니다'라는 메시지를 전달하였고, 이는 한국 문화에 대한 큰 지지를 보여주었습니다. K팝은 이제 단순한 음악 장르를 넘어 전 세계에 영향을 미치는 문화 현상이 되었습니다. 많은 팬들이 이들의 방문을 기념하기 위해 다양한 행사를 준비하고 있습니다. K팝의 인기는 경제에도 긍정적인 영향을 미치고 있습니다.",
+        "original": "[샷!] \"여러분의 나라를 사랑합니다\"…'K팝 찐팬' 가족 둔 외국 정상들",
+        "titleTranslation": "[快照!]「我愛你們的國家」… 擁有'K-pop 真粉'家庭的外國領導人",
+        "translations": {
+          "beginner": [
+            "外國領導人們喜歡 K-pop。",
+            "他們來訪問韓國。",
+            "他們說他們愛這個國家。"
+          ],
+          "intermediate": [
+            "最近外國領導人們來到了韓國。",
+            "他們是真正的 K-pop 粉絲。",
+            "他們說：「我愛你們的國家」。",
+            "許多人歡迎他們的到來。",
+            "K-pop 在全世界都非常受歡迎。"
+          ],
+          "advanced": [
+            "最近外國領導人們來訪韓國，表達了他們對 K-pop 的熱愛。",
+            "他們傳達了「我愛你們的國家」的信息，這顯示了他們對韓國文化的支持。",
+            "K-pop 現在已經不僅僅是一種音樂風格，而是影響全球的文化現象。",
+            "許多粉絲為了慶祝他們的到訪而準備了各種活動。",
+            "K-pop 的人氣也對經濟產生了正面影響。"
+          ]
+        }
+      },
+      "vocabulary": [
+        {
+          "word": "정상",
+          "reading": "jeongsang",
+          "meaning": "領導人",
+          "example": "그 정상이 한국을 방문했다.",
+          "exampleTranslation": "那位領導人訪問了韓國。",
+          "level": "5"
+        },
+        {
+          "word": "K팝",
+          "reading": "K-pop",
+          "meaning": "韓國流行音樂",
+          "example": "K팝은 세계적으로 유명하다.",
+          "exampleTranslation": "K-pop 在全球都很有名。",
+          "level": "1"
+        },
+        {
+          "word": "팬",
+          "reading": "paen",
+          "meaning": "粉絲",
+          "example": "그들은 K팝 팬이다.",
+          "exampleTranslation": "他們是 K-pop 粉絲。",
+          "level": "1"
+        },
+        {
+          "word": "사랑하다",
+          "reading": "salanghada",
+          "meaning": "愛",
+          "example": "나는 한국을 사랑한다.",
+          "exampleTranslation": "我愛韓國。",
+          "level": "2"
+        },
+        {
+          "word": "문화",
+          "reading": "munhwa",
+          "meaning": "文化",
+          "example": "한국 문화는 매우 다양하다.",
+          "exampleTranslation": "韓國文化非常多樣。",
+          "level": "3"
+        },
+        {
+          "word": "방문하다",
+          "reading": "bangmunhada",
+          "meaning": "訪問",
+          "example": "그들은 한국을 방문했다.",
+          "exampleTranslation": "他們訪問了韓國。",
+          "level": "3"
+        },
+        {
+          "word": "환영하다",
+          "reading": "hwanyeonghada",
+          "meaning": "歡迎",
+          "example": "모두가 그들을 환영했다.",
+          "exampleTranslation": "大家歡迎了他們。",
+          "level": "3"
+        },
+        {
+          "word": "세계",
+          "reading": "segye",
+          "meaning": "世界",
+          "example": "K팝은 세계적으로 인기가 많다.",
+          "exampleTranslation": "K-pop 在全世界都很受歡迎。",
+          "level": "2"
+        },
+        {
+          "word": "행사",
+          "reading": "haengsa",
+          "meaning": "活動",
+          "example": "다양한 행사를 준비하고 있다.",
+          "exampleTranslation": "正在準備各種活動。",
+          "level": "3"
+        },
+        {
+          "word": "영향",
+          "reading": "yeonghyang",
+          "meaning": "影響",
+          "example": "K팝은 경제에 긍정적인 영향을 미친다.",
+          "exampleTranslation": "K-pop 對經濟產生了正面影響。",
+          "level": "4"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "N1은 N2이다",
+          "explanation": "用於表示主語和謂語之間的關係。",
+          "example": "K팝은 세계적으로 인기 있는 음악이다.",
+          "exampleTranslation": "K-pop 是世界上受歡迎的音樂。",
+          "level": "2"
+        },
+        {
+          "pattern": "V-고 있다",
+          "explanation": "表示正在進行的動作或狀態。",
+          "example": "그들은 한국을 방문하고 있다.",
+          "exampleTranslation": "他們正在訪問韓國。",
+          "level": "2"
+        },
+        {
+          "pattern": "N 때문에",
+          "explanation": "表示原因或理由。",
+          "example": "K팝 때문에 많은 외국 팬이 생겼다.",
+          "exampleTranslation": "因為 K-pop，很多外國粉絲出現了。",
+          "level": "3"
+        },
+        {
+          "pattern": "V-기 위해",
+          "explanation": "表示為了某個目的而進行的動作。",
+          "example": "그들은 한국 문화를 배우기 위해 왔다.",
+          "exampleTranslation": "他們來是為了學習韓國文化。",
+          "level": "3"
+        },
+        {
+          "pattern": "A-(으)ㄴ 것 같다",
+          "explanation": "表示推測或猜測。",
+          "example": "K팝은 인기가 있는 것 같다.",
+          "exampleTranslation": "看起來 K-pop 很受歡迎。",
+          "level": "4"
+        }
+      ],
+      "quiz": [
+        {
+          "type": "choice",
+          "question": "K팝은 어떤 음악입니까?",
+          "options": [
+            "한국 음악",
+            "일본 음악",
+            "미국 음악",
+            "중국 음악"
+          ],
+          "correctAnswer": 0,
+          "optionsTranslation": [
+            "韓國音樂",
+            "日本音樂",
+            "美國音樂",
+            "中國音樂"
+          ],
+          "explanation": "K팝은 한국에서 유래된 음악입니다.",
+          "translation": "K-pop 是什麼音樂？"
+        },
+        {
+          "type": "choice",
+          "question": "외국 정상들이 한국을 방문하는 이유는 무엇인가요?",
+          "options": [
+            "K팝 때문",
+            "날씨 때문",
+            "음식 때문",
+            "관광 때문"
+          ],
+          "correctAnswer": 0,
+          "optionsTranslation": [
+            "因為 K-pop",
+            "因為天氣",
+            "因為食物",
+            "因為旅遊"
+          ],
+          "explanation": "K팝의 인기가 외국 정상들의 방문을 이끌었습니다.",
+          "translation": "外國領導人訪問韓國的原因是什麼？"
+        },
+        {
+          "type": "choice",
+          "question": "정상들이 무엇을 사랑한다고 했나요?",
+          "options": [
+            "한국",
+            "일본",
+            "미국",
+            "중국"
+          ],
+          "correctAnswer": 0,
+          "optionsTranslation": [
+            "韓國",
+            "日本",
+            "美國",
+            "中國"
+          ],
+          "explanation": "정상들은 '여러분의 나라를 사랑합니다'라고 말했습니다.",
+          "translation": "領導人們說他們愛什麼？"
+        },
+        {
+          "type": "reorder",
+          "question": "다음 문장을 재배열하세요.",
+          "words": [
+            "K팝은",
+            "세계적으로",
+            "인기가",
+            "많다"
+          ],
+          "correctAnswer": "K팝은 세계적으로 인기가 많다.",
+          "explanation": "올바른 순서로 문장을 배열해야 합니다.",
+          "translation": "請重組以下句子。"
+        }
+      ],
+      "added_date": "2026-12-17"
+    },
     {
       "title": "대형 K-pop 콘서트, 우리가 바꿀 수 있는 녹색 변화부터 함께 만들어 주세요. - 캠페인즈",
       "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBPTXU4bFB2WWwzc2dUTmgtOTMxYmFsMUdNeHRteTBxczRmcmc2aUdqSGk4RjFJT1hTYTRsMmxuV19zMTRkRXBOdlFwdw?oc=5",
@@ -3120,6 +3347,219 @@
   ],
   "japanese": [
     {
+      "title": "【ライブレポート】僕たちの未来はボクシダイ─VOKSY DAYSが見せた11カ月の活動の集大成、涙と笑顔でLUKSYに伝えた感謝 - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3M3JEeWNKS1VMaFZydHFrbG9OaHpTTmlvc2NGenVlREVoajJMMEF5OVBscklJcDlvQmdxSlBxWm4wQmk3ZnVCTjdWX0hCLUszRXFRQzJ3aHFwdk1lSDR5bzBBRkRoNExPRWw5U2Rua0NmU0ptV1VKejFuSm5UMnM?oc=5",
+      "published": "Thu, 17 Dec 2026 01:15:11 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFB3M3JEeWNKS1VMaFZydHFrbG9OaHpTTmlvc2NGenVlREVoajJMMEF5OVBscklJcDlvQmdxSlBxWm4wQmk3ZnVCTjdWX0hCLUszRXFRQzJ3aHFwdk1lSDR5bzBBRkRoNExPRWw5U2Rua0NmU0ptV1VKejFuSm5UMnM?oc=5\" target=\"_blank\">【ライブレポート】僕たちの未来はボクシダイ─VOKSY DAYSが見せた11カ月の活動の集大成、涙と笑顔でLUKSYに伝えた感謝</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+      "source": "Yahoo!ニュース",
+      "fullContent": {
+        "beginner": "VOKSY DAYSはライブをしました。11か月の活動を見せました。感謝の気持ちを伝えました。",
+        "intermediate": "VOKSY DAYSは11カ月の活動の集大成を見せるライブを行いました。多くのファンが集まりました。涙と笑顔が溢れるイベントでした。感謝の気持ちをLUKSYに伝えました。みんなで楽しい時間を過ごしました。",
+        "advanced": "VOKSY DAYSは、11カ月間の活動を振り返るライブを開催しました。このイベントには、多くのファンが参加し、涙と笑顔が交錯する感動的な瞬間が数多くありました。彼らは、LUKSYに対する感謝の気持ちを深く伝え、今後の未来に向けた希望を共有しました。観客は、彼らの成長を感じ取り、共に喜びを分かち合いました。これからの活動に期待が高まるライブとなりました。",
+        "original": "【ライブレポート】僕たちの未来はボクシダイ─VOKSY DAYSが見せた11カ月の活動の集大成、涙と笑顔でLUKSYに伝えた感謝",
+        "titleTranslation": "【現場報導】我們的未來是ボクシダイ─VOKSY DAYS所展現的11個月活動的總結，淚水與笑容中向LUKSY表達感謝",
+        "translations": {
+          "beginner": [
+            "VOKSY DAYS舉辦了演唱會。",
+            "展示了11個月的活動。",
+            "傳達了感謝的心情。"
+          ],
+          "intermediate": [
+            "VOKSY DAYS舉辦了11個月活動的總結演唱會。",
+            "許多粉絲聚集在一起。",
+            "現場充滿了淚水和笑容。",
+            "他們向LUKSY表達了感謝之情。",
+            "大家共度了愉快的時光。"
+          ],
+          "advanced": [
+            "VOKSY DAYS舉辦了一場回顧11個月活動的演唱會。",
+            "這場活動吸引了眾多粉絲的參與，現場充滿了感動的瞬間。",
+            "他們深情地向LUKSY表達了感謝，並分享了對未來的希望。",
+            "觀眾們感受到他們的成長，彼此分享著喜悅。",
+            "這場演唱會讓人對未來的活動充滿期待。"
+          ]
+        }
+      },
+      "vocabulary": [
+        {
+          "word": "ライブ",
+          "reading": "raibu",
+          "meaning": "演唱會",
+          "example": "ライブは楽しいです。",
+          "exampleTranslation": "演唱會很有趣。"
+        },
+        {
+          "word": "活動",
+          "reading": "katsudou",
+          "meaning": "活動",
+          "example": "彼らの活動は素晴らしいです。",
+          "exampleTranslation": "他們的活動非常棒。",
+          "level": "N3"
+        },
+        {
+          "word": "感謝",
+          "reading": "kansha",
+          "meaning": "感謝",
+          "example": "感謝の気持ちを伝えました。",
+          "exampleTranslation": "傳達了感謝的心情。",
+          "level": "N3"
+        },
+        {
+          "word": "涙",
+          "reading": "namida",
+          "meaning": "淚水",
+          "example": "涙が出ました。",
+          "exampleTranslation": "流出了淚水。",
+          "level": "N3"
+        },
+        {
+          "word": "笑顔",
+          "reading": "egao",
+          "meaning": "笑容",
+          "example": "彼女は笑顔でした。",
+          "exampleTranslation": "她面帶笑容。",
+          "level": "N3"
+        },
+        {
+          "word": "未来",
+          "reading": "mirai",
+          "meaning": "未來",
+          "example": "未来が楽しみです。",
+          "exampleTranslation": "期待未來。",
+          "level": "N3"
+        },
+        {
+          "word": "ファン",
+          "reading": "fan",
+          "meaning": "粉絲",
+          "example": "多くのファンが来ました。",
+          "exampleTranslation": "很多粉絲來了。",
+          "level": "N1"
+        },
+        {
+          "word": "時間",
+          "reading": "jikan",
+          "meaning": "時間",
+          "example": "楽しい時間を過ごしました。",
+          "exampleTranslation": "度過了愉快的時間。",
+          "level": "N5"
+        },
+        {
+          "word": "伝える",
+          "reading": "tsutaeru",
+          "meaning": "傳達",
+          "example": "気持ちを伝えました。",
+          "exampleTranslation": "傳達了心情。",
+          "level": "N4"
+        },
+        {
+          "word": "期待",
+          "reading": "kitai",
+          "meaning": "期待",
+          "example": "これからの活動に期待が高まる。",
+          "exampleTranslation": "對未來的活動充滿期待。",
+          "level": "N3"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "〜に",
+          "explanation": "表示動作的對象或方向。",
+          "example": "LUKSYに感謝を伝えました。",
+          "exampleTranslation": "向LUKSY傳達了感謝。",
+          "level": "N5"
+        },
+        {
+          "pattern": "〜ている",
+          "explanation": "表示動作正在進行中。",
+          "example": "彼らは活動を続けています。",
+          "exampleTranslation": "他們正在持續活動。",
+          "level": "N5"
+        },
+        {
+          "pattern": "〜ました",
+          "explanation": "表示過去的動作或狀態。",
+          "example": "ライブをしました。",
+          "exampleTranslation": "舉辦了演唱會。",
+          "level": "N5"
+        },
+        {
+          "pattern": "〜が",
+          "explanation": "表示主語及其後的附加信息。",
+          "example": "涙が出ましたが、笑顔もありました。",
+          "exampleTranslation": "雖然流出了淚水，但也有笑容。",
+          "level": "N5"
+        },
+        {
+          "pattern": "〜と",
+          "explanation": "表示引用或說話的內容。",
+          "example": "彼は未来について話しました。",
+          "exampleTranslation": "他談到了未來。",
+          "level": "N4"
+        }
+      ],
+      "quiz": [
+        {
+          "type": "choice",
+          "question": "VOKSY DAYSは何をしましたか？",
+          "options": [
+            "新しいアルバムを出しました。",
+            "ライブをしました。",
+            "映画を作りました。",
+            "本を出版しました。"
+          ],
+          "correctAnswer": 1,
+          "optionsTranslation": [
+            "他們發行了新專輯。",
+            "他們舉辦了演唱會。",
+            "他們拍了電影。",
+            "他們出版了書。"
+          ],
+          "explanation": "VOKSY DAYS舉辦了演唱會，這是文章中的主要內容。",
+          "translation": "VOKSY DAYS做了什麼？"
+        },
+        {
+          "type": "choice",
+          "question": "ライブで何がありましたか？",
+          "options": [
+            "バンドが演奏しました。",
+            "多くのファンが来ました。",
+            "新曲が発表されました。",
+            "全員が歌いました。"
+          ],
+          "correctAnswer": 1,
+          "optionsTranslation": [
+            "樂隊演奏了。",
+            "很多粉絲來了。",
+            "新歌被發表了。",
+            "每個人都唱了。"
+          ],
+          "explanation": "文章中提到許多粉絲聚集到活動現場。",
+          "translation": "演唱會上發生了什麼？"
+        },
+        {
+          "type": "choice",
+          "question": "感謝は誰に伝えましたか？",
+          "options": [
+            "ファンに",
+            "LUKSYに",
+            "スタッフに",
+            "友達に"
+          ],
+          "correctAnswer": 1,
+          "optionsTranslation": [
+            "給粉絲",
+            "給LUKSY",
+            "給工作人員",
+            "給朋友"
+          ],
+          "explanation": "文章中明確提到他們向LUKSY表達了感謝。",
+          "translation": "感謝傳達給誰？"
+        }
+      ],
+      "added_date": "2026-12-17"
+    },
+    {
       "title": "【LIVE SPARKS!】「GIRLS BAND NEVER DIE」──その言葉を現実にするちゃくらの覚悟と共鳴 - rockinon.com",
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1TQmZzU0hHdm1SdnYxaUx4UzIxMlcxdjlLbk05SkxaMG5OSTRBUk5NdGo3VFU0NmJFTXhqLWVJbU1lV0FMMzgtNldPTWhTOEIx?oc=5",
       "published": "Wed, 16 Dec 2026 09:01:23 GMT",
@@ -5930,216 +6370,6 @@
           ],
           "explanation": "参加したのは5人です。",
           "translation": "參加的成員有幾位？"
-        }
-      ],
-      "added_date": "2026-12-04"
-    },
-    {
-      "title": "世界的サックス奏者・MALTAのライブ音楽映画が年明けに公開、「2026年ジャズ大賞」に輝く - テレ朝NEWS",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9UZzlOZ2dsREtmOTZmRVZ1MHZBMTU0dTNHeHpZazN3aG0xQlNrSm82TVVoMXV4c0hpZjcwZ1h1SV9oR1BLVm5OODNhV19QT0tfT3UzQUY0VGYteUM5UEtqb01lY1lKWlh2MjlXUFhEaEI?oc=5",
-      "published": "Wed, 02 Dec 2026 20:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE9UZzlOZ2dsREtmOTZmRVZ1MHZBMTU0dTNHeHpZazN3aG0xQlNrSm82TVVoMXV4c0hpZjcwZ1h1SV9oR1BLVm5OODNhV19QT0tfT3UzQUY0VGYteUM5UEtqb01lY1lKWlh2MjlXUFhEaEI?oc=5\" target=\"_blank\">世界的サックス奏者・MALTAのライブ音楽映画が年明けに公開、「2026年ジャズ大賞」に輝く</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">テレ朝NEWS</font>",
-      "source": "テレ朝NEWS",
-      "fullContent": {
-        "beginner": "MALTAは有名なサックス奏者です。彼のライブ映画が年明けに公開されます。この映画は音楽がいっぱいです。",
-        "intermediate": "世界的なサックス奏者MALTAのライブ音楽映画が、2024年の初めに公開されることが発表されました。この映画は、彼の素晴らしい演奏を特集しています。また、MALTAは「2026年ジャズ大賞」を受賞しました。",
-        "advanced": "世界的サックス奏者であるMALTAのライブ音楽映画が、2024年の年明けに公開されることが決定しました。この映画は、彼のライブパフォーマンスを鮮やかに映し出しており、観客に感動を与える作品です。さらに、MALTAは2026年ジャズ大賞に輝くことが予想されています。これにより、彼の音楽キャリアがさらに注目されることでしょう。",
-        "original": "世界的サックス奏者・MALTAのライブ音楽映画が年明けに公開、「2026年ジャズ大賞」に輝く",
-        "titleTranslation": "世界知名薩克斯風琴演奏家MALTA的現場音樂電影將於年初上映，榮獲2026年爵士大賞",
-        "translations": {
-          "beginner": [
-            "MALTA是有名的薩克斯風琴演奏家。",
-            "他的現場電影將於年初上映。",
-            "這部電影充滿了音樂。"
-          ],
-          "intermediate": [
-            "世界知名的薩克斯風琴演奏家MALTA的現場音樂電影，將於2024年初上映。",
-            "這部電影特別聚焦於他的精彩演奏。",
-            "此外，MALTA已經獲得2026年爵士大賞。"
-          ],
-          "advanced": [
-            "世界知名的薩克斯風琴演奏家MALTA的現場音樂電影，於2024年年初上映的消息已經確定。",
-            "這部電影鮮明地呈現了他的現場表演，為觀眾帶來感動。",
-            "此外，MALTA很可能會榮獲2026年爵士大賞。",
-            "這將使他的音樂事業受到更多的關注。",
-            "許多音樂愛好者都期待這部作品的上映。"
-          ]
-        }
-      },
-      "vocabulary": [
-        {
-          "word": "サックス",
-          "reading": "sakkusu",
-          "meaning": "薩克斯風琴",
-          "example": "MALTAはサックスを演奏します。",
-          "exampleTranslation": "MALTA演奏薩克斯風琴。"
-        },
-        {
-          "word": "ライブ",
-          "reading": "raibu",
-          "meaning": "現場演出",
-          "example": "彼のライブはとても人気があります。",
-          "exampleTranslation": "他的現場演出非常受歡迎。"
-        },
-        {
-          "word": "映画",
-          "reading": "eiga",
-          "meaning": "電影",
-          "example": "この映画は感動的です。",
-          "exampleTranslation": "這部電影很感人。",
-          "level": "N5"
-        },
-        {
-          "word": "音楽",
-          "reading": "ongaku",
-          "meaning": "音樂",
-          "example": "音楽が好きです。",
-          "exampleTranslation": "我喜歡音樂。",
-          "level": "N5"
-        },
-        {
-          "word": "公開",
-          "reading": "kokai",
-          "meaning": "公開",
-          "example": "映画は来週公開されます。",
-          "exampleTranslation": "電影將於下週上映。",
-          "level": "N1"
-        },
-        {
-          "word": "賞",
-          "reading": "shou",
-          "meaning": "獎",
-          "example": "彼は賞を受賞しました。",
-          "exampleTranslation": "他獲得了獎項。",
-          "level": "N3"
-        },
-        {
-          "word": "決定",
-          "reading": "kettei",
-          "meaning": "決定",
-          "example": "会議で決定しました。",
-          "exampleTranslation": "在會議中決定了。",
-          "level": "N3"
-        },
-        {
-          "word": "特集",
-          "reading": "tokushuu",
-          "meaning": "特集",
-          "example": "この番組は特集です。",
-          "exampleTranslation": "這個節目是特集。",
-          "level": "N1"
-        },
-        {
-          "word": "素晴らしい",
-          "reading": "subarashii",
-          "meaning": "精彩的",
-          "example": "彼の演奏は素晴らしいです。",
-          "exampleTranslation": "他的演奏非常精彩。",
-          "level": "N3"
-        },
-        {
-          "word": "期待",
-          "reading": "kitai",
-          "meaning": "期待",
-          "example": "多くの人が期待しています。",
-          "exampleTranslation": "很多人都在期待。",
-          "level": "N3"
-        }
-      ],
-      "grammar": [
-        {
-          "pattern": "〜が",
-          "explanation": "表示主語或強調主體。",
-          "example": "MALTAがサックスを演奏します。",
-          "exampleTranslation": "MALTA演奏薩克斯風琴。",
-          "level": "N5"
-        },
-        {
-          "pattern": "〜です",
-          "explanation": "表示斷定或描述。",
-          "example": "これは映画です。",
-          "exampleTranslation": "這是電影。",
-          "level": "N5"
-        },
-        {
-          "pattern": "〜に",
-          "explanation": "表示方向或目的地。",
-          "example": "年明けに公開されます。",
-          "exampleTranslation": "將於年初上映。",
-          "level": "N5"
-        },
-        {
-          "pattern": "〜を",
-          "explanation": "表示動作的對象。",
-          "example": "音楽を楽しみます。",
-          "exampleTranslation": "享受音樂。",
-          "level": "N5"
-        },
-        {
-          "pattern": "〜から",
-          "explanation": "表示起點或來源。",
-          "example": "彼はアメリカから来ました。",
-          "exampleTranslation": "他來自美國。",
-          "level": "N5"
-        }
-      ],
-      "quiz": [
-        {
-          "type": "choice",
-          "question": "MALTAは何を演奏しますか？",
-          "options": [
-            "ピアノ",
-            "ギター",
-            "サックス",
-            "バイオリン"
-          ],
-          "correctAnswer": 2,
-          "optionsTranslation": [
-            "鋼琴",
-            "吉他",
-            "薩克斯風琴",
-            "小提琴"
-          ],
-          "explanation": "根據文章，MALTA是薩克斯風琴演奏者。",
-          "translation": "MALTA演奏什麼？"
-        },
-        {
-          "type": "choice",
-          "question": "映画はいつ公開されますか？",
-          "options": [
-            "来週",
-            "年明け",
-            "去年",
-            "来年"
-          ],
-          "correctAnswer": 1,
-          "optionsTranslation": [
-            "下週",
-            "年初",
-            "去年",
-            "明年"
-          ],
-          "explanation": "文章提到電影將於年明け公開。",
-          "translation": "電影何時上映？"
-        },
-        {
-          "type": "choice",
-          "question": "MALTAは何を受賞しましたか？",
-          "options": [
-            "グラミー賞",
-            "ジャズ大賞",
-            "映画賞",
-            "文學賞"
-          ],
-          "correctAnswer": 1,
-          "optionsTranslation": [
-            "格萊美獎",
-            "爵士大獎",
-            "電影獎",
-            "文學獎"
-          ],
-          "explanation": "根據文章，MALTA將獲得2026年爵士大獎。",
-          "translation": "MALTA獲得了什麼獎？"
         }
       ],
       "added_date": "2026-12-04"
