@@ -1,7 +1,244 @@
 {
-  "last_updated": "2026-12-19T01:50:57.778056",
-  "date": "2026-12-19",
+  "last_updated": "2026-12-20T01:37:36.913454",
+  "date": "2026-12-20",
   "korean": [
+    {
+      "title": "“중학생 딸이 3일간 50만원 썼습니다”…부모들 아무말 못하고 지갑 연 이유 - 매일경제",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5lbVktazBteXM1S3NNNFhTQ0cwQjUzSi1CMGZwMzdVRXlQV1NBVzNNZ0lxZW5aUS1fSGxWc2NaZGpmcGFxV1ItTmVvME1jOHFaS0tmaw?oc=5",
+      "published": "Sat, 19 Dec 2026 23:57:33 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE5lbVktazBteXM1S3NNNFhTQ0cwQjUzSi1CMGZwMzdVRXlQV1NBVzNNZ0lxZW5aUS1fSGxWc2NaZGpmcGFxV1ItTmVvME1jOHFaS0tmaw?oc=5\" target=\"_blank\">“중학생 딸이 3일간 50만원 썼습니다”…부모들 아무말 못하고 지갑 연 이유</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">매일경제</font>",
+      "source": "매일경제",
+      "fullContent": {
+        "beginner": "중학생 딸이 3일 동안 50만원을 썼습니다. 부모님은 놀랐습니다. 그래서 부모님은 돈을 주었습니다.",
+        "intermediate": "중학생 딸이 3일 동안 50만원을 썼다는 이야기가 전해졌습니다. 부모들은 처음에는 놀라웠지만, 딸의 필요를 이해하게 되었습니다. 그래서 부모들은 딸에게 추가 용돈을 주기로 결정했습니다.",
+        "advanced": "최근 한 중학생이 단 3일 만에 50만원을 사용한 사건이 보도되었습니다. 이 사실을 알게 된 부모는 처음에는 매우 놀랐습니다. 하지만 딸의 사용 내역을 확인한 후, 부모는 그녀의 필요와 상황을 이해하게 되었습니다. 그들은 딸에게 더 많은 용돈을 주기로 결정하고, 현명한 소비에 대해 함께 이야기하기로 했습니다.",
+        "original": "“중학생 딸이 3일간 50만원 썼습니다”…부모들 아무말 못하고 지갑 연 이유",
+        "titleTranslation": "「中學生女兒在3天內花了50萬…父母無言以對的原因」",
+        "translations": {
+          "beginner": [
+            "中學生女兒在3天內花了50萬。",
+            "父母感到非常驚訝。",
+            "所以父母給了她一些錢。"
+          ],
+          "intermediate": [
+            "有報導說中學生女兒在3天內花了50萬。",
+            "父母最初感到驚訝，但漸漸理解了女兒的需求。",
+            "因此，父母決定給女兒額外的零用錢。"
+          ],
+          "advanced": [
+            "最近有報導指出，一名中學生在短短3天內花費了50萬的事件。",
+            "得知這個消息後，父母最初感到非常驚訝。",
+            "但在查看女兒的消費紀錄後，他們漸漸理解了她的需求和情況。",
+            "最終，父母決定給女兒更多的零用錢，並一起討論聰明消費的重要性。"
+          ]
+        }
+      },
+      "vocabulary": [
+        {
+          "word": "중학생",
+          "reading": "junghaksaeng",
+          "meaning": "中學生",
+          "example": "그녀는 중학생입니다.",
+          "exampleTranslation": "她是中學生。",
+          "level": "2"
+        },
+        {
+          "word": "딸",
+          "reading": "ttal",
+          "meaning": "女兒",
+          "example": "그의 딸은 예쁩니다.",
+          "exampleTranslation": "他的女兒很漂亮。",
+          "level": "1"
+        },
+        {
+          "word": "부모",
+          "reading": "bumo",
+          "meaning": "父母",
+          "example": "부모는 자녀를 사랑합니다.",
+          "exampleTranslation": "父母愛孩子。",
+          "level": "1"
+        },
+        {
+          "word": "놀라다",
+          "reading": "nollada",
+          "meaning": "驚訝",
+          "example": "그 소식에 놀랐습니다.",
+          "exampleTranslation": "對那個消息感到驚訝。",
+          "level": "2"
+        },
+        {
+          "word": "돈",
+          "reading": "don",
+          "meaning": "錢",
+          "example": "돈이 필요합니다.",
+          "exampleTranslation": "我需要錢。",
+          "level": "1"
+        },
+        {
+          "word": "용돈",
+          "reading": "yongdon",
+          "meaning": "零用錢",
+          "example": "그녀는 매달 용돈을 받습니다.",
+          "exampleTranslation": "她每個月都會收到零用錢。",
+          "level": "2"
+        },
+        {
+          "word": "필요",
+          "reading": "pillyo",
+          "meaning": "需要",
+          "example": "이것이 필요합니다.",
+          "exampleTranslation": "我需要這個。",
+          "level": "3"
+        },
+        {
+          "word": "상황",
+          "reading": "sanghwang",
+          "meaning": "情況",
+          "example": "상황을 잘 이해해야 합니다.",
+          "exampleTranslation": "必須好好理解情況。",
+          "level": "4"
+        },
+        {
+          "word": "결정하다",
+          "reading": "gyeoljeonghada",
+          "meaning": "決定",
+          "example": "우리는 결정을 내렸습니다.",
+          "exampleTranslation": "我們做出了決定。",
+          "level": "4"
+        },
+        {
+          "word": "소비",
+          "reading": "sobi",
+          "meaning": "消費",
+          "example": "현명한 소비가 중요합니다.",
+          "exampleTranslation": "聰明的消費很重要。",
+          "level": "3"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "~ㄴ/은 후에",
+          "explanation": "表示在某個動作之後",
+          "example": "밥을 먹은 후에 공부합니다.",
+          "exampleTranslation": "吃完飯後我學習。",
+          "level": "3"
+        },
+        {
+          "pattern": "아/어도",
+          "explanation": "表示即使如此，也...",
+          "example": "비가 와도 나갑니다.",
+          "exampleTranslation": "即使下雨我也會出去。",
+          "level": "3"
+        },
+        {
+          "pattern": "~기로 하다",
+          "explanation": "表示決定做某事",
+          "example": "나는 여행을 가기로 했습니다.",
+          "exampleTranslation": "我決定去旅行。",
+          "level": "3"
+        },
+        {
+          "pattern": "~게 되다",
+          "explanation": "表示某種狀態的變化",
+          "example": "좋은 친구가 생기게 되었습니다.",
+          "exampleTranslation": "我交到了好朋友。",
+          "level": "3"
+        },
+        {
+          "pattern": "때문에",
+          "explanation": "表示原因",
+          "example": "날씨가 좋기 때문에 나갔습니다.",
+          "exampleTranslation": "因為天氣好，所以我出去了。",
+          "level": "4"
+        }
+      ],
+      "quiz": [
+        {
+          "type": "choice",
+          "question": "중학생 딸이 얼마를 썼습니까?",
+          "options": [
+            "30만원",
+            "50만원",
+            "70만원",
+            "100만원"
+          ],
+          "correctAnswer": 1,
+          "optionsTranslation": [
+            "30萬",
+            "50萬",
+            "70萬",
+            "100萬"
+          ],
+          "explanation": "新聞中提到中學生女兒在三天內花了50萬。",
+          "translation": "中學生女兒花了多少錢？"
+        },
+        {
+          "type": "choice",
+          "question": "부모들은 어떻게 했습니까?",
+          "options": [
+            "화냈다",
+            "놀랐다",
+            "무시했다",
+            "도와주었다"
+          ],
+          "correctAnswer": 1,
+          "optionsTranslation": [
+            "生氣",
+            "驚訝",
+            "忽視",
+            "幫助"
+          ],
+          "explanation": "父母對女兒的消費感到驚訝，這在文章中有提及。",
+          "translation": "父母怎麼做了？"
+        },
+        {
+          "type": "choice",
+          "question": "부모들은 딸에게 무엇을 주기로 했습니까?",
+          "options": [
+            "용돈",
+            "과자",
+            "책",
+            "장난감"
+          ],
+          "correctAnswer": 0,
+          "optionsTranslation": [
+            "零用錢",
+            "零食",
+            "書",
+            "玩具"
+          ],
+          "explanation": "父母決定給女兒額外的零用錢。",
+          "translation": "父母決定給女兒什麼？"
+        },
+        {
+          "type": "reorder",
+          "question": "다음 문장을 재배열하세요.",
+          "words": [
+            "부모는",
+            "상황을",
+            "이해했습니다",
+            "딸의"
+          ],
+          "correctAnswer": "부모는 딸의 상황을 이해했습니다.",
+          "explanation": "正確的句子順序表達了父母理解女兒的情況。",
+          "translation": "請重組以下句子。"
+        },
+        {
+          "type": "reorder",
+          "question": "다음 문장을 재배열하세요.",
+          "words": [
+            "돈을",
+            "부모는",
+            "주기로",
+            "결정했습니다"
+          ],
+          "correctAnswer": "부모는 돈을 주기로 결정했습니다.",
+          "explanation": "正確的句子順序表達了父母決定給錢。",
+          "translation": "請重組以下句子。"
+        }
+      ],
+      "added_date": "2026-12-20"
+    },
     {
       "title": "'방시혁 ‘K-팝 방법론’ 통했다'..산토스 브라보스, 48시간 만에 8회 공연 전석 매진 - 조선일보",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbWlzbGhVTFY2VWpyX0xYcWEwM3loUDZ2S3I2ZUtiaHVUTWc3REUtMnFUWUtpeVVKVUNnSGlYd25vZW1tdmVZdXRTVThnTS1FbXdrd0NQSWE3MXN3VzRnY1F6dWRVWXNOakRkSG9vb2RYbFFTSnVVS0l6NkppVmRvMlY1LWhRTTZsemc?oc=5",
@@ -2675,6 +2912,219 @@
     }
   ],
   "japanese": [
+    {
+      "title": "jo0ji 武道館公演 「jo0ji ONEMAN LIVE 2027 ”＝” equal」& 2nd Album特設サイト - ソニーミュージックオフィシャルサイト",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBIdkw2cUxJSld1NGJVVkl4QlJrZENEUFZSZ0JDTVBGb3lVZnlFUi1JbUtVWHJVbExRTV9udFROTUdHVTdkcnhvajVaa0RpSmRkbDB1TzJEYXp0aDlLR2hCRE5rYkFqTTlZYndJ?oc=5",
+      "published": "Sat, 19 Dec 2026 10:05:31 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTFBIdkw2cUxJSld1NGJVVkl4QlJrZENEUFZSZ0JDTVBGb3lVZnlFUi1JbUtVWHJVbExRTV9udFROTUdHVTdkcnhvajVaa0RpSmRkbDB1TzJEYXp0aDlLR2hCRE5rYkFqTTlZYndJ?oc=5\" target=\"_blank\">jo0ji 武道館公演 「jo0ji ONEMAN LIVE 2027 ”＝” equal」& 2nd Album特設サイト</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ソニーミュージックオフィシャルサイト</font>",
+      "source": "ソニーミュージックオフィシャルサイト",
+      "fullContent": {
+        "beginner": "jo0jiというアーティストが武道館でライブをします。ライブの名前は「jo0ji ONEMAN LIVE 2027」です。新しいアルバムも出ます。",
+        "intermediate": "jo0jiは2027年に武道館でのオンマンライブを行います。このライブのタイトルは「jo0ji ONEMAN LIVE 2027 ”＝” equal」です。また、jo0jiの2ndアルバムの特設サイトも開設されました。多くのファンがこのイベントを楽しみにしています。",
+        "advanced": "jo0jiは2027年に東京の武道館で特別なオンマンライブを開催する予定です。このライブは「jo0ji ONEMAN LIVE 2027 ”＝” equal」と名付けられ、彼の2ndアルバムのリリースに合わせて行われます。特設サイトもソニーミュージックオフィシャルサイトに設置され、アルバムの詳細やチケット情報などが提供される予定です。ファンからの期待は高まっており、彼のパフォーマンスに対する関心が集まっています。",
+        "original": "jo0ji 武道館公演 「jo0ji ONEMAN LIVE 2027 ”＝” equal」& 2nd Album特設サイト - ソニーミュージックオフィシャルサイト",
+        "titleTranslation": "jo0ji 武道館公演 「jo0ji ONEMAN LIVE 2027 ”＝” equal」& 2nd 專輯特設網站",
+        "translations": {
+          "beginner": [
+            "jo0ji這位藝術家將在武道館舉行演唱會。",
+            "演唱會的名稱是「jo0ji ONEMAN LIVE 2027」。",
+            "新專輯也將推出。"
+          ],
+          "intermediate": [
+            "jo0ji將於2027年在武道館舉行獨唱會。",
+            "這場演出的標題是「jo0ji ONEMAN LIVE 2027 ”＝” equal」。",
+            "此外，jo0ji的第二張專輯特設網站也已經開通。",
+            "許多粉絲期待著這個活動。",
+            "這場演出將吸引大量的觀眾。"
+          ],
+          "advanced": [
+            "jo0ji計劃在2027年於東京的武道館舉行一場特別的獨唱會。",
+            "這場演出名為「jo0ji ONEMAN LIVE 2027 ”＝” equal」，",
+            "並將與他的第二張專輯的發行時間相吻合。",
+            "特設網站已經在索尼音樂官方網站上設置，",
+            "提供專輯的詳細資訊和票務資訊。",
+            "粉絲們的期待感正在上升，",
+            "對於他的表演受到了廣泛關注。"
+          ]
+        }
+      },
+      "vocabulary": [
+        {
+          "word": "武道館",
+          "reading": "Budōkan",
+          "meaning": "武道館",
+          "example": "武道館でコンサートがあります。",
+          "exampleTranslation": "武道館將舉行音樂會。"
+        },
+        {
+          "word": "ライブ",
+          "reading": "raibu",
+          "meaning": "現場演出",
+          "example": "ライブに行くのが好きです。",
+          "exampleTranslation": "我喜歡去現場演出。"
+        },
+        {
+          "word": "アルバム",
+          "reading": "arubamu",
+          "meaning": "專輯",
+          "example": "新しいアルバムが出ました。",
+          "exampleTranslation": "新專輯已經發行了。",
+          "level": "N3"
+        },
+        {
+          "word": "特設サイト",
+          "reading": "tokusetusaito",
+          "meaning": "特設網站",
+          "example": "特設サイトで情報を見ました。",
+          "exampleTranslation": "我在特設網站上看到了資訊。"
+        },
+        {
+          "word": "ファン",
+          "reading": "fan",
+          "meaning": "粉絲",
+          "example": "彼は多くのファンに支持されています。",
+          "exampleTranslation": "他得到許多粉絲的支持。",
+          "level": "N1"
+        },
+        {
+          "word": "期待",
+          "reading": "kitai",
+          "meaning": "期待",
+          "example": "新しい曲に期待しています。",
+          "exampleTranslation": "我對新歌充滿期待。",
+          "level": "N3"
+        },
+        {
+          "word": "公演",
+          "reading": "kōen",
+          "meaning": "公演",
+          "example": "公演の日が楽しみです。",
+          "exampleTranslation": "我期待公演的日子。",
+          "level": "N1"
+        },
+        {
+          "word": "詳細",
+          "reading": "shōsai",
+          "meaning": "詳細",
+          "example": "詳細はウェブサイトを見てください。",
+          "exampleTranslation": "詳細請參見網站。",
+          "level": "N1"
+        },
+        {
+          "word": "情報",
+          "reading": "jōhō",
+          "meaning": "資訊",
+          "example": "情報を集めるのが大事です。",
+          "exampleTranslation": "收集資訊是很重要的。",
+          "level": "N3"
+        },
+        {
+          "word": "観客",
+          "reading": "kankyaku",
+          "meaning": "觀眾",
+          "example": "観客が盛り上がりました。",
+          "exampleTranslation": "觀眾們熱情高漲。",
+          "level": "N3"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "〜がある",
+          "explanation": "表示存在某物或某事。",
+          "example": "東京に武道館があります。",
+          "exampleTranslation": "東京有武道館。",
+          "level": "N5"
+        },
+        {
+          "pattern": "〜に行く",
+          "explanation": "表示前往某地。",
+          "example": "コンサートに行きます。",
+          "exampleTranslation": "我將去音樂會。",
+          "level": "N5"
+        },
+        {
+          "pattern": "〜のために",
+          "explanation": "表示為了某個目的。",
+          "example": "公演のために準備します。",
+          "exampleTranslation": "我為了演出而準備。",
+          "level": "N2"
+        },
+        {
+          "pattern": "〜と名付ける",
+          "explanation": "表示給某事物命名。",
+          "example": "このライブは特別と名付けられました。",
+          "exampleTranslation": "這場演出被命名為特別。",
+          "level": "N2"
+        },
+        {
+          "pattern": "〜が楽しみ",
+          "explanation": "表示期待某事。",
+          "example": "公演が楽しみです。",
+          "exampleTranslation": "我期待這場演出。",
+          "level": "N3"
+        }
+      ],
+      "quiz": [
+        {
+          "type": "choice",
+          "question": "jo0jiの新しいアルバムは何ですか？",
+          "options": [
+            "アルバム名は「equal」です。",
+            "アルバム名は「live」です。",
+            "アルバム名は「2027」です。",
+            "アルバム名は「特設」です。"
+          ],
+          "correctAnswer": 0,
+          "optionsTranslation": [
+            "專輯名稱是「equal」。",
+            "專輯名稱是「live」。",
+            "專輯名稱是「2027」。",
+            "專輯名稱是「特設」。"
+          ],
+          "explanation": "正確答案是專輯名稱是「equal」。",
+          "translation": "jo0ji的新專輯名稱是什麼？"
+        },
+        {
+          "type": "choice",
+          "question": "武道館で行われるイベントは何ですか？",
+          "options": [
+            "映画の上映",
+            "コンサート",
+            "スポーツイベント",
+            "美術展"
+          ],
+          "correctAnswer": 1,
+          "optionsTranslation": [
+            "電影放映",
+            "音樂會",
+            "體育賽事",
+            "美術展"
+          ],
+          "explanation": "正確答案是音樂會，因為文中提到jo0ji的演出。",
+          "translation": "武道館將舉行什麼活動？"
+        },
+        {
+          "type": "choice",
+          "question": "特設サイトはどこにありますか？",
+          "options": [
+            "音楽サイト",
+            "ソニーミュージックオフィシャルサイト",
+            "個人のブログ",
+            "SNS"
+          ],
+          "correctAnswer": 1,
+          "optionsTranslation": [
+            "音樂網站",
+            "索尼音樂官方網站",
+            "個人部落格",
+            "社交媒體"
+          ],
+          "explanation": "正確答案是索尼音樂官方網站，因為文中提到特設網站的位置。",
+          "translation": "特設網站在哪裡？"
+        }
+      ],
+      "added_date": "2026-12-20"
+    },
     {
       "title": "THE ALFEE、年越し特番で貴重なライブ映像を一挙放送 ドラえもんとの共演やクリスマスイブの武道館公演も - Yahoo!ニュース",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBYd2NHVHo1ZDJSQm1ScWdhUHhqRVNVN3RJRkVtRDg2ekh1ek1SRFEydlFRaUc5R3Qwd3B2bF82Z3ZUTGtDdkVaSTBnX1RVOGM5ZGdWWHFnNVJXMjBTMDh5UVZmVEhjVlZ0T2plUC1wMnNrYXR1V19Xd185b2VUZ2M?oc=5",
