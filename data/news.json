@@ -1,7 +1,221 @@
 {
-  "last_updated": "2026-12-20T01:37:36.913454",
-  "date": "2026-12-20",
+  "last_updated": "2026-12-21T01:46:49.380965",
+  "date": "2026-12-21",
   "korean": [
+    {
+      "title": "[K-팝] 2027년 새해 서울·인천 대형 공연장, K팝 아티스트들로 가득 찬다 - 굿모닝베트남미디어",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1WSVY1M2xrVERLamNHMkNXcng3SndVWG1PUmg5LVIzZk5CT0FBTlVBRkhyS1VEY1hBNFJGVU1ZcHYySXZmbk42djBEaWFlenNkV1NCakRaUnJsRFpvSzVJUU9MLWtQYXk4Q3QzWUNybG0?oc=5",
+      "published": "Sun, 20 Dec 2026 10:09:12 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE1WSVY1M2xrVERLamNHMkNXcng3SndVWG1PUmg5LVIzZk5CT0FBTlVBRkhyS1VEY1hBNFJGVU1ZcHYySXZmbk42djBEaWFlenNkV1NCakRaUnJsRFpvSzVJUU9MLWtQYXk4Q3QzWUNybG0?oc=5\" target=\"_blank\">[K-팝] 2027년 새해 서울·인천 대형 공연장, K팝 아티스트들로 가득 찬다</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">굿모닝베트남미디어</font>",
+      "source": "굿모닝베트남미디어",
+      "fullContent": {
+        "beginner": "2027년 새해 서울과 인천에서 K팝 공연이 열립니다. 많은 아티스트들이 무대에 서게 됩니다. 팬들이 많이 올 것입니다.",
+        "intermediate": "2027년 새해, 서울과 인천의 대형 공연장에서 K팝 아티스트들이 공연을 할 예정입니다. 다양한 아티스트가 참여할 것으로 보입니다. 팬들은 이 공연을 매우 기다리고 있습니다. 많은 사람들이 티켓을 사려고 할 것입니다. K팝은 전 세계적으로 인기가 많습니다.",
+        "advanced": "2027년 새해, 서울과 인천의 대형 공연장에서 K팝 아티스트들이 가득 차게 될 것입니다. 이 공연은 K팝 팬들에게 큰 기대를 모으고 있습니다. 많은 아티스트들이 참여할 예정이며, 다양한 장르의 음악을 선보일 것입니다. 공연 준비가 한창인 가운데, 팬들은 티켓 구매에 열을 올리고 있습니다. K팝은 이제 세계 음악 시장에서 중요한 위치를 차지하고 있습니다.",
+        "original": "[K-팝] 2027년 새해 서울·인천 대형 공연장, K팝 아티스트들로 가득 찬다",
+        "titleTranslation": "2027年新年首爾·仁川大型演出場將充滿K-pop藝術家",
+        "translations": {
+          "beginner": [
+            "2027年新年首爾和仁川將舉辦K-pop演出。",
+            "許多藝術家將會登台。",
+            "粉絲們將會很多。"
+          ],
+          "intermediate": [
+            "2027年新年，首爾與仁川的大型演出場將會有K-pop藝術家的演出。",
+            "各種藝術家將參與其中。",
+            "粉絲對這場演出非常期待。",
+            "許多人會想要購買票。",
+            "K-pop在全球都非常受歡迎。"
+          ],
+          "advanced": [
+            "2027年新年，首爾與仁川的大型演出場將會充滿K-pop藝術家。",
+            "這場演出讓K-pop粉絲倍感期待。",
+            "許多藝術家將參與，並展現各種音樂風格。",
+            "在準備演出的同時，粉絲們正在熱烈購票。",
+            "K-pop如今在全球音樂市場上佔據著重要位置。"
+          ]
+        }
+      },
+      "vocabulary": [
+        {
+          "word": "공연",
+          "reading": "gongyeon",
+          "meaning": "演出",
+          "example": "많은 공연이 열릴 것입니다.",
+          "exampleTranslation": "將舉辦許多演出。",
+          "level": "3"
+        },
+        {
+          "word": "아티스트",
+          "reading": "atiseuteu",
+          "meaning": "藝術家",
+          "example": "여러 아티스트가 참여합니다.",
+          "exampleTranslation": "將有多位藝術家參與。",
+          "level": "4"
+        },
+        {
+          "word": "팬",
+          "reading": "paen",
+          "meaning": "粉絲",
+          "example": "팬들이 많이 올 것입니다.",
+          "exampleTranslation": "粉絲會很多。",
+          "level": "1"
+        },
+        {
+          "word": "티켓",
+          "reading": "tiket",
+          "meaning": "票",
+          "example": "티켓을 사야 합니다.",
+          "exampleTranslation": "需要買票。",
+          "level": "1"
+        },
+        {
+          "word": "기대",
+          "reading": "gidae",
+          "meaning": "期待",
+          "example": "많은 사람들이 기대하고 있습니다.",
+          "exampleTranslation": "很多人都在期待。",
+          "level": "2"
+        },
+        {
+          "word": "장르",
+          "reading": "jangreu",
+          "meaning": "類型",
+          "example": "다양한 장르의 음악.",
+          "exampleTranslation": "各種音樂類型。",
+          "level": "4"
+        },
+        {
+          "word": "세계",
+          "reading": "segye",
+          "meaning": "世界",
+          "example": "K팝은 세계적으로 유명합니다.",
+          "exampleTranslation": "K-pop在世界上非常有名。",
+          "level": "2"
+        },
+        {
+          "word": "대형",
+          "reading": "daehyeong",
+          "meaning": "大型",
+          "example": "대형 공연장이 필요합니다.",
+          "exampleTranslation": "需要大型演出場。",
+          "level": "3"
+        },
+        {
+          "word": "음악",
+          "reading": "eumak",
+          "meaning": "音樂",
+          "example": "음악을 좋아합니다.",
+          "exampleTranslation": "喜歡音樂。",
+          "level": "1"
+        },
+        {
+          "word": "준비",
+          "reading": "junbi",
+          "meaning": "準備",
+          "example": "공연 준비가 한창입니다.",
+          "exampleTranslation": "演出準備正在進行中。",
+          "level": "2"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "~(으)ㄹ 것입니다",
+          "explanation": "表示未來的推測或預測。",
+          "example": "많은 사람들이 올 것입니다.",
+          "exampleTranslation": "將會有很多人來。",
+          "level": "4"
+        },
+        {
+          "pattern": "다양한 + N",
+          "explanation": "用於形容詞，表示多樣的某物。",
+          "example": "다양한 장르의 음악입니다.",
+          "exampleTranslation": "是多樣化的音樂類型。",
+          "level": "3"
+        },
+        {
+          "pattern": "기대하다",
+          "explanation": "表示期待或盼望。",
+          "example": "팬들은 공연을 기대하고 있습니다.",
+          "exampleTranslation": "粉絲們期待演出。",
+          "level": "3"
+        },
+        {
+          "pattern": "많은 + N",
+          "explanation": "用來形容數量多的某物。",
+          "example": "많은 아티스트가 참여합니다.",
+          "exampleTranslation": "有很多藝術家參加。",
+          "level": "2"
+        },
+        {
+          "pattern": "준비하다",
+          "explanation": "表示準備某事。",
+          "example": "공연 준비를 하고 있습니다.",
+          "exampleTranslation": "正在準備演出。",
+          "level": "2"
+        }
+      ],
+      "quiz": [
+        {
+          "type": "choice",
+          "question": "2027년 새해 공연은 어디에서 열리나요?",
+          "options": [
+            "서울과 인천",
+            "부산과 대구",
+            "광주와 제주",
+            "서울과 부산"
+          ],
+          "correctAnswer": 0,
+          "optionsTranslation": [
+            "首爾和仁川",
+            "釜山和大邱",
+            "光州和濟州",
+            "首爾和釜山"
+          ],
+          "explanation": "根據新聞內容，2027年新年演出將在首爾和仁川舉行。",
+          "translation": "2027年新年演出在哪裡舉行？"
+        },
+        {
+          "type": "choice",
+          "question": "K팝 아티스트들은 어떤 공연을 준비하고 있나요?",
+          "options": [
+            "대형 공연",
+            "소형 공연",
+            "야외 공연",
+            "클럽 공연"
+          ],
+          "correctAnswer": 0,
+          "optionsTranslation": [
+            "大型演出",
+            "小型演出",
+            "戶外演出",
+            "俱樂部演出"
+          ],
+          "explanation": "文章中提到將會有大型演出。",
+          "translation": "K-pop藝術家們正在準備什麼演出？"
+        },
+        {
+          "type": "choice",
+          "question": "K팝의 인기 이유는 무엇인가요?",
+          "options": [
+            "음악과 춤",
+            "패션",
+            "언어",
+            "음식"
+          ],
+          "correctAnswer": 0,
+          "optionsTranslation": [
+            "音樂和舞蹈",
+            "時尚",
+            "語言",
+            "食物"
+          ],
+          "explanation": "K-pop的受歡迎程度主要來自於音樂和舞蹈的吸引力。",
+          "translation": "K-pop受歡迎的原因是什麼？"
+        }
+      ],
+      "added_date": "2026-12-21"
+    },
     {
       "title": "“중학생 딸이 3일간 50만원 썼습니다”…부모들 아무말 못하고 지갑 연 이유 - 매일경제",
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5lbVktazBteXM1S3NNNFhTQ0cwQjUzSi1CMGZwMzdVRXlQV1NBVzNNZ0lxZW5aUS1fSGxWc2NaZGpmcGFxV1ItTmVvME1jOHFaS0tmaw?oc=5",
@@ -2670,248 +2884,235 @@
         }
       ],
       "added_date": "2026-12-08"
-    },
+    }
+  ],
+  "japanese": [
     {
-      "title": "광명시 \"돔구장, 365일 멈추지 않는 'K-컬처 랜드마크'로 육성\" - 뉴스핌",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1UODl3S2E3Y3NIY3ppUXdaRVZtYlVFbDVBaXJ3SXd0eUNSaEZzWXlSUXFhQXowOWZGeUF4ZVlreHctRlFCMU5oUUlmZ09DU0w4TjVFa216b0h6SE4z?oc=5",
-      "published": "Mon, 07 Dec 2026 00:48:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE1UODl3S2E3Y3NIY3ppUXdaRVZtYlVFbDVBaXJ3SXd0eUNSaEZzWXlSUXFhQXowOWZGeUF4ZVlreHctRlFCMU5oUUlmZ09DU0w4TjVFa216b0h6SE4z?oc=5\" target=\"_blank\">광명시 \"돔구장, 365일 멈추지 않는 'K-컬처 랜드마크'로 육성\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스핌</font>",
-      "source": "뉴스핌",
+      "title": "NONA REEVESとRHYMESTERツーマンライブ開催決定（コメントあり） - ナタリー",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBORnU5Y2c0VDNmYTBWV3EybDZrSTNubFBNSTNmM3NPcVctOThxcVdDTTE4RzA4VDJNckZ4b3l0Y1psRlVyY1JrbElEMmI?oc=5",
+      "published": "Fri, 18 Dec 2026 13:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTEFVX3lxTFBORnU5Y2c0VDNmYTBWV3EybDZrSTNubFBNSTNmM3NPcVctOThxcVdDTTE4RzA4VDJNckZ4b3l0Y1psRlVyY1JrbElEMmI?oc=5\" target=\"_blank\">NONA REEVESとRHYMESTERツーマンライブ開催決定（コメントあり）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ナタリー</font>",
+      "source": "ナタリー",
       "fullContent": {
-        "beginner": "광명시는 돔구장을 만들고 있습니다. 이 곳은 K-컬처 랜드마크가 될 것입니다. 사람들이 많이 방문할 것입니다.",
-        "intermediate": "광명시는 돔구장을 365일 운영할 계획입니다. 이 돔구장은 K-컬처 랜드마크로 발전할 것입니다. 많은 문화 행사와 공연이 열릴 예정입니다. 방문객들은 다양한 경험을 할 수 있습니다. 이는 지역 경제에도 큰 도움이 될 것입니다.",
-        "advanced": "광명시는 새로운 돔구장을 통해 365일 멈추지 않는 K-컬처 랜드마크로 육성할 계획입니다. 이 돔구장은 다양한 문화 행사와 공연을 개최하여 관광객들을 유치할 것입니다. 또한, 이를 통해 지역 경제를 활성화하고, 시민들에게 더 많은 문화 혜택을 제공할 것입니다. 앞으로의 발전이 기대됩니다.",
-        "original": "광명시 \"돔구장, 365일 멈추지 않는 'K-컬처 랜드마크'로 육성\"",
-        "titleTranslation": "光明市「圓頂球場將培養為365天不間斷的K文化地標」",
+        "beginner": "NONA REEVESとRHYMESTERは、ライブをします。これはとても楽しみです。みんな来てください。",
+        "intermediate": "NONA REEVESとRHYMESTERのツーマンライブが決定しました。このライブは特別なイベントです。両方のアーティストが一緒に演奏します。ファンはとても楽しみにしています。詳細は後で発表されます。",
+        "advanced": "NONA REEVESとRHYMESTERによるツーマンライブの開催が正式に決定しました。このイベントは、両アーティストが共演する貴重な機会であり、ファンにとって特別な思い出となることでしょう。ライブの詳細情報は追って発表される予定ですが、既に多くのファンが期待を寄せています。音楽の力で心を一つにするこのイベントは、必見です。",
+        "original": "NONA REEVESとRHYMESTERツーマンライブ開催決定（コメントあり）",
+        "titleTranslation": "NONA REEVES與RHYMESTER決定舉辦雙人演唱會（附評論）",
         "translations": {
           "beginner": [
-            "光明市正在建造圓頂球場。",
-            "這裡將成為K文化地標。",
-            "人們會很多來訪。"
+            "NONA REEVES和RHYMESTER將舉行演唱會。",
+            "這讓人非常期待。",
+            "大家都來吧。"
           ],
           "intermediate": [
-            "光明市計畫全年運營圓頂球場。",
-            "這個圓頂球場將發展成K文化地標。",
-            "將舉辦許多文化活動和表演。",
-            "遊客將能夠獲得各種體驗。",
-            "這對當地經濟也將有很大幫助。"
+            "NONA REEVES和RHYMESTER的雙人演唱會已經決定。",
+            "這場演唱會是一個特別的活動。",
+            "兩位藝術家將一起演出。",
+            "粉絲們非常期待這個演唱會。",
+            "詳細資訊將在稍後公佈。"
           ],
           "advanced": [
-            "光明市計畫透過新的圓頂球場成為365天不間斷的K文化地標。",
-            "這個圓頂球場將舉辦各種文化活動和表演以吸引遊客。",
-            "此外，這將活化當地經濟，並為市民提供更多文化福利。",
-            "未來的發展令人期待。"
+            "NONA REEVES和RHYMESTER的雙人演唱會的舉辦正式決定。",
+            "這個活動是兩位藝術家同台演出的珍貴機會。",
+            "對粉絲來說，這將是特別的回憶。",
+            "演唱會的詳細資訊將在稍後公佈。",
+            "不過，已經有很多粉絲在期待這個事件。",
+            "這場活動將通過音樂的力量讓心靈相通，實在不容錯過。"
           ]
         }
       },
       "vocabulary": [
         {
-          "word": "돔구장",
-          "reading": "domgujang",
-          "meaning": "圓頂球場",
-          "example": "돔구장이 새로 생겼습니다.",
-          "exampleTranslation": "圓頂球場新建成了。",
-          "level": "3"
+          "word": "ライブ",
+          "reading": "raibu",
+          "meaning": "演唱會",
+          "example": "ライブは楽しいです。",
+          "exampleTranslation": "演唱會很有趣。"
         },
         {
-          "word": "K-컬처",
-          "reading": "K-keolcheo",
-          "meaning": "K文化",
-          "example": "K-컬처가 세계적으로 유명합니다.",
-          "exampleTranslation": "K文化在世界上非常有名。",
-          "level": "6"
+          "word": "決定",
+          "reading": "kettei",
+          "meaning": "決定",
+          "example": "イベントが決定しました。",
+          "exampleTranslation": "活動已經決定了。",
+          "level": "N3"
         },
         {
-          "word": "랜드마크",
-          "reading": "raendeumakeu",
-          "meaning": "地標",
-          "example": "그 건물은 유명한 랜드마크입니다.",
-          "exampleTranslation": "那棟建築是著名的地標。",
-          "level": "4"
+          "word": "アーティスト",
+          "reading": "ātisuto",
+          "meaning": "藝術家",
+          "example": "彼は有名なアーティストです。",
+          "exampleTranslation": "他是一位著名的藝術家。"
         },
         {
-          "word": "운영",
-          "reading": "unyoung",
-          "meaning": "運營",
-          "example": "회사는 이 시스템을 운영하고 있습니다.",
-          "exampleTranslation": "公司正在運營這個系統。",
-          "level": "4"
+          "word": "ファン",
+          "reading": "fan",
+          "meaning": "粉絲",
+          "example": "ファンが集まっています。",
+          "exampleTranslation": "粉絲正在聚集。",
+          "level": "N1"
         },
         {
-          "word": "문화",
-          "reading": "munhwa",
-          "meaning": "文化",
-          "example": "한국 문화는 다양합니다.",
-          "exampleTranslation": "韓國文化是多樣的。",
-          "level": "3"
+          "word": "期待",
+          "reading": "kitai",
+          "meaning": "期待",
+          "example": "みんなが期待しています。",
+          "exampleTranslation": "大家都在期待。",
+          "level": "N3"
         },
         {
-          "word": "관광객",
-          "reading": "gwangwanggaek",
-          "meaning": "遊客",
-          "example": "관광객이 많이 방문했습니다.",
-          "exampleTranslation": "遊客來了很多。",
-          "level": "3"
+          "word": "詳細",
+          "reading": "shōsai",
+          "meaning": "詳細",
+          "example": "詳細は後で発表されます。",
+          "exampleTranslation": "詳細將在稍後公佈。",
+          "level": "N1"
         },
         {
-          "word": "경제",
-          "reading": "gyeongje",
-          "meaning": "經濟",
-          "example": "경제가 성장하고 있습니다.",
-          "exampleTranslation": "經濟正在增長。",
-          "level": "3"
+          "word": "共演",
+          "reading": "kyōen",
+          "meaning": "共演",
+          "example": "二人が共演します。",
+          "exampleTranslation": "兩人將共同演出。"
         },
         {
-          "word": "행사",
-          "reading": "haengsa",
-          "meaning": "活動",
-          "example": "다양한 행사가 열릴 예정입니다.",
-          "exampleTranslation": "將舉辦各種活動。",
-          "level": "3"
+          "word": "思い出",
+          "reading": "omoide",
+          "meaning": "回憶",
+          "example": "いい思い出になります。",
+          "exampleTranslation": "將成為美好的回憶。",
+          "level": "N3"
         },
         {
-          "word": "경험",
-          "reading": "gyeongheom",
-          "meaning": "經驗",
-          "example": "새로운 경험을 할 수 있습니다.",
-          "exampleTranslation": "可以獲得新的經驗。",
-          "level": "4"
+          "word": "音楽",
+          "reading": "ongaku",
+          "meaning": "音樂",
+          "example": "音楽が好きです。",
+          "exampleTranslation": "我喜歡音樂。",
+          "level": "N5"
         },
         {
-          "word": "발전",
-          "reading": "baljeon",
-          "meaning": "發展",
-          "example": "그 지역의 발전이 기대됩니다.",
-          "exampleTranslation": "期待那個地區的發展。",
-          "level": "4"
+          "word": "特別",
+          "reading": "tokubetsu",
+          "meaning": "特別",
+          "example": "これは特別なイベントです。",
+          "exampleTranslation": "這是一個特別的活動。",
+          "level": "N4"
         }
       ],
       "grammar": [
         {
-          "pattern": "을/를 계획하다",
-          "explanation": "表示計劃做某事。",
-          "example": "행사를 계획하고 있습니다.",
-          "exampleTranslation": "正在計劃舉辦活動。",
-          "level": "3"
+          "pattern": "〜が決定する",
+          "explanation": "表示某事已經做出決定。",
+          "example": "このイベントが決定しました。",
+          "exampleTranslation": "這個活動已經決定了。",
+          "level": "N2"
         },
         {
-          "pattern": "ㄹ/을 예정이다",
-          "explanation": "表示計劃或預定的事情。",
-          "example": "다음 주에 공연이 열릴 예정입니다.",
-          "exampleTranslation": "下週將舉行表演。",
-          "level": "4"
+          "pattern": "〜をする",
+          "explanation": "表示進行某個動作或活動。",
+          "example": "ライブをします。",
+          "exampleTranslation": "將舉行演唱會。",
+          "level": "N5"
         },
         {
-          "pattern": "와/과 함께",
-          "explanation": "表示與某人或某物一起。",
-          "example": "친구와 함께 갔습니다.",
-          "exampleTranslation": "和朋友一起去了。",
-          "level": "3"
+          "pattern": "〜がある",
+          "explanation": "表示存在某事物。",
+          "example": "特別なイベントがあります。",
+          "exampleTranslation": "有特別的活動。",
+          "level": "N5"
         },
         {
-          "pattern": "기 위해서",
-          "explanation": "表示為了某個目的。",
-          "example": "성공하기 위해서 노력해야 합니다.",
-          "exampleTranslation": "為了成功必須努力。",
-          "level": "3"
+          "pattern": "〜を楽しみにする",
+          "explanation": "表示期待某事發生。",
+          "example": "ファンは楽しみにしています。",
+          "exampleTranslation": "粉絲們非常期待。",
+          "level": "N2"
         },
         {
-          "pattern": "에 기여하다",
-          "explanation": "表示對某事物的貢獻。",
-          "example": "이 프로젝트가 지역 경제에 기여할 것입니다.",
-          "exampleTranslation": "這個項目將對當地經濟做出貢獻。",
-          "level": "4"
+          "pattern": "〜について",
+          "explanation": "表示關於某事的話題。",
+          "example": "詳細については後で発表されます。",
+          "exampleTranslation": "關於詳細的部分將在稍後公佈。",
+          "level": "N3"
         }
       ],
       "quiz": [
         {
           "type": "choice",
-          "question": "광명시는 무엇을 만들고 있습니까?",
+          "question": "NONA REEVESとRHYMESTERは何をしますか？",
           "options": [
-            "돔구장",
-            "학교",
-            "공원",
-            "영화관"
+            "映画を撮ります。",
+            "ライブをします。",
+            "本を出します。",
+            "旅行をします。"
           ],
-          "correctAnswer": 0,
+          "correctAnswer": 1,
           "optionsTranslation": [
-            "圓頂球場",
-            "學校",
-            "公園",
-            "電影院"
+            "拍電影。",
+            "舉行演唱會。",
+            "出版書籍。",
+            "去旅行。"
           ],
-          "explanation": "光明市正在建設圓頂球場。",
-          "translation": "光明市正在建設什麼？"
+          "explanation": "他們將舉行演唱會。",
+          "translation": "NONA REEVES與RHYMESTER將做什麼？"
         },
         {
           "type": "choice",
-          "question": "돔구장은 무엇으로 육성될까요?",
+          "question": "このイベントはどんなイベントですか？",
           "options": [
-            "K-컬처 랜드마크",
-            "체육관",
-            "호텔",
-            "상점"
+            "特別なイベントです。",
+            "普通のイベントです。",
+            "オンラインイベントです。",
+            "無料のイベントです。"
           ],
           "correctAnswer": 0,
           "optionsTranslation": [
-            "K文化地標",
-            "體育館",
-            "飯店",
-            "商店"
+            "特別的活動。",
+            "普通的活動。",
+            "線上活動。",
+            "免費活動。"
           ],
-          "explanation": "圓頂球場將作為K文化地標發展。",
-          "translation": "圓頂球場將被培養成什麼？"
+          "explanation": "這是一個特別的活動。",
+          "translation": "這個活動是什麼樣的活動？"
         },
         {
           "type": "choice",
-          "question": "이 돔구장은 언제 운영됩니까?",
+          "question": "ファンは何を期待していますか？",
           "options": [
-            "365일",
-            "100일",
-            "1년",
-            "6개월"
+            "新しいアルバム。",
+            "ライブ。",
+            "映画。",
+            "本。"
           ],
-          "correctAnswer": 0,
+          "correctAnswer": 1,
           "optionsTranslation": [
-            "365天",
-            "100天",
-            "1年",
-            "6個月"
+            "新專輯。",
+            "演唱會。",
+            "電影。",
+            "書籍。"
           ],
-          "explanation": "這個圓頂球場將全年運營。",
-          "translation": "這個圓頂球場將在什麼時候運營？"
+          "explanation": "粉絲們期待的是演唱會。",
+          "translation": "粉絲們期待什麼？"
         },
         {
           "type": "reorder",
-          "question": "다음 문장을 재배열하세요.",
+          "question": "以下の文を重組してください。",
           "words": [
-            "K-컬처",
-            "가",
-            "랜드마크",
-            "이곳은"
+            "特別",
+            "な",
+            "イベント",
+            "です",
+            "この"
           ],
-          "correctAnswer": "이곳은 K-컬처 랜드마크가",
-          "explanation": "正確的句子順序是“這裡是K文化地標”。",
-          "translation": "請重組以下句子。"
-        },
-        {
-          "type": "reorder",
-          "question": "다음 문장을 재배열하세요.",
-          "words": [
-            "운영",
-            "365일",
-            "할",
-            "계획입니다"
-          ],
-          "correctAnswer": "365일 운영할 계획입니다",
-          "explanation": "正確的句子順序是“計劃全年運營”。",
+          "correctAnswer": "この特別なイベントです。",
+          "explanation": "這句話的正確順序是描述一個特別的活動。",
           "translation": "請重組以下句子。"
         }
       ],
-      "added_date": "2026-12-07"
-    }
-  ],
-  "japanese": [
+      "added_date": "2026-12-21"
+    },
     {
       "title": "jo0ji 武道館公演 「jo0ji ONEMAN LIVE 2027 ”＝” equal」& 2nd Album特設サイト - ソニーミュージックオフィシャルサイト",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBIdkw2cUxJSld1NGJVVkl4QlJrZENEUFZSZ0JDTVBGb3lVZnlFUi1JbUtVWHJVbExRTV9udFROTUdHVTdkcnhvajVaa0RpSmRkbDB1TzJEYXp0aDlLR2hCRE5rYkFqTTlZYndJ?oc=5",
@@ -5733,231 +5934,6 @@
         }
       ],
       "added_date": "2026-12-07"
-    },
-    {
-      "title": "【ライブレポート】FUNKY MONKEY BΛBY’S、デビュー20周年のフィナーレ公演！アンコールにはDJケミカルがサプライズ出演 - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tTHdBdHpsMlJ5ZVp2dVB4UWJRV1o4NElpSGNDbVBfV0Zpa2pCZF9lU3hUZzNIOVJQZW13c1J1Ym1sV1BqZ1RuQ2pTc0tORk9DWm55aDA1TndXSzVqNDAwYXBjSGtaQkNvQXd3T1JjTFpScDlLSDRBV0o1bWh4Qm8?oc=5",
-      "published": "Sun, 06 Dec 2026 03:30:12 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE0tTHdBdHpsMlJ5ZVp2dVB4UWJRV1o4NElpSGNDbVBfV0Zpa2pCZF9lU3hUZzNIOVJQZW13c1J1Ym1sV1BqZ1RuQ2pTc0tORk9DWm55aDA1TndXSzVqNDAwYXBjSGtaQkNvQXd3T1JjTFpScDlLSDRBV0o1bWh4Qm8?oc=5\" target=\"_blank\">【ライブレポート】FUNKY MONKEY BΛBY’S、デビュー20周年のフィナーレ公演！アンコールにはDJケミカルがサプライズ出演</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
-      "source": "Yahoo!ニュース",
-      "fullContent": {
-        "beginner": "FUNKY MONKEY BΛBY’Sは、20周年の特別なライブをしました。たくさんのファンが来ました。DJケミカルも登場しました。",
-        "intermediate": "FUNKY MONKEY BΛBY’Sはデビュー20周年を祝うために、特別なフィナーレ公演を行いました。多くのファンが集まり、楽しい時間を過ごしました。アンコールにはDJケミカルがサプライズ出演し、会場を盛り上げました。",
-        "advanced": "FUNKY MONKEY BΛBY’Sはデビュー20周年を迎え、フィナーレ公演を盛大に行いました。多くのファンが詰めかけ、彼らの音楽を楽しむ姿が印象的でした。公演のクライマックスでは、DJケミカルがサプライズ出演し、観客たちは大いに盛り上がりました。この特別な夜は、アーティストにとってもファンにとっても忘れられない思い出となったことでしょう。",
-        "original": "【ライブレポート】FUNKY MONKEY BΛBY’S、デビュー20周年のフィナーレ公演！アンコールにはDJケミカルがサプライズ出演",
-        "titleTranslation": "【現場報導】FUNKY MONKEY BΛBY’S，出道20週年的最終演出！安可曲中DJ化學驚喜登場",
-        "translations": {
-          "beginner": [
-            "FUNKY MONKEY BΛBY’S舉辦了20週年的特別演唱會。",
-            "很多粉絲來了。",
-            "DJ化學也出現了。"
-          ],
-          "intermediate": [
-            "FUNKY MONKEY BΛBY’S舉辦了一場特別的告別演出以慶祝出道20週年。",
-            "許多粉絲聚集在一起，享受美好的時光。",
-            "安可曲中DJ化學驚喜登場，讓現場氣氛熱烈。"
-          ],
-          "advanced": [
-            "FUNKY MONKEY BΛBY’S在出道20週年之際，隆重舉行了一場告別演出。",
-            "許多粉絲匯聚一堂，享受他們的音樂。",
-            "演出高潮時，DJ化學驚喜現身，觀眾們的情緒達到了巔峰。",
-            "這個特別的夜晚，對於藝人和粉絲來說，都是難以忘懷的回憶。",
-            "在這次演出中，他們展現了多年的努力與成就。"
-          ]
-        }
-      },
-      "vocabulary": [
-        {
-          "word": "ライブ",
-          "reading": "raibu",
-          "meaning": "現場演出",
-          "example": "ライブはとても楽しかったです。",
-          "exampleTranslation": "現場演出非常有趣。"
-        },
-        {
-          "word": "公演",
-          "reading": "kouen",
-          "meaning": "演出",
-          "example": "彼らの公演は素晴らしかった。",
-          "exampleTranslation": "他們的演出非常精彩。",
-          "level": "N1"
-        },
-        {
-          "word": "ファン",
-          "reading": "fan",
-          "meaning": "粉絲",
-          "example": "ファンがたくさん集まりました。",
-          "exampleTranslation": "很多粉絲聚集在一起。",
-          "level": "N1"
-        },
-        {
-          "word": "特別",
-          "reading": "tokubetsu",
-          "meaning": "特別的",
-          "example": "特別な夜でした。",
-          "exampleTranslation": "那是一個特別的夜晚。",
-          "level": "N4"
-        },
-        {
-          "word": "登場",
-          "reading": "toujou",
-          "meaning": "登場",
-          "example": "彼はステージに登場しました。",
-          "exampleTranslation": "他登上了舞台。",
-          "level": "N2"
-        },
-        {
-          "word": "盛り上げる",
-          "reading": "moriageru",
-          "meaning": "使氣氛熱烈",
-          "example": "彼の登場で会場が盛り上がりました。",
-          "exampleTranslation": "他的登場使會場氣氛熱烈。"
-        },
-        {
-          "word": "思い出",
-          "reading": "omoide",
-          "meaning": "回憶",
-          "example": "これは素晴らしい思い出です。",
-          "exampleTranslation": "這是一段美好的回憶。",
-          "level": "N3"
-        },
-        {
-          "word": "観客",
-          "reading": "kankyaku",
-          "meaning": "觀眾",
-          "example": "観客は拍手をしました。",
-          "exampleTranslation": "觀眾們鼓掌了。",
-          "level": "N3"
-        },
-        {
-          "word": "サプライズ",
-          "reading": "sapuraizu",
-          "meaning": "驚喜",
-          "example": "サプライズのゲストがいました。",
-          "exampleTranslation": "有驚喜的嘉賓。"
-        },
-        {
-          "word": "夜",
-          "reading": "yoru",
-          "meaning": "夜晚",
-          "example": "夜は特別です。",
-          "exampleTranslation": "夜晚是特別的。",
-          "level": "N3"
-        }
-      ],
-      "grammar": [
-        {
-          "pattern": "〜にとって",
-          "explanation": "表示對某人來說的情況或觀點。",
-          "example": "この夜はファンにとって特別です。",
-          "exampleTranslation": "對粉絲來說，這個夜晚是特別的。",
-          "level": "N2"
-        },
-        {
-          "pattern": "〜を通じて",
-          "explanation": "表示通過某物或某過程。",
-          "example": "音楽を通じて、私たちはつながります。",
-          "exampleTranslation": "通過音樂，我們彼此聯繫。",
-          "level": "N2"
-        },
-        {
-          "pattern": "〜ながら",
-          "explanation": "表示同時進行的兩個動作。",
-          "example": "彼は歌いながら踊りました。",
-          "exampleTranslation": "他在唱歌的同時跳舞。",
-          "level": "N3"
-        },
-        {
-          "pattern": "〜ために",
-          "explanation": "表示目的或原因。",
-          "example": "成功するために努力しました。",
-          "exampleTranslation": "為了成功而努力。",
-          "level": "N2"
-        },
-        {
-          "pattern": "〜ように",
-          "explanation": "表示期望或希望的情況。",
-          "example": "良い結果が出るように頑張ります。",
-          "exampleTranslation": "我會努力，希望能有好結果。",
-          "level": "N2"
-        }
-      ],
-      "quiz": [
-        {
-          "type": "choice",
-          "question": "FUNKY MONKEY BΛBY’Sは何周年の公演をしましたか？",
-          "options": [
-            "10周年",
-            "15周年",
-            "20周年",
-            "25周年"
-          ],
-          "correctAnswer": 2,
-          "optionsTranslation": [
-            "10週年",
-            "15週年",
-            "20週年",
-            "25週年"
-          ],
-          "explanation": "FUNKY MONKEY BΛBY’Sは20周年を祝うための公演を行いました。",
-          "translation": "FUNKY MONKEY BΛBY’S舉辦了幾週年的演出？"
-        },
-        {
-          "type": "choice",
-          "question": "アンコールに登場したのは誰ですか？",
-          "options": [
-            "DJ化學",
-            "DJスティーブ",
-            "DJトム",
-            "DJボブ"
-          ],
-          "correctAnswer": 0,
-          "optionsTranslation": [
-            "DJ化學",
-            "DJ史蒂夫",
-            "DJ湯姆",
-            "DJ鮑勃"
-          ],
-          "explanation": "アンコールにはDJケミカルがサプライズで登場しました。",
-          "translation": "安可曲中登場的是誰？"
-        },
-        {
-          "type": "choice",
-          "question": "FUNKY MONKEY BΛBY’Sの公演はどこで行われましたか？",
-          "options": [
-            "東京",
-            "大阪",
-            "名古屋",
-            "札幌"
-          ],
-          "correctAnswer": 0,
-          "optionsTranslation": [
-            "東京",
-            "大阪",
-            "名古屋",
-            "札幌"
-          ],
-          "explanation": "公演は東京で行われました。",
-          "translation": "FUNKY MONKEY BΛBY’S的演出在何處舉行？"
-        },
-        {
-          "type": "reorder",
-          "question": "請重組以下句子",
-          "words": [
-            "DJケミカル",
-            "登場",
-            "サプライズ",
-            "の",
-            "で",
-            "公演",
-            "彼は"
-          ],
-          "correctAnswer": "彼は公演でサプライズのDJケミカル登場。",
-          "explanation": "正確的句子結構應該是「彼は公演でサプライズのDJケミカル登場」，表示他在演出中驚喜登場。",
-          "translation": "請重組以下句子"
-        }
-      ],
-      "added_date": "2026-12-06"
     }
   ]
 }
