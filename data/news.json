@@ -1,7 +1,201 @@
 {
-  "last_updated": "2026-12-21T01:46:49.380965",
-  "date": "2026-12-21",
+  "last_updated": "2026-12-22T03:39:51.767602",
+  "date": "2026-12-22",
   "korean": [
+    {
+      "title": "유나이트, 내년 2월 일본 첫 단독 콘서트 개최 - 문화일보",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9aOWtaVkxmWWFvSWpRLVYxUFFNZ1U2TDFGNURralJKbXV1S2ppM0V3WmFPVXNXcmcxODVCUXJsMXd6aUFEcUJlRmROcDVXSWQt?oc=5",
+      "published": "Tue, 22 Dec 2026 02:47:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE9aOWtaVkxmWWFvSWpRLVYxUFFNZ1U2TDFGNURralJKbXV1S2ppM0V3WmFPVXNXcmcxODVCUXJsMXd6aUFEcUJlRmROcDVXSWQt?oc=5\" target=\"_blank\">유나이트, 내년 2월 일본 첫 단독 콘서트 개최</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">문화일보</font>",
+      "source": "문화일보",
+      "fullContent": {
+        "beginner": "유나이트는 일본에서 콘서트를 합니다. 내년 2월에 첫 단독 콘서트를 열어요. 많은 사람들이 기대하고 있어요.",
+        "intermediate": "유나이트는 내년 2월에 일본에서 첫 단독 콘서트를 개최합니다. 이 콘서트는 일본 팬들을 위한 특별한 행사입니다. 많은 팬들이 이 소식을 들고 기대하고 있습니다. 유나이트의 음악은 많은 사람들에게 사랑받고 있습니다.",
+        "advanced": "유나이트가 내년 2월 일본에서 첫 단독 콘서트를 개최할 예정입니다. 이 콘서트는 일본 팬들에게 특별한 의미를 가집니다. 유나이트는 그동안 많은 앨범을 발표하며 팬들의 사랑을 받아왔습니다. 이번 공연을 통해 일본에서 더욱 많은 사랑을 받을 것으로 기대됩니다. 팬들은 이 특별한 순간을 기다리고 있습니다.",
+        "original": "유나이트, 내년 2월 일본 첫 단독 콘서트 개최",
+        "titleTranslation": "UNITE，明年二月在日本舉行首次單獨演唱會",
+        "translations": {
+          "beginner": [
+            "UNITE將在日本舉辦演唱會。",
+            "明年二月將舉行首次單獨演唱會。",
+            "很多人都在期待。"
+          ],
+          "intermediate": [
+            "UNITE將於明年二月在日本舉行首次單獨演唱會。",
+            "此次演唱會是為日本粉絲特別舉辦的活動。",
+            "很多粉絲聽到這消息都在期待。",
+            "UNITE的音樂受到了很多人的喜愛。"
+          ],
+          "advanced": [
+            "UNITE將於明年二月在日本舉行首次單獨演唱會。",
+            "此次演唱會對於日本粉絲來說意義非凡。",
+            "UNITE在過去發行了多張專輯，贏得了粉絲的愛。",
+            "此次演出預計會在日本獲得更多的喜愛。",
+            "粉絲們期待著這個特別的時刻。"
+          ]
+        }
+      },
+      "vocabulary": [
+        {
+          "word": "콘서트",
+          "reading": "konseoteu",
+          "meaning": "演唱會",
+          "example": "그들은 콘서트를 준비하고 있습니다.",
+          "exampleTranslation": "他們正在準備演唱會。",
+          "level": "2"
+        },
+        {
+          "word": "첫",
+          "reading": "cheos",
+          "meaning": "第一次",
+          "example": "그는 첫 번째로 발표했습니다.",
+          "exampleTranslation": "他第一次發表了。",
+          "level": "1"
+        },
+        {
+          "word": "단독",
+          "reading": "dandok",
+          "meaning": "單獨",
+          "example": "그들은 단독 공연을 하기로 했습니다.",
+          "exampleTranslation": "他們決定舉行單獨演出。",
+          "level": "3"
+        },
+        {
+          "word": "개최",
+          "reading": "gaechwi",
+          "meaning": "舉辦",
+          "example": "행사가 개최됩니다.",
+          "exampleTranslation": "活動將舉辦。",
+          "level": "4"
+        },
+        {
+          "word": "팬",
+          "reading": "paen",
+          "meaning": "粉絲",
+          "example": "많은 팬들이 참석할 것입니다.",
+          "exampleTranslation": "許多粉絲將參加。",
+          "level": "1"
+        },
+        {
+          "word": "기대",
+          "reading": "gidae",
+          "meaning": "期待",
+          "example": "그들은 콘서트를 기대하고 있습니다.",
+          "exampleTranslation": "他們期待著演唱會。",
+          "level": "2"
+        },
+        {
+          "word": "음악",
+          "reading": "eumak",
+          "meaning": "音樂",
+          "example": "음악은 사람들을 행복하게 합니다.",
+          "exampleTranslation": "音樂使人快樂。",
+          "level": "1"
+        },
+        {
+          "word": "특별한",
+          "reading": "teukbyeolhan",
+          "meaning": "特別的",
+          "example": "이것은 특별한 순간입니다.",
+          "exampleTranslation": "這是一個特別的時刻。",
+          "level": "3"
+        },
+        {
+          "word": "사랑",
+          "reading": "salang",
+          "meaning": "愛",
+          "example": "그들은 사랑을 나눕니다.",
+          "exampleTranslation": "他們分享愛。",
+          "level": "1"
+        },
+        {
+          "word": "행사",
+          "reading": "haengsa",
+          "meaning": "活動",
+          "example": "행사가 곧 열립니다.",
+          "exampleTranslation": "活動將很快舉行。",
+          "level": "3"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "A(으)ㄴ/는 N",
+          "explanation": "用於修飾名詞，表示主詞的狀態或性質。",
+          "example": "이번 공연은 특별한 행사입니다.",
+          "exampleTranslation": "這次演出是特別的活動。",
+          "level": "3"
+        },
+        {
+          "pattern": "V(으)ㄹ 예정이다",
+          "explanation": "表示未來計劃或預定的動作。",
+          "example": "그들은 내년 2월에 콘서트를 개최할 예정이다.",
+          "exampleTranslation": "他們預定在明年二月舉行演唱會。",
+          "level": "4"
+        },
+        {
+          "pattern": "N을/를 기다리다",
+          "explanation": "表示等待某事的發生。",
+          "example": "팬들은 콘서트를 기다리고 있습니다.",
+          "exampleTranslation": "粉絲們正在期待演唱會。",
+          "level": "2"
+        },
+        {
+          "pattern": "A/V + 고 싶다",
+          "explanation": "表示想要做某事。",
+          "example": "나는 그들의 공연을 보고 싶다.",
+          "exampleTranslation": "我想看他們的演出。",
+          "level": "2"
+        },
+        {
+          "pattern": "N 때문에",
+          "explanation": "表示因為某事的原因。",
+          "example": "팬들이 많기 때문에 준비가 필요합니다.",
+          "exampleTranslation": "因為粉絲很多，所以需要準備。",
+          "level": "3"
+        }
+      ],
+      "quiz": [
+        {
+          "type": "choice",
+          "question": "유나이트는 언제 콘서트를 개최하나요?",
+          "options": [
+            "내년 2월",
+            "이번 주",
+            "다음 달",
+            "작년 12월"
+          ],
+          "correctAnswer": 0,
+          "optionsTranslation": [
+            "明年二月",
+            "這個星期",
+            "下個月",
+            "去年的12月"
+          ],
+          "explanation": "根據新聞，演唱會將在明年二月舉行。",
+          "translation": "UNITE將在何時舉行演唱會？"
+        },
+        {
+          "type": "choice",
+          "question": "유나이트의 콘서트는 어떤 성격인가요?",
+          "options": [
+            "단독 공연",
+            "팀 공연",
+            "축제",
+            "경연"
+          ],
+          "correctAnswer": 0,
+          "optionsTranslation": [
+            "單獨演出",
+            "團隊表演",
+            "節日",
+            "競賽"
+          ],
+          "explanation": "根據新聞，這是UNITE的首次單獨演唱會。",
+          "translation": "UNITE的演唱會性質是什麼？"
+        }
+      ],
+      "added_date": "2026-12-22"
+    },
     {
       "title": "[K-팝] 2027년 새해 서울·인천 대형 공연장, K팝 아티스트들로 가득 찬다 - 굿모닝베트남미디어",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1WSVY1M2xrVERLamNHMkNXcng3SndVWG1PUmg5LVIzZk5CT0FBTlVBRkhyS1VEY1hBNFJGVU1ZcHYySXZmbk42djBEaWFlenNkV1NCakRaUnJsRFpvSzVJUU9MLWtQYXk4Q3QzWUNybG0?oc=5",
@@ -2667,226 +2861,219 @@
         }
       ],
       "added_date": "2026-12-09"
-    },
+    }
+  ],
+  "japanese": [
     {
-      "title": "[K-팝] BTS 동남아 투어 경제 효과…항공·호텔 급증 속 베트남은 왜 제외됐나 - 굿모닝베트남미디어",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9kNzFMS3NtbzV0YXFHSUdyNXA1RS1zcGFmVGYzOXlGcUZBS2xZSUxxeU10aERRZE0wZjd6NjlKR1l1RHdwNGhfWmpXMHlTNGZHRXMzUGJXVVMzT3p2MklPWUs1Ti11NW1XOEVZMlEwZ0o?oc=5",
-      "published": "Mon, 07 Dec 2026 12:42:11 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE9kNzFMS3NtbzV0YXFHSUdyNXA1RS1zcGFmVGYzOXlGcUZBS2xZSUxxeU10aERRZE0wZjd6NjlKR1l1RHdwNGhfWmpXMHlTNGZHRXMzUGJXVVMzT3p2MklPWUs1Ti11NW1XOEVZMlEwZ0o?oc=5\" target=\"_blank\">[K-팝] BTS 동남아 투어 경제 효과…항공·호텔 급증 속 베트남은 왜 제외됐나</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">굿모닝베트남미디어</font>",
-      "source": "굿모닝베트남미디어",
+      "title": "YOASOBI、EP『THE BOOK』シリーズを遡るスペシャルライブ　トップリスナー5,000人招いた『Spotify On Stage Tokyo 2026』レポ - リアルサウンド",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00OHYwSjBicW5DYTVpS05TSW5NQTRPVXhJTWo2RGF2TnNMTFQwVTdUY1cxdV9FVTR5RkVnY3pUcXFWUVlmWXNPd3JlTnpwcFdqb2VaVjJDVUxiUdIBX0FVX3lxTE5yVlFVamhrYkdpT3UxTlFJaDBvQUloYTVIdElqNTlkTzZhVU1HX2FPb212aW01Y3BCblJHYkxLVWEwSDd0TnJiVTdhaWdkcjNTWWM4SXBWb2RkdmZCYmNN?oc=5",
+      "published": "Sun, 20 Dec 2026 07:00:58 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE00OHYwSjBicW5DYTVpS05TSW5NQTRPVXhJTWo2RGF2TnNMTFQwVTdUY1cxdV9FVTR5RkVnY3pUcXFWUVlmWXNPd3JlTnpwcFdqb2VaVjJDVUxiUdIBX0FVX3lxTE5yVlFVamhrYkdpT3UxTlFJaDBvQUloYTVIdElqNTlkTzZhVU1HX2FPb212aW01Y3BCblJHYkxLVWEwSDd0TnJiVTdhaWdkcjNTWWM4SXBWb2RkdmZCYmNN?oc=5\" target=\"_blank\">YOASOBI、EP『THE BOOK』シリーズを遡るスペシャルライブ　トップリスナー5,000人招いた『Spotify On Stage Tokyo 2026』レポ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">リアルサウンド</font>",
+      "source": "リアルサウンド",
       "fullContent": {
-        "beginner": "BTS는 한국의 유명한 그룹입니다. 그들은 동남아시아에서 투어를 합니다. 많은 사람들이 BTS의 공연을 보러 갑니다.",
-        "intermediate": "BTS가 동남아시아에서 투어를 하면서 경제 효과가 크게 나타났습니다. 항공과 호텔 예약이 급증했습니다. 하지만 베트남은 이번 투어에서 제외되었습니다. 많은 팬들이 궁금해합니다. 왜 베트남이 제외되었을까요?",
-        "advanced": "BTS의 동남아시아 투어는 경제에 큰 영향을 미쳤습니다. 특히 항공사와 호텔 산업에서 예약이 급증했습니다. 그러나 베트남은 이번 투어에서 제외되었습니다. 이는 여러 이유가 있을 수 있습니다. 첫째, BTS의 공연 일정과 관련이 있을 수 있습니다. 둘째, 베트남의 공연장 시설이 부족할 수도 있습니다. 마지막으로, 팬들의 수요와 관련된 문제도 있을 수 있습니다. 이러한 이유로 BTS의 베트남 공연이 이루어지지 않았습니다.",
-        "original": "[K-팝] BTS 동남아 투어 경제 효과…항공·호텔 급증 속 베트남은 왜 제외됐나",
-        "titleTranslation": "K-POP：BTS東南亞巡演經濟影響…航空和酒店激增，越南為何被排除？",
+        "beginner": "YOASOBIは特別なライブをしました。このライブは、5,000人のファンが来ました。彼らは音楽を楽しみました。",
+        "intermediate": "YOASOBIは『THE BOOK』シリーズを振り返る特別ライブを行いました。このライブには、トップリスナーの5,000人が招待されました。イベントは東京で開催され、ファンは盛り上がりました。",
+        "advanced": "YOASOBIが開催した特別ライブは、EP『THE BOOK』シリーズを振り返る内容でした。このライブイベントには、Spotifyのトップリスナーとして選ばれた5,000人が参加し、東京のステージで彼らの音楽を楽しみました。ファンとの交流もあり、彼らの楽曲に対する熱い反応が見られました。これにより、YOASOBIはさらに多くの支持を得ることができました。",
+        "original": "YOASOBI、EP『THE BOOK』シリーズを遡るスペシャルライブ　トップリスナー5,000人招いた『Spotify On Stage Tokyo 2026』レポ",
+        "titleTranslation": "YOASOBI回顧EP『THE BOOK』系列的特別直播 邀請了5,000名頂級聽眾的『Spotify On Stage Tokyo 2026』報導",
         "translations": {
           "beginner": [
-            "BTS是韓國的著名團體。",
-            "他們在東南亞巡演。",
-            "很多人去看BTS的表演。"
+            "YOASOBI舉辦了一場特別的直播。",
+            "這場直播吸引了5000名粉絲。",
+            "他們享受了音樂。"
           ],
           "intermediate": [
-            "BTS在東南亞的巡演帶來了巨大的經濟效應。",
-            "航空和酒店的預訂急劇增加。",
-            "但是越南被排除在這次巡演之外。",
-            "許多粉絲都很好奇。",
-            "為什麼越南會被排除呢？"
+            "YOASOBI回顧了『THE BOOK』系列的特別直播。",
+            "這場直播邀請了5000名頂級聽眾。",
+            "活動在東京舉行，粉絲們熱情高漲。"
           ],
           "advanced": [
-            "BTS的東南亞巡演對經濟產生了重大影響。",
-            "特別是在航空和酒店行業，預訂量急劇增加。",
-            "然而，越南卻被排除在這次巡演之外。",
-            "這可能有多種原因。",
-            "首先，可能與BTS的演出日程有關。",
-            "其次，越南的演出場地可能設施不足。",
-            "最後，這也可能與粉絲的需求有關。",
-            "正因如此，BTS的越南演出未能實現。"
+            "YOASOBI舉辦的特別直播回顧了EP『THE BOOK』系列。",
+            "這場直播活動邀請了Spotify的頂級聽眾，共有5000人參加。",
+            "在東京的舞台上，粉絲們享受著他們的音樂。",
+            "活動中，粉絲們與藝人之間的互動也引起了熱烈反響。",
+            "這使得YOASOBI獲得了更多的支持與關注。"
           ]
         }
       },
       "vocabulary": [
         {
-          "word": "투어",
-          "reading": "tu-eo",
-          "meaning": "巡演",
-          "example": "BTS는 동남아시아에서 투어를 합니다.",
-          "exampleTranslation": "BTS在東南亞巡演。",
-          "level": "3"
+          "word": "ライブ",
+          "reading": "raibu",
+          "meaning": "演唱會",
+          "example": "彼はライブに行きました。",
+          "exampleTranslation": "他去參加了演唱會。"
         },
         {
-          "word": "경제",
-          "reading": "gyeongje",
-          "meaning": "經濟",
-          "example": "경제 효과가 크게 나타났습니다.",
-          "exampleTranslation": "經濟效應明顯。",
-          "level": "4"
+          "word": "音楽",
+          "reading": "ongaku",
+          "meaning": "音樂",
+          "example": "音楽が好きです。",
+          "exampleTranslation": "我喜歡音樂。",
+          "level": "N5"
         },
         {
-          "word": "항공",
-          "reading": "hanggong",
-          "meaning": "航空",
-          "example": "항공 예약이 급증했습니다.",
-          "exampleTranslation": "航空預訂急劇增加。",
-          "level": "3"
+          "word": "ファン",
+          "reading": "fan",
+          "meaning": "粉絲",
+          "example": "彼は有名なアーティストのファンです。",
+          "exampleTranslation": "他是著名藝人的粉絲。",
+          "level": "N1"
         },
         {
-          "word": "호텔",
-          "reading": "hotel",
-          "meaning": "酒店",
-          "example": "호텔 예약도 많이 늘었습니다.",
-          "exampleTranslation": "酒店預訂也大幅增加。",
-          "level": "2"
+          "word": "特別",
+          "reading": "tokubetsu",
+          "meaning": "特別的",
+          "example": "今日は特別な日です。",
+          "exampleTranslation": "今天是特別的一天。",
+          "level": "N4"
         },
         {
-          "word": "제외",
-          "reading": "jewe",
-          "meaning": "排除",
-          "example": "베트남은 이번 투어에서 제외되었습니다.",
-          "exampleTranslation": "越南被排除在此次巡演之外。",
-          "level": "4"
+          "word": "招待",
+          "reading": "shoutai",
+          "meaning": "邀請",
+          "example": "彼女は友達を招待しました。",
+          "exampleTranslation": "她邀請了朋友。",
+          "level": "N3"
         },
         {
-          "word": "관심",
-          "reading": "gwansim",
-          "meaning": "關心",
-          "example": "많은 팬들이 궁금해합니다.",
-          "exampleTranslation": "很多粉絲都在關心。",
-          "level": "3"
+          "word": "イベント",
+          "reading": "ibento",
+          "meaning": "事件、活動",
+          "example": "このイベントは大人気です。",
+          "exampleTranslation": "這個活動非常受歡迎。"
         },
         {
-          "word": "이유",
-          "reading": "iyu",
-          "meaning": "理由",
-          "example": "왜 베트남이 제외됐을까요?",
-          "exampleTranslation": "為什麼越南會被排除呢？",
-          "level": "2"
+          "word": "参加",
+          "reading": "sanka",
+          "meaning": "參加",
+          "example": "多くの人が参加しました。",
+          "exampleTranslation": "很多人參加了。",
+          "level": "N3"
         },
         {
-          "word": "시설",
-          "reading": "siseol",
-          "meaning": "設施",
-          "example": "공연장 시설이 부족할 수도 있습니다.",
-          "exampleTranslation": "演出場地的設施可能不足。",
-          "level": "3"
+          "word": "楽しむ",
+          "reading": "tanoshimu",
+          "meaning": "享受",
+          "example": "音楽を楽しみました。",
+          "exampleTranslation": "我享受了音樂。",
+          "level": "N4"
         },
         {
-          "word": "수요",
-          "reading": "suyou",
-          "meaning": "需求",
-          "example": "팬들의 수요와 관련된 문제도 있을 수 있습니다.",
-          "exampleTranslation": "也可能與粉絲的需求有關。",
-          "level": "4"
+          "word": "交流",
+          "reading": "kouryuu",
+          "meaning": "交流",
+          "example": "ファンとの交流がありました。",
+          "exampleTranslation": "有與粉絲的交流。",
+          "level": "N2"
         },
         {
-          "word": "실현",
-          "reading": "silhyeon",
-          "meaning": "實現",
-          "example": "BTS의 베트남 공연이 이루어지지 않았습니다.",
-          "exampleTranslation": "BTS的越南演出未能實現。",
-          "level": "4"
+          "word": "反応",
+          "reading": "hannou",
+          "meaning": "反應",
+          "example": "観客の反応が良かったです。",
+          "exampleTranslation": "觀眾的反應很好。",
+          "level": "N1"
         }
       ],
       "grammar": [
         {
-          "pattern": "–고 있다",
-          "explanation": "表示動作或狀態的持續進行。",
-          "example": "BTS는 동남아시아에서 투어를 하고 있다.",
-          "exampleTranslation": "BTS正在東南亞巡演。",
-          "level": "3"
+          "pattern": "〜を振り返る",
+          "explanation": "表示回顧或回想某個事物。",
+          "example": "彼は昔の思い出を振り返りました。",
+          "exampleTranslation": "他回顧了過去的回憶。",
+          "level": "N2"
         },
         {
-          "pattern": "–지만",
-          "explanation": "表示前後句之間的對比或轉折。",
-          "example": "항공 예약은 급증했지만, 베트남은 제외되었다.",
-          "exampleTranslation": "雖然航空預訂急劇增加，但越南被排除。",
-          "level": "3"
+          "pattern": "〜に招待される",
+          "explanation": "表示被邀請的狀態。",
+          "example": "私はパーティーに招待されました。",
+          "exampleTranslation": "我被邀請去參加派對。",
+          "level": "N2"
         },
         {
-          "pattern": "–ㄹ 수 있다",
-          "explanation": "表示可能性或能力。",
-          "example": "이는 여러 이유가 있을 수 있다.",
-          "exampleTranslation": "這可能有多種原因。",
-          "level": "3"
+          "pattern": "〜がある",
+          "explanation": "表示存在某個事物或事件。",
+          "example": "イベントが東京であります。",
+          "exampleTranslation": "活動在東京舉行。",
+          "level": "N5"
         },
         {
-          "pattern": "–와 관련되다",
-          "explanation": "表示與某事相關。",
-          "example": "팬들의 수요와 관련된 문제도 있을 수 있다.",
-          "exampleTranslation": "也可能與粉絲的需求有關。",
-          "level": "4"
+          "pattern": "〜を楽しむ",
+          "explanation": "表示享受某個事物。",
+          "example": "私たちは音楽を楽しみました。",
+          "exampleTranslation": "我們享受了音樂。",
+          "level": "N4"
         },
         {
-          "pattern": "–지 않다",
-          "explanation": "表示否定。",
-          "example": "BTS의 공연이 이루어지지 않았다.",
-          "exampleTranslation": "BTS的演出未能實現。",
-          "level": "2"
+          "pattern": "〜との交流",
+          "explanation": "表示與某人或某事的交流。",
+          "example": "ファンとの交流が大切です。",
+          "exampleTranslation": "與粉絲的交流很重要。",
+          "level": "N2"
         }
       ],
       "quiz": [
         {
           "type": "choice",
-          "question": "BTS는 어디에서 투어를 합니까?",
+          "question": "YOASOBIは何をしましたか？",
           "options": [
-            "아시아",
-            "유럽",
-            "동남아시아",
-            "미국"
+            "特別なライブをした",
+            "映画を作った",
+            "新しいアルバムを出した",
+            "ツアーを開始した"
+          ],
+          "correctAnswer": 0,
+          "optionsTranslation": [
+            "舉辦了特別的直播",
+            "製作了電影",
+            "發行了新專輯",
+            "開始了巡演"
+          ],
+          "explanation": "根據新聞內容，YOASOBI舉辦了特別的直播。",
+          "translation": "YOASOBI做了什麼？"
+        },
+        {
+          "type": "choice",
+          "question": "何人のファンが招待されましたか？",
+          "options": [
+            "1,000人",
+            "2,000人",
+            "5,000人",
+            "10,000人"
           ],
           "correctAnswer": 2,
           "optionsTranslation": [
-            "亞洲",
-            "歐洲",
-            "東南亞",
-            "美國"
+            "1,000人",
+            "2,000人",
+            "5,000人",
+            "10,000人"
           ],
-          "explanation": "根據新聞，BTS在東南亞進行巡演。",
-          "translation": "BTS在哪裡巡演？"
+          "explanation": "新聞中提到，有5,000名粉絲被邀請。",
+          "translation": "多少名粉絲被邀請？"
         },
         {
           "type": "choice",
-          "question": "베트남은 왜 제외되었나요?",
+          "question": "このイベントはどこで開催されましたか？",
           "options": [
-            "공연장 부족",
-            "팬이 적어서",
-            "시간이 없어서",
-            "기타"
+            "大阪",
+            "東京",
+            "京都",
+            "名古屋"
           ],
-          "correctAnswer": 0,
+          "correctAnswer": 1,
           "optionsTranslation": [
-            "場地不足",
-            "因為粉絲少",
-            "因為沒有時間",
-            "其他"
+            "大阪",
+            "東京",
+            "京都",
+            "名古屋"
           ],
-          "explanation": "新聞提到可能是演出場地的設施不足。",
-          "translation": "越南為什麼被排除？"
-        },
-        {
-          "type": "choice",
-          "question": "항공 예약이 어떻게 되었나요?",
-          "options": [
-            "급증했다",
-            "감소했다",
-            "변동이 없다",
-            "새로 생겼다"
-          ],
-          "correctAnswer": 0,
-          "optionsTranslation": [
-            "急劇增加",
-            "減少",
-            "沒有變化",
-            "新出現"
-          ],
-          "explanation": "根據文章，航空預訂急劇增加。",
-          "translation": "航空預訂情況如何？"
+          "explanation": "根據新聞，活動在東京舉行。",
+          "translation": "這個活動在哪裡舉行？"
         }
       ],
-      "added_date": "2026-12-08"
-    }
-  ],
-  "japanese": [
+      "added_date": "2026-12-22"
+    },
     {
       "title": "NONA REEVESとRHYMESTERツーマンライブ開催決定（コメントあり） - ナタリー",
       "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBORnU5Y2c0VDNmYTBWV3EybDZrSTNubFBNSTNmM3NPcVctOThxcVdDTTE4RzA4VDJNckZ4b3l0Y1psRlVyY1JrbElEMmI?oc=5",
@@ -5515,425 +5702,6 @@
         }
       ],
       "added_date": "2026-12-09"
-    },
-    {
-      "title": "細野晴臣の両国国技館ライブOA決定、余韻に浸りたいあなたへ - ナタリー",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE14R2MybzhlVUpjUEc5WmNhbHhXNUxncGxJT2lwakdYeDkzREdJcmtqcFBkWk9ZOGxMMTMzT1R2TDdqeXQ2Z2VNWFV1dFY?oc=5",
-      "published": "Mon, 07 Dec 2026 12:30:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTEFVX3lxTE14R2MybzhlVUpjUEc5WmNhbHhXNUxncGxJT2lwakdYeDkzREdJcmtqcFBkWk9ZOGxMMTMzT1R2TDdqeXQ2Z2VNWFV1dFY?oc=5\" target=\"_blank\">細野晴臣の両国国技館ライブOA決定、余韻に浸りたいあなたへ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ナタリー</font>",
-      "source": "ナタリー",
-      "fullContent": {
-        "beginner": "細野晴臣さんは有名な音楽家です。彼のライブが両国国技館であります。多くの人が楽しみにしています。",
-        "intermediate": "細野晴臣のライブが両国国技館で放送されることが決まりました。このライブはとても特別です。多くのファンが彼の音楽を楽しむことができます。余韻に浸りたい人には、とても良い機会です。",
-        "advanced": "細野晴臣の両国国技館でのライブが、ついに放送されることが発表されました。この公演は、彼のキャリアにおける重要な節目となっており、多くのファンがその瞬間を心待ちにしています。ライブの余韻に浸りたい方々にとって、特別な体験となることでしょう。音楽の力を再確認する絶好のチャンスです。",
-        "original": "細野晴臣の両国国技館ライブOA決定、余韻に浸りたいあなたへ",
-        "titleTranslation": "細野晴臣的兩國國技館演唱會播出決定，想沉浸於餘韻的你",
-        "translations": {
-          "beginner": [
-            "細野晴臣是有名的音樂家。",
-            "他的現場演出在兩國國技館舉行。",
-            "很多人都期待著。"
-          ],
-          "intermediate": [
-            "細野晴臣的現場演出決定在兩國國技館播出。",
-            "這場演出非常特別。",
-            "許多粉絲可以享受他的音樂。",
-            "想要沉浸於餘韻的人會有很好的機會。"
-          ],
-          "advanced": [
-            "細野晴臣的兩國國技館現場演出終於宣布將播出。",
-            "這場表演是他職業生涯中的重要里程碑，",
-            "許多粉絲期待著那一刻的到來。",
-            "對於想要沉浸於餘韻的人來說，這將是一個特別的體驗。",
-            "重溫音樂的力量，將是絕佳的機會。"
-          ]
-        }
-      },
-      "vocabulary": [
-        {
-          "word": "音楽家",
-          "reading": "ongakuka",
-          "meaning": "音樂家",
-          "example": "彼は有名な音楽家です。",
-          "exampleTranslation": "他是一位有名的音樂家。"
-        },
-        {
-          "word": "ライブ",
-          "reading": "raibu",
-          "meaning": "現場演出",
-          "example": "ライブは楽しいです。",
-          "exampleTranslation": "現場演出很有趣。"
-        },
-        {
-          "word": "両国国技館",
-          "reading": "Ryōgoku Kokugikan",
-          "meaning": "兩國國技館",
-          "example": "両国国技館でイベントがあります。",
-          "exampleTranslation": "在兩國國技館有活動。"
-        },
-        {
-          "word": "放送",
-          "reading": "hōsō",
-          "meaning": "播送",
-          "example": "その番組は明日放送されます。",
-          "exampleTranslation": "那個節目明天播出。",
-          "level": "N3"
-        },
-        {
-          "word": "特別",
-          "reading": "tokubetsu",
-          "meaning": "特別",
-          "example": "今日は特別な日です。",
-          "exampleTranslation": "今天是特別的日子。",
-          "level": "N4"
-        },
-        {
-          "word": "ファン",
-          "reading": "fan",
-          "meaning": "粉絲",
-          "example": "彼は多くのファンがいます。",
-          "exampleTranslation": "他有很多粉絲。",
-          "level": "N1"
-        },
-        {
-          "word": "余韻",
-          "reading": "yoin",
-          "meaning": "餘韻",
-          "example": "音楽の余韻を楽しむ。",
-          "exampleTranslation": "享受音樂的餘韻。"
-        },
-        {
-          "word": "体験",
-          "reading": "taiken",
-          "meaning": "體驗",
-          "example": "素晴らしい体験でした。",
-          "exampleTranslation": "這是一個美好的體驗。",
-          "level": "N1"
-        },
-        {
-          "word": "決定",
-          "reading": "kettei",
-          "meaning": "決定",
-          "example": "彼はそのことを決定しました。",
-          "exampleTranslation": "他決定了這件事。",
-          "level": "N3"
-        },
-        {
-          "word": "機会",
-          "reading": "kikai",
-          "meaning": "機會",
-          "example": "これは良い機会です。",
-          "exampleTranslation": "這是一個好的機會。",
-          "level": "N4"
-        }
-      ],
-      "grammar": [
-        {
-          "pattern": "〜がある",
-          "explanation": "表示存在或擁有某物。",
-          "example": "ライブがある。",
-          "exampleTranslation": "有現場演出。",
-          "level": "N5"
-        },
-        {
-          "pattern": "〜に行く",
-          "explanation": "表示前往某地。",
-          "example": "両国国技館に行きます。",
-          "exampleTranslation": "我會去兩國國技館。",
-          "level": "N5"
-        },
-        {
-          "pattern": "〜たい",
-          "explanation": "表示想做某事。",
-          "example": "余韻に浸りたいです。",
-          "exampleTranslation": "我想沉浸於餘韻。",
-          "level": "N5"
-        },
-        {
-          "pattern": "〜ことができる",
-          "explanation": "表示能夠做某事。",
-          "example": "楽しむことができます。",
-          "exampleTranslation": "可以享受。",
-          "level": "N4"
-        },
-        {
-          "pattern": "〜ために",
-          "explanation": "表示為了某個目的。",
-          "example": "特別な体験のために。",
-          "exampleTranslation": "為了特別的體驗。",
-          "level": "N2"
-        }
-      ],
-      "quiz": [
-        {
-          "type": "choice",
-          "question": "細野晴臣のライブはどこでありますか？",
-          "options": [
-            "両国国技館",
-            "東京ドーム",
-            "新宿",
-            "渋谷"
-          ],
-          "correctAnswer": 0,
-          "optionsTranslation": [
-            "兩國國技館",
-            "東京巨蛋",
-            "新宿",
-            "澀谷"
-          ],
-          "explanation": "細野晴臣のライブは両国国技館で行われます。",
-          "translation": "細野晴臣的演唱會在哪裡舉行？"
-        },
-        {
-          "type": "choice",
-          "question": "ライブの余韻はどのように楽しみますか？",
-          "options": [
-            "音楽を聴く",
-            "寝る",
-            "食べる",
-            "運動する"
-          ],
-          "correctAnswer": 0,
-          "optionsTranslation": [
-            "聽音樂",
-            "睡覺",
-            "吃東西",
-            "運動"
-          ],
-          "explanation": "余韻を楽しむために音楽を聴くことが一般的です。",
-          "translation": "如何享受演唱會的餘韻？"
-        },
-        {
-          "type": "choice",
-          "question": "このライブはどんな機会ですか？",
-          "options": [
-            "特別な機会",
-            "普通の日",
-            "仕事の日",
-            "学校の日"
-          ],
-          "correctAnswer": 0,
-          "optionsTranslation": [
-            "特別的機會",
-            "普通的日子",
-            "工作日",
-            "上學日"
-          ],
-          "explanation": "このライブは特別な体験となります。",
-          "translation": "這場演唱會是什麼樣的機會？"
-        }
-      ],
-      "added_date": "2026-12-08"
-    },
-    {
-      "title": "中島卓偉が水戸市民をライブハウスに無料招待、水戸市長から感謝コメント（音楽ナタリー） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1VdXNXNlVCZ1l1VzhoVWg3WTI0RTVDaE9xN3IydUI1eUp4U25yWGk1b0lsX2hMaV9xSG55bzk5a3NIRGgwVE44VTRlcDFFYTNpclZtZGlQckxWYVAySXpLS0YyTFBmRWF3UVVLdVFXSDlvZjZYU2FaNjhMd185aVE?oc=5",
-      "published": "Mon, 07 Dec 2026 03:00:32 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE1VdXNXNlVCZ1l1VzhoVWg3WTI0RTVDaE9xN3IydUI1eUp4U25yWGk1b0lsX2hMaV9xSG55bzk5a3NIRGgwVE44VTRlcDFFYTNpclZtZGlQckxWYVAySXpLS0YyTFBmRWF3UVVLdVFXSDlvZjZYU2FaNjhMd185aVE?oc=5\" target=\"_blank\">中島卓偉が水戸市民をライブハウスに無料招待、水戸市長から感謝コメント（音楽ナタリー）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
-      "source": "Yahoo!ニュース",
-      "fullContent": {
-        "beginner": "中島卓偉は水戸市民をライブハウスに招待しました。入場は無料です。市長は感謝しています。",
-        "intermediate": "中島卓偉は水戸市の市民をライブハウスに無料で招待しました。このイベントはとても人気があります。水戸市長は中島卓偉に感謝のコメントをしました。多くの人々が楽しみにしています。",
-        "advanced": "日本の歌手である中島卓偉は、水戸市民を対象にライブハウスでの特別なコンサートに無料で招待しました。この取り組みは地域の活性化を目的としており、水戸市長からも感謝の意が表明されました。市民たちは、中島の音楽を間近で楽しむことができる貴重な機会を喜んでいます。コンサートには多くの参加者が集まり、盛況のうちに終了することが期待されています。",
-        "original": "中島卓偉が水戸市民をライブハウスに無料招待、水戸市長から感謝コメント（音楽ナタリー） - Yahoo!ニュース",
-        "titleTranslation": "中島卓偉邀請水戶市民免費參加直播音樂會，水戶市長表達感謝",
-        "translations": {
-          "beginner": [
-            "中島卓偉邀請水戶市民到直播音樂會。",
-            "入場是免費的。",
-            "市長很感謝。"
-          ],
-          "intermediate": [
-            "中島卓偉免費邀請水戶市民到直播音樂會。",
-            "這個活動非常受歡迎。",
-            "水戶市長對中島卓偉表示感謝。",
-            "許多人都很期待這個活動。"
-          ],
-          "advanced": [
-            "日本的歌手中島卓偉邀請水戶市民參加免費的直播音樂會。",
-            "這項舉措旨在活化地方，並且水戶市長也表達了感謝。",
-            "市民們很高興能有機會近距離欣賞中島的音樂。",
-            "預計將會有很多參加者，這個音樂會將會圓滿成功。"
-          ]
-        }
-      },
-      "vocabulary": [
-        {
-          "word": "招待",
-          "reading": "shoutai",
-          "meaning": "招待、邀請",
-          "example": "彼は友達を家に招待しました。",
-          "exampleTranslation": "他邀請朋友來家裡。",
-          "level": "N3"
-        },
-        {
-          "word": "無料",
-          "reading": "muryou",
-          "meaning": "免費",
-          "example": "このイベントは無料です。",
-          "exampleTranslation": "這個活動是免費的。",
-          "level": "N3"
-        },
-        {
-          "word": "市民",
-          "reading": "shimin",
-          "meaning": "市民",
-          "example": "市民が集まりました。",
-          "exampleTranslation": "市民們聚集在一起。",
-          "level": "N4"
-        },
-        {
-          "word": "感謝",
-          "reading": "kansha",
-          "meaning": "感謝",
-          "example": "彼は感謝の気持ちを伝えました。",
-          "exampleTranslation": "他表達了感謝之情。",
-          "level": "N3"
-        },
-        {
-          "word": "音楽",
-          "reading": "ongaku",
-          "meaning": "音樂",
-          "example": "私は音楽が好きです。",
-          "exampleTranslation": "我喜歡音樂。",
-          "level": "N5"
-        },
-        {
-          "word": "参加",
-          "reading": "sanka",
-          "meaning": "參加",
-          "example": "イベントに参加します。",
-          "exampleTranslation": "我會參加這個活動。",
-          "level": "N3"
-        },
-        {
-          "word": "特別",
-          "reading": "tokubetsu",
-          "meaning": "特別",
-          "example": "特別なイベントです。",
-          "exampleTranslation": "這是一個特別的活動。",
-          "level": "N4"
-        },
-        {
-          "word": "期待",
-          "reading": "kitai",
-          "meaning": "期待",
-          "example": "私はこのイベントを期待しています。",
-          "exampleTranslation": "我期待這個活動。",
-          "level": "N3"
-        },
-        {
-          "word": "活性化",
-          "reading": "kasseika",
-          "meaning": "活化、振興",
-          "example": "地域の活性化が必要です。",
-          "exampleTranslation": "需要振興地方。"
-        },
-        {
-          "word": "参加者",
-          "reading": "sankasha",
-          "meaning": "參加者",
-          "example": "多くの参加者がいます。",
-          "exampleTranslation": "有很多參加者。"
-        }
-      ],
-      "grammar": [
-        {
-          "pattern": "〜に招待する",
-          "explanation": "表示邀請某人參加某個活動。",
-          "example": "彼は友達にパーティーに招待しました。",
-          "exampleTranslation": "他邀請朋友參加派對。",
-          "level": "N3"
-        },
-        {
-          "pattern": "〜で無料",
-          "explanation": "表示某個活動的入場是免費的。",
-          "example": "この映画はで無料です。",
-          "exampleTranslation": "這部電影是免費的。",
-          "level": "N4"
-        },
-        {
-          "pattern": "〜を期待する",
-          "explanation": "表示對某事感到期待。",
-          "example": "私は新しいアルバムを期待しています。",
-          "exampleTranslation": "我期待新專輯的發布。",
-          "level": "N2"
-        },
-        {
-          "pattern": "〜を感謝する",
-          "explanation": "表示對某人或某事表示感謝。",
-          "example": "私は彼に感謝しています。",
-          "exampleTranslation": "我對他表示感謝。",
-          "level": "N4"
-        },
-        {
-          "pattern": "〜が必要です",
-          "explanation": "表示某事是必要的。",
-          "example": "地域の活性化が必要です。",
-          "exampleTranslation": "需要振興地方。",
-          "level": "N4"
-        }
-      ],
-      "quiz": [
-        {
-          "type": "choice",
-          "question": "中島卓偉は水戸市民を___に招待しました。",
-          "options": [
-            "イベント",
-            "映画",
-            "旅行",
-            "パーティー"
-          ],
-          "correctAnswer": 0,
-          "optionsTranslation": [
-            "活動",
-            "電影",
-            "旅行",
-            "派對"
-          ],
-          "explanation": "中島卓偉是邀請水戶市民參加活動。",
-          "translation": "中島卓偉邀請水戶市民參加___。"
-        },
-        {
-          "type": "choice",
-          "question": "このイベントは___です。",
-          "options": [
-            "高い",
-            "楽しい",
-            "無料",
-            "遅い"
-          ],
-          "correctAnswer": 2,
-          "optionsTranslation": [
-            "昂貴的",
-            "有趣的",
-            "免費的",
-            "遲到的"
-          ],
-          "explanation": "這個活動是免費的，所以選擇正確的選項。",
-          "translation": "這個活動是___。"
-        },
-        {
-          "type": "choice",
-          "question": "市長は中島に___のコメントをしました。",
-          "options": [
-            "感謝",
-            "悪い",
-            "特別",
-            "長い"
-          ],
-          "correctAnswer": 0,
-          "optionsTranslation": [
-            "感謝",
-            "壞",
-            "特別",
-            "長"
-          ],
-          "explanation": "市長對中島卓偉表示感謝，所以選擇正確的選項。",
-          "translation": "市長對中島___的評論。"
-        }
-      ],
-      "added_date": "2026-12-07"
     }
   ]
 }
