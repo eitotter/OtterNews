@@ -1,7 +1,200 @@
 {
-  "last_updated": "2026-12-28T02:36:45.687740",
-  "date": "2026-12-28",
+  "last_updated": "2026-12-29T04:32:28.681172",
+  "date": "2026-12-29",
   "korean": [
+    {
+      "title": "창원 청소년 K-POP 콘서트 ‘피스 온 스테이지’ 12월 28일 개최 - 진주인터넷뉴스",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5FUHk1YlJoVDdmZFNYSU0xSnY2eFZoQlZkWEs5MFJhbU4zSTVHaEx2b3U4SUxiOGJCQnctQVY5NG9JTG1TX21vSmxjSUY5OUtjM0d0M0VXTlJ3R3ZtTDNnTlVMT2UzRWk0Z05Yc3FQbnN5ZUt3T2tz?oc=5",
+      "published": "Sat, 26 Dec 2026 04:42:29 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE5FUHk1YlJoVDdmZFNYSU0xSnY2eFZoQlZkWEs5MFJhbU4zSTVHaEx2b3U4SUxiOGJCQnctQVY5NG9JTG1TX21vSmxjSUY5OUtjM0d0M0VXTlJ3R3ZtTDNnTlVMT2UzRWk0Z05Yc3FQbnN5ZUt3T2tz?oc=5\" target=\"_blank\">창원 청소년 K-POP 콘서트 ‘피스 온 스테이지’ 12월 28일 개최</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">진주인터넷뉴스</font>",
+      "source": "진주인터넷뉴스",
+      "fullContent": {
+        "beginner": "창원에서 K-POP 콘서트가 열립니다. 콘서트 이름은 '피스 온 스테이지'입니다. 날짜는 12월 28일입니다.",
+        "intermediate": "창원에서 청소년을 위한 K-POP 콘서트가 개최됩니다. 이 콘서트의 이름은 '피스 온 스테이지'입니다. 날짜는 12월 28일이며, 많은 사람들이 참여할 것으로 예상됩니다. 다양한 아티스트들이 공연할 예정입니다.",
+        "advanced": "창원에서 청소년을 위한 K-POP 콘서트 '피스 온 스테이지'가 12월 28일에 개최됩니다. 이 콘서트는 지역 청소년들에게 음악과 즐거움을 제공하는 기회가 될 것입니다. 여러 인기 아티스트들이 참여하며, 다채로운 공연이 준비되어 있습니다. 많은 팬들이 참석할 것으로 예상되며, K-POP의 매력을 느낄 수 있는 소중한 시간이 될 것입니다.",
+        "original": "창원 청소년 K-POP 콘서트 ‘피스 온 스테이지’ 12월 28일 개최",
+        "titleTranslation": "昌原青少年K-POP音樂會《和平在舞台上》將於12月28日舉行",
+        "translations": {
+          "beginner": [
+            "在昌原舉行K-POP音樂會。",
+            "音樂會的名字是《和平在舞台上》。",
+            "日期是12月28日。"
+          ],
+          "intermediate": [
+            "在昌原舉行青少年K-POP音樂會。",
+            "這個音樂會的名字是《和平在舞台上》。",
+            "日期是12月28日，預計會有很多人參加。",
+            "多位藝術家將會表演。"
+          ],
+          "advanced": [
+            "在昌原舉行為青少年舉辦的K-POP音樂會《和平在舞台上》，將於12月28日舉行。",
+            "這場音樂會將為當地青少年提供音樂和娛樂的機會。",
+            "多位人氣藝術家參加並準備多樣的演出。",
+            "預計許多粉絲將會出席，這將是一個感受K-POP魅力的珍貴時刻。"
+          ]
+        }
+      },
+      "vocabulary": [
+        {
+          "word": "청소년",
+          "reading": "cheongsonyeon",
+          "meaning": "青少年",
+          "example": "청소년들이 많이 참여할 것입니다.",
+          "exampleTranslation": "許多青少年將會參加。",
+          "level": "3"
+        },
+        {
+          "word": "콘서트",
+          "reading": "konseoteu",
+          "meaning": "音樂會",
+          "example": "콘서트는 12월 28일에 열립니다.",
+          "exampleTranslation": "音樂會將於12月28日舉行。",
+          "level": "3"
+        },
+        {
+          "word": "피스",
+          "reading": "piseu",
+          "meaning": "和平",
+          "example": "피스 온 스테이지는 멋진 이름입니다.",
+          "exampleTranslation": "《和平在舞台上》是一個很棒的名字。",
+          "level": "3"
+        },
+        {
+          "word": "아티스트",
+          "reading": "atiseuteu",
+          "meaning": "藝術家",
+          "example": "많은 아티스트들이 공연할 것입니다.",
+          "exampleTranslation": "許多藝術家將會演出。",
+          "level": "4"
+        },
+        {
+          "word": "지역",
+          "reading": "jiyeok",
+          "meaning": "地區",
+          "example": "지역 청소년을 위해 준비했습니다.",
+          "exampleTranslation": "為當地青少年準備的。",
+          "level": "3"
+        },
+        {
+          "word": "매력",
+          "reading": "maeryeok",
+          "meaning": "魅力",
+          "example": "K-POP의 매력을 느낄 수 있습니다.",
+          "exampleTranslation": "可以感受到K-POP的魅力。",
+          "level": "3"
+        },
+        {
+          "word": "예상",
+          "reading": "yesang",
+          "meaning": "預期",
+          "example": "많은 팬들이 참석할 것으로 예상됩니다.",
+          "exampleTranslation": "預計會有很多粉絲參加。",
+          "level": "3"
+        },
+        {
+          "word": "다양한",
+          "reading": "dayanghan",
+          "meaning": "多樣的",
+          "example": "다양한 공연이 준비되어 있습니다.",
+          "exampleTranslation": "準備了多樣的演出。",
+          "level": "4"
+        },
+        {
+          "word": "기회",
+          "reading": "gihoe",
+          "meaning": "機會",
+          "example": "좋은 기회가 될 것입니다.",
+          "exampleTranslation": "將會是個好機會。",
+          "level": "3"
+        },
+        {
+          "word": "즐거움",
+          "reading": "jeulgeoum",
+          "meaning": "樂趣",
+          "example": "음악과 즐거움을 제공합니다.",
+          "exampleTranslation": "提供音樂和樂趣。",
+          "level": "3"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "Noun + 을/를",
+          "explanation": "用於表示動作的對象。",
+          "example": "많은 아티스트들이 공연을 합니다.",
+          "exampleTranslation": "許多藝術家進行表演。",
+          "level": "1"
+        },
+        {
+          "pattern": "Noun + 에서",
+          "explanation": "表示動作發生的地點。",
+          "example": "창원에서 콘서트가 열립니다.",
+          "exampleTranslation": "音樂會在昌原舉行。",
+          "level": "2"
+        },
+        {
+          "pattern": "Verb + ㄹ/을 것이다",
+          "explanation": "表示未來的預測或計劃。",
+          "example": "많은 팬들이 참석할 것입니다.",
+          "exampleTranslation": "許多粉絲將會參加。",
+          "level": "3"
+        },
+        {
+          "pattern": "Noun + 이/가 필요하다",
+          "explanation": "表示需要某物。",
+          "example": "좋은 기회가 필요합니다.",
+          "exampleTranslation": "需要一個好機會。",
+          "level": "3"
+        },
+        {
+          "pattern": "Verb + 고 있다",
+          "explanation": "表示正在進行的動作。",
+          "example": "다양한 공연이 준비되고 있습니다.",
+          "exampleTranslation": "多樣的演出正在準備中。",
+          "level": "2"
+        }
+      ],
+      "quiz": [
+        {
+          "type": "choice",
+          "question": "K-POP 콘서트 이름은 무엇인가요?",
+          "options": [
+            "A. 피스 온 스테이지",
+            "B. 음악의 시간",
+            "C. 청소년의 날",
+            "D. 즐거운 음악"
+          ],
+          "correctAnswer": 0,
+          "optionsTranslation": [
+            "A. 和平在舞台上",
+            "B. 音樂的時光",
+            "C. 青少年的日子",
+            "D. 快樂的音樂"
+          ],
+          "explanation": "正確答案是'피스 온 스테이지'，這是音樂會的名稱。",
+          "translation": "K-POP音樂會的名稱是什麼？"
+        },
+        {
+          "type": "choice",
+          "question": "콘서트는 언제 개최되나요?",
+          "options": [
+            "A. 12월 25일",
+            "B. 12월 28일",
+            "C. 1월 1일",
+            "D. 12월 31일"
+          ],
+          "correctAnswer": 1,
+          "optionsTranslation": [
+            "A. 12月25日",
+            "B. 12月28日",
+            "C. 1月1日",
+            "D. 12月31日"
+          ],
+          "explanation": "正確答案是12月28日，這是音樂會的日期。",
+          "translation": "音樂會什麼時候舉行？"
+        }
+      ],
+      "added_date": "2026-12-29"
+    },
     {
       "title": "인도네시아 자카르타서 열리는 BTS 콘서트 - 연합뉴스",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1WekxEd3loc0puX0hDWlhKNmIxYndyanphQjhKZFdiSGgxV2xaNTZPTVdQZlpzU1JjcTNmX2kzdXI0d1FwaXdGU0N6YUt4NU9PN3F4ZWtHRUZnaURYVXFXZkNkRjdDbXp0bUppb2tMU1FvSnd0Q3JxUA?oc=5",
@@ -2426,235 +2619,6 @@
       "added_date": "2026-12-17"
     },
     {
-      "title": "대형 K-pop 콘서트, 우리가 바꿀 수 있는 녹색 변화부터 함께 만들어 주세요. - 캠페인즈",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBPTXU4bFB2WWwzc2dUTmgtOTMxYmFsMUdNeHRteTBxczRmcmc2aUdqSGk4RjFJT1hTYTRsMmxuV19zMTRkRXBOdlFwdw?oc=5",
-      "published": "Mon, 14 Dec 2026 14:30:37 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTFBPTXU4bFB2WWwzc2dUTmgtOTMxYmFsMUdNeHRteTBxczRmcmc2aUdqSGk4RjFJT1hTYTRsMmxuV19zMTRkRXBOdlFwdw?oc=5\" target=\"_blank\">대형 K-pop 콘서트, 우리가 바꿀 수 있는 녹색 변화부터 함께 만들어 주세요.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">캠페인즈</font>",
-      "source": "캠페인즈",
-      "fullContent": {
-        "beginner": "대형 K-pop 콘서트가 열립니다. 우리는 녹색 변화를 원합니다. 모두 함께 참여해 주세요.",
-        "intermediate": "대형 K-pop 콘서트가 다가오고 있습니다. 이 콘서트는 환경을 생각하는 캠페인입니다. 우리는 녹색 변화를 만들어야 합니다. 여러분의 참여가 필요합니다. 함께 변화합시다.",
-        "advanced": "대형 K-pop 콘서트가 곧 개최됩니다. 이번 콘서트는 환경 보호를 위한 특별한 캠페인입니다. 우리는 녹색 변화를 추구하고 있으며, 여러분의 참여가 중요합니다. 많은 사람들이 함께 참여하여 환경을 생각하는 문화를 만들어야 합니다. 이러한 노력은 우리의 미래를 밝게 할 것입니다.",
-        "original": "대형 K-pop 콘서트, 우리가 바꿀 수 있는 녹색 변화부터 함께 만들어 주세요.",
-        "titleTranslation": "大型 K-pop 演唱會，請讓我們一起創造可以改變的綠色變化。",
-        "translations": {
-          "beginner": [
-            "大型 K-pop 演唱會將舉行。",
-            "我們想要綠色變化。",
-            "請大家一起參加。"
-          ],
-          "intermediate": [
-            "大型 K-pop 演唱會即將來臨。",
-            "這場演唱會是關注環境的活動。",
-            "我們必須創造綠色變化。",
-            "需要大家的參與。",
-            "讓我們一起改變。"
-          ],
-          "advanced": [
-            "大型 K-pop 演唱會將很快舉行。",
-            "此次演唱會是一個特別的環保活動。",
-            "我們追求綠色變化，您的參與至關重要。",
-            "許多人應該一起參與，創造關注環境的文化。",
-            "這些努力將使我們的未來更加光明。"
-          ]
-        }
-      },
-      "vocabulary": [
-        {
-          "word": "콘서트",
-          "reading": "콘서트",
-          "meaning": "音樂會",
-          "example": "이번 콘서트는 정말 기대됩니다.",
-          "exampleTranslation": "這次音樂會真的讓人期待。",
-          "level": "3"
-        },
-        {
-          "word": "변화",
-          "reading": "변화",
-          "meaning": "變化",
-          "example": "우리는 긍정적인 변화를 원합니다.",
-          "exampleTranslation": "我們想要積極的變化。",
-          "level": "3"
-        },
-        {
-          "word": "환경",
-          "reading": "환경",
-          "meaning": "環境",
-          "example": "환경 보호는 중요합니다.",
-          "exampleTranslation": "環保是很重要的。",
-          "level": "3"
-        },
-        {
-          "word": "참여",
-          "reading": "참여",
-          "meaning": "參與",
-          "example": "많은 사람들이 참여해야 합니다.",
-          "exampleTranslation": "很多人應該參加。",
-          "level": "3"
-        },
-        {
-          "word": "기대",
-          "reading": "기대",
-          "meaning": "期待",
-          "example": "이번 프로젝트에 대한 기대가 큽니다.",
-          "exampleTranslation": "對這個項目的期待很高。",
-          "level": "2"
-        },
-        {
-          "word": "문화",
-          "reading": "문화",
-          "meaning": "文化",
-          "example": "우리는 다양한 문화를 존중해야 합니다.",
-          "exampleTranslation": "我們應該尊重多元文化。",
-          "level": "3"
-        },
-        {
-          "word": "미래",
-          "reading": "미래",
-          "meaning": "未來",
-          "example": "우리는 밝은 미래를 만들어야 합니다.",
-          "exampleTranslation": "我們應該創造光明的未來。",
-          "level": "3"
-        },
-        {
-          "word": "생각하다",
-          "reading": "생각하다",
-          "meaning": "思考",
-          "example": "당신은 어떻게 생각하나요?",
-          "exampleTranslation": "你怎麼想？",
-          "level": "2"
-        },
-        {
-          "word": "모두",
-          "reading": "모두",
-          "meaning": "所有人",
-          "example": "모두 함께 하세요.",
-          "exampleTranslation": "大家一起來吧。",
-          "level": "1"
-        },
-        {
-          "word": "노력",
-          "reading": "노력",
-          "meaning": "努力",
-          "example": "우리는 더 많은 노력이 필요합니다.",
-          "exampleTranslation": "我們需要更多的努力。",
-          "level": "3"
-        }
-      ],
-      "grammar": [
-        {
-          "pattern": "~(으)면",
-          "explanation": "假設句，用於表示條件。若...則...",
-          "example": "우리가 함께하면 더 많은 변화를 만들 수 있습니다.",
-          "exampleTranslation": "如果我們一起的話，可以創造更多的變化。",
-          "level": "3"
-        },
-        {
-          "pattern": "아/어야 하다",
-          "explanation": "表示必須做某事的語法。",
-          "example": "우리는 환경을 보호해야 합니다.",
-          "exampleTranslation": "我們必須保護環境。",
-          "level": "3"
-        },
-        {
-          "pattern": "고 싶다",
-          "explanation": "表示希望做某事的語法。",
-          "example": "저는 이 콘서트에 가고 싶습니다.",
-          "exampleTranslation": "我想去這場音樂會。",
-          "level": "2"
-        },
-        {
-          "pattern": "~(으)로",
-          "explanation": "表示方向或手段的接續助詞。",
-          "example": "우리는 함께 환경을 생각하는 문화로 나아가야 합니다.",
-          "exampleTranslation": "我們應該朝著一起思考環境的文化前進。",
-          "level": "3"
-        },
-        {
-          "pattern": "때문에",
-          "explanation": "表示原因的接續詞，因為...",
-          "example": "환경이 나빠졌기 때문입니다.",
-          "exampleTranslation": "因為環境變壞了。",
-          "level": "4"
-        }
-      ],
-      "quiz": [
-        {
-          "type": "choice",
-          "question": "이번 콘서트의 주제는 무엇인가요?",
-          "options": [
-            "녹색 변화",
-            "파란색 변화",
-            "빨간색 변화",
-            "노란색 변화"
-          ],
-          "correctAnswer": 0,
-          "optionsTranslation": [
-            "綠色變化",
-            "藍色變化",
-            "紅色變化",
-            "黃色變化"
-          ],
-          "explanation": "這次音樂會的主題是綠色變化，關注環境問題。",
-          "translation": "這次音樂會的主題是什麼？"
-        },
-        {
-          "type": "choice",
-          "question": "우리는 무엇을 만들어야 하나요?",
-          "options": [
-            "음악",
-            "영화",
-            "녹색 변화",
-            "책"
-          ],
-          "correctAnswer": 2,
-          "optionsTranslation": [
-            "音樂",
-            "電影",
-            "綠色變化",
-            "書籍"
-          ],
-          "explanation": "我們要創造的是綠色變化。",
-          "translation": "我們要創造什麼？"
-        },
-        {
-          "type": "choice",
-          "question": "많은 사람들이 ___.",
-          "options": [
-            "참여해야 합니다",
-            "먹어야 합니다",
-            "자야 합니다",
-            "가야 합니다"
-          ],
-          "correctAnswer": 0,
-          "optionsTranslation": [
-            "需要參與",
-            "需要吃",
-            "需要睡",
-            "需要去"
-          ],
-          "explanation": "正確答案是需要參與，因為這是參與活動的重要性。",
-          "translation": "很多人需要什麼？"
-        },
-        {
-          "type": "reorder",
-          "question": "다음 문장을 재배열하세요.",
-          "words": [
-            "변화를",
-            "우리가",
-            "만들어",
-            "함께",
-            "가야",
-            "입니다"
-          ],
-          "correctAnswer": "우리가 함께 변화를 만들어 가야입니다.",
-          "explanation": "正確的句子應該是「我們一起創造變化。」",
-          "translation": "請重組以下句子。"
-        }
-      ],
-      "added_date": "2026-12-16"
-    },
-    {
       "title": "강호동 농협중앙회장, 한국협동조합협의회장 취임 - 연합뉴스",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zSTQ0Ukx2ZkdndG5seHpzS1Y4X3RvNk03UWloWFhfaUd3dE5NQ1Z0dzdpdzNmZzZaYnF0ZTI1VkJmaUZwNHQ4V3RsdzNTSTRUb2pERUxSWW1ScVHSAWBBVV95cUxOZ2ZZbEZkblJoMUszWGo0c0pVU2pCZWtCYVd5Tnd4aHBnTy1YSFZ6WkQ2MUFFYW1od2o2eG1VcENkZTZNUUVOTzREMGZES2VRek9GVTlSc0M4TVpjbGhzc3I?oc=5",
       "published": "Tue, 15 Dec 2026 11:48:36 GMT",
@@ -2884,6 +2848,228 @@
     }
   ],
   "japanese": [
+    {
+      "title": "トータス松本、14年ぶりのソロツアーで魅せた音楽愛と60年の人生 還暦記念ライブを振り返る - ぴあエンタメ情報",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9WWExEaXhMTUViLXR1aHZ1YUN4SHAza0EwSlFJdjc0MENkUkpZVXVHTHZZSU1UbXhGN2tlQ0pCamxrUTM2VUF0ZVlCbVpoUU0zRDBBVzBLYVY5d1d2aHRNaG9ablVYblY2V1o4dTNzMA?oc=5",
+      "published": "Mon, 28 Dec 2026 11:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE9WWExEaXhMTUViLXR1aHZ1YUN4SHAza0EwSlFJdjc0MENkUkpZVXVHTHZZSU1UbXhGN2tlQ0pCamxrUTM2VUF0ZVlCbVpoUU0zRDBBVzBLYVY5d1d2aHRNaG9ablVYblY2V1o4dTNzMA?oc=5\" target=\"_blank\">トータス松本、14年ぶりのソロツアーで魅せた音楽愛と60年の人生 還暦記念ライブを振り返る</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ぴあエンタメ情報</font>",
+      "source": "ぴあエンタメ情報",
+      "fullContent": {
+        "beginner": "トータス松本さんは、ソロツアーをしました。14年ぶりのツアーです。音楽が大好きです。",
+        "intermediate": "トータス松本は、14年ぶりにソロツアーを行いました。このツアーでは、彼の音楽への愛情と60年の人生を振り返りました。還暦を祝う特別なライブでした。",
+        "advanced": "トータス松本は、14年ぶりにソロツアーを開催し、観客に彼の音楽愛と60年の人生を伝えました。この還暦記念ライブでは、彼のキャリアを振り返り、数々の名曲を披露しました。ファンとの特別な時間を共有し、感動的な瞬間が多くありました。松本は、音楽が彼の人生の中心であると語り、聴衆に深い感謝の気持ちを表しました。",
+        "original": "トータス松本、14年ぶりのソロツアーで魅せた音楽愛と60年の人生 還暦記念ライブを振り返る",
+        "titleTranslation": "托塔斯松本，14年來首次的個人巡演展現音樂熱愛與60年人生回顧",
+        "translations": {
+          "beginner": [
+            "托塔斯松本先生舉行了個人巡演。",
+            "這是14年來的首次巡演。",
+            "他非常喜歡音樂。"
+          ],
+          "intermediate": [
+            "托塔斯松本舉行了14年來首次的個人巡演。",
+            "在這次巡演中，他回顧了自己對音樂的熱愛和60年的生活。",
+            "這是一場慶祝還暦的特別演唱會。"
+          ],
+          "advanced": [
+            "托塔斯松本舉行了14年來的首次個人巡演，向觀眾傳達了他的音樂熱愛和60年的生活。",
+            "在這場慶祝還暦的特別演唱會中，他回顧了自己的職業生涯，展示了多首經典歌曲。",
+            "與粉絲分享了特別的時光，感動的瞬間非常多。",
+            "松本表示，音樂是他生活的中心，並向觀眾表達了深深的感謝之情。"
+          ]
+        }
+      },
+      "vocabulary": [
+        {
+          "word": "トータス松本",
+          "reading": "Tōtasu Matsumoto",
+          "meaning": "托塔斯松本（日本藝人名）",
+          "example": "トータス松本は、音楽家です。",
+          "exampleTranslation": "托塔斯松本是一位音樂家。"
+        },
+        {
+          "word": "ソロツアー",
+          "reading": "soro tsuā",
+          "meaning": "個人巡演",
+          "example": "彼はソロツアーを行います。",
+          "exampleTranslation": "他將舉行個人巡演。",
+          "level": "N1"
+        },
+        {
+          "word": "音楽",
+          "reading": "ongaku",
+          "meaning": "音樂",
+          "example": "音楽が好きです。",
+          "exampleTranslation": "我喜歡音樂。",
+          "level": "N5"
+        },
+        {
+          "word": "人生",
+          "reading": "jinsei",
+          "meaning": "人生",
+          "example": "人生は大切です。",
+          "exampleTranslation": "人生是很重要的。",
+          "level": "N3"
+        },
+        {
+          "word": "還暦",
+          "reading": "kanreki",
+          "meaning": "還暦（60歲的慶祝）",
+          "example": "還暦を祝いました。",
+          "exampleTranslation": "我們慶祝了還暦。",
+          "level": "N1"
+        },
+        {
+          "word": "ライブ",
+          "reading": "raibu",
+          "meaning": "現場演出",
+          "example": "彼のライブは素晴らしいです。",
+          "exampleTranslation": "他的現場演出非常精彩。"
+        },
+        {
+          "word": "振り返る",
+          "reading": "furikaeru",
+          "meaning": "回顧",
+          "example": "彼は過去を振り返ります。",
+          "exampleTranslation": "他回顧過去。"
+        },
+        {
+          "word": "特別",
+          "reading": "tokubetsu",
+          "meaning": "特別的",
+          "example": "特別な日です。",
+          "exampleTranslation": "今天是特別的日子。",
+          "level": "N4"
+        },
+        {
+          "word": "感謝",
+          "reading": "kansha",
+          "meaning": "感謝",
+          "example": "皆さんに感謝します。",
+          "exampleTranslation": "我感謝大家。",
+          "level": "N3"
+        },
+        {
+          "word": "キャリア",
+          "reading": "kyaria",
+          "meaning": "職業生涯",
+          "example": "彼のキャリアは長いです。",
+          "exampleTranslation": "他的職業生涯很長。",
+          "level": "N1"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "〜たい",
+          "explanation": "表示想要做某事的願望。",
+          "example": "音楽を聴きたいです。",
+          "exampleTranslation": "我想聽音樂。",
+          "level": "N5"
+        },
+        {
+          "pattern": "〜のために",
+          "explanation": "表示目的或原因。",
+          "example": "還暦のためにライブを行います。",
+          "exampleTranslation": "為了慶祝還暦舉行演出。",
+          "level": "N2"
+        },
+        {
+          "pattern": "〜ながら",
+          "explanation": "表示同時進行的動作。",
+          "example": "音楽を聴きながら、勉強します。",
+          "exampleTranslation": "一邊聽音樂一邊學習。",
+          "level": "N4"
+        },
+        {
+          "pattern": "〜ことができる",
+          "explanation": "表示能力或可能性。",
+          "example": "彼の音楽を楽しむことができます。",
+          "exampleTranslation": "我能享受他的音樂。",
+          "level": "N3"
+        },
+        {
+          "pattern": "〜ている",
+          "explanation": "表示動作正在進行或狀態。",
+          "example": "彼は音楽を作っている。",
+          "exampleTranslation": "他正在創作音樂。",
+          "level": "N5"
+        }
+      ],
+      "quiz": [
+        {
+          "type": "choice",
+          "question": "トータス松本は何年ぶりのソロツアーを行いましたか？",
+          "options": [
+            "2年",
+            "5年",
+            "10年",
+            "14年"
+          ],
+          "correctAnswer": 3,
+          "optionsTranslation": [
+            "2年",
+            "5年",
+            "10年",
+            "14年"
+          ],
+          "explanation": "文章中提到是14年來的首次巡演。",
+          "translation": "托塔斯松本隔了幾年舉行首次個人巡演？"
+        },
+        {
+          "type": "choice",
+          "question": "彼のライブは何を振り返りましたか？",
+          "options": [
+            "音楽の歴史",
+            "60年の人生",
+            "ファンの思い出",
+            "新曲"
+          ],
+          "correctAnswer": 1,
+          "optionsTranslation": [
+            "音樂的歷史",
+            "60年的人生",
+            "粉絲的回憶",
+            "新曲"
+          ],
+          "explanation": "文章中提到他回顧了60年的生活。",
+          "translation": "他的演唱會回顧了什麼？"
+        },
+        {
+          "type": "choice",
+          "question": "還暦は何歳のことですか？",
+          "options": [
+            "50歳",
+            "60歳",
+            "70歳",
+            "80歳"
+          ],
+          "correctAnswer": 1,
+          "optionsTranslation": [
+            "50歲",
+            "60歲",
+            "70歲",
+            "80歲"
+          ],
+          "explanation": "還暦是指60歲的慶祝。",
+          "translation": "還暦是幾歲的意思？"
+        },
+        {
+          "type": "reorder",
+          "question": "次の文を正しく並べ替えてください。",
+          "words": [
+            "音楽",
+            "を",
+            "聴きながら",
+            "勉強",
+            "します"
+          ],
+          "correctAnswer": "音楽を聴きながら勉強します。",
+          "explanation": "正確的句子是「音楽を聴きながら勉強します」。",
+          "translation": "請正確排列這句話。"
+        }
+      ],
+      "added_date": "2026-12-29"
+    },
     {
       "title": "幾田りら - rockinon.com",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA3Q1A3RE4yWFFOdGhYaEVrbzFLV1RRUnk3VkI1R0loajlnUVNSODlOUUlIcFRiOEZCZmhqRWs5cTI4djFJVkh2T3hJTDZndGFaZ0dNRm85dHRNVTFy?oc=5",
@@ -5529,228 +5715,6 @@
         }
       ],
       "added_date": "2026-12-16"
-    },
-    {
-      "title": "【今夜放送『CDTVライブ！ライブ！』出演者＆歌唱曲】『クリスマス LOVE SONG Fes.』開催（THE FIRST TIMES） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0xbmY5SDI1WGtUR0JiSGxMcEdxUEk5ZDQ2TnN5YkVwTi1rNG5jQVk3VGswMDg0Z1lrLWNjd3FHYnlYYmRtYlVhMFFLeWJXYWRpdnV3MF9RaUt3c2xXTTZ0bXBuZzFkWWQ4RUJPc2ZISElSaC1pbmtJNEdNbE5STHc?oc=5",
-      "published": "Mon, 14 Dec 2026 03:20:33 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE0xbmY5SDI1WGtUR0JiSGxMcEdxUEk5ZDQ2TnN5YkVwTi1rNG5jQVk3VGswMDg0Z1lrLWNjd3FHYnlYYmRtYlVhMFFLeWJXYWRpdnV3MF9RaUt3c2xXTTZ0bXBuZzFkWWQ4RUJPc2ZISElSaC1pbmtJNEdNbE5STHc?oc=5\" target=\"_blank\">【今夜放送『CDTVライブ！ライブ！』出演者＆歌唱曲】『クリスマス LOVE SONG Fes.』開催（THE FIRST TIMES）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
-      "source": "Yahoo!ニュース",
-      "fullContent": {
-        "beginner": "今夜、CDTVライブ！ライブ！があります。クリスマスLOVE SONG Fes.が開催されます。多くの歌手が出演します。",
-        "intermediate": "今夜、CDTVライブ！ライブ！が放送されます。この番組では、クリスマスLOVE SONG Fes.が特集されます。多くの人気歌手が参加し、素敵な歌を披露します。ファンは楽しみにしています。",
-        "advanced": "今夜、CDTVライブ！ライブ！が放送され、特別企画としてクリスマスLOVE SONG Fes.が開催されます。このイベントには、様々な人気アーティストが出演し、心温まるクリスマスソングを披露する予定です。視聴者は期待に胸を膨らませ、各アーティストのパフォーマンスを楽しみにしています。音楽の力で、多くの人々がつながることを願っています。",
-        "original": "【今夜放送『CDTVライブ！ライブ！』出演者＆歌唱曲】『クリスマス LOVE SONG Fes.』開催（THE FIRST TIMES） - Yahoo!ニュース",
-        "titleTranslation": "今晚播出『CDTV直播！直播！』的演出者與歌曲【聖誕LOVE SONG音樂節】舉行",
-        "translations": {
-          "beginner": [
-            "今晚，CDTV直播！直播！將會舉行。",
-            "聖誕LOVE SONG音樂節將會舉行。",
-            "很多歌手將會參加。"
-          ],
-          "intermediate": [
-            "今晚，CDTV直播！直播！將會播出。",
-            "這個節目特別介紹聖誕LOVE SONG音樂節。",
-            "許多受歡迎的歌手將會參加，並展示美妙的歌曲。",
-            "粉絲們都非常期待。"
-          ],
-          "advanced": [
-            "今晚，CDTV直播！直播！將會播出，並特別舉辦聖誕LOVE SONG音樂節。",
-            "這個活動將有各種受歡迎的藝術家參加，演唱溫暖人心的聖誕歌曲。",
-            "觀眾們期待著每位藝術家的表演，並懷著興奮的心情。",
-            "音樂的力量使得許多人相互連結，希望這場演出能帶來快樂。"
-          ]
-        }
-      },
-      "vocabulary": [
-        {
-          "word": "放送",
-          "reading": "housou",
-          "meaning": "播送",
-          "example": "今夜、放送があります。",
-          "exampleTranslation": "今晚會有播送。",
-          "level": "N3"
-        },
-        {
-          "word": "出演者",
-          "reading": "shutsuen-sha",
-          "meaning": "演出者",
-          "example": "多くの出演者がいます。",
-          "exampleTranslation": "有很多演出者。"
-        },
-        {
-          "word": "歌唱曲",
-          "reading": "kashoukyoku",
-          "meaning": "歌唱歌曲",
-          "example": "歌唱曲が楽しみです。",
-          "exampleTranslation": "期待著歌唱歌曲。"
-        },
-        {
-          "word": "開催",
-          "reading": "kaisai",
-          "meaning": "舉行",
-          "example": "イベントが開催されます。",
-          "exampleTranslation": "活動將會舉行。",
-          "level": "N1"
-        },
-        {
-          "word": "クリスマス",
-          "reading": "kurisumasu",
-          "meaning": "聖誕節",
-          "example": "クリスマスが近いです。",
-          "exampleTranslation": "聖誕節快到了。",
-          "level": "N3"
-        },
-        {
-          "word": "歌手",
-          "reading": "kashu",
-          "meaning": "歌手",
-          "example": "有名な歌手が多いです。",
-          "exampleTranslation": "有很多著名的歌手。",
-          "level": "N3"
-        },
-        {
-          "word": "ファン",
-          "reading": "fan",
-          "meaning": "粉絲",
-          "example": "ファンが楽しみにしています。",
-          "exampleTranslation": "粉絲們期待著。",
-          "level": "N1"
-        },
-        {
-          "word": "期待",
-          "reading": "kitai",
-          "meaning": "期待",
-          "example": "期待しています。",
-          "exampleTranslation": "我在期待。",
-          "level": "N3"
-        },
-        {
-          "word": "音楽",
-          "reading": "ongaku",
-          "meaning": "音樂",
-          "example": "音楽が好きです。",
-          "exampleTranslation": "我喜歡音樂。",
-          "level": "N5"
-        },
-        {
-          "word": "力",
-          "reading": "chikara",
-          "meaning": "力量",
-          "example": "音楽の力です。",
-          "exampleTranslation": "這是音樂的力量。",
-          "level": "N4"
-        }
-      ],
-      "grammar": [
-        {
-          "pattern": "〜があります",
-          "explanation": "表示存在或舉行某事物。",
-          "example": "今夜、放送があります。",
-          "exampleTranslation": "今晚會有播送。",
-          "level": "N5"
-        },
-        {
-          "pattern": "〜を披露する",
-          "explanation": "表示展示或演出某物。",
-          "example": "素敵な歌を披露します。",
-          "exampleTranslation": "將會演出美妙的歌曲。",
-          "level": "N2"
-        },
-        {
-          "pattern": "〜を楽しみにする",
-          "explanation": "表示期待某事物的發生。",
-          "example": "ファンは楽しみにしています。",
-          "exampleTranslation": "粉絲們期待著。",
-          "level": "N3"
-        },
-        {
-          "pattern": "〜が近いです",
-          "explanation": "表示某事物即將到來。",
-          "example": "クリスマスが近いです。",
-          "exampleTranslation": "聖誕節快到了。",
-          "level": "N4"
-        },
-        {
-          "pattern": "〜の力",
-          "explanation": "表示某事物的影響或力量。",
-          "example": "音楽の力です。",
-          "exampleTranslation": "這是音樂的力量。",
-          "level": "N2"
-        }
-      ],
-      "quiz": [
-        {
-          "type": "choice",
-          "question": "今夜、何がありますか？",
-          "options": [
-            "コンサート",
-            "放送",
-            "映画",
-            "パーティー"
-          ],
-          "correctAnswer": 1,
-          "optionsTranslation": [
-            "演唱會",
-            "播送",
-            "電影",
-            "派對"
-          ],
-          "explanation": "根據文章，今晚會有播送。",
-          "translation": "今晚，會有什麼？"
-        },
-        {
-          "type": "choice",
-          "question": "クリスマスLOVE SONG Fes.は何ですか？",
-          "options": [
-            "イベント",
-            "映画",
-            "テレビ番組",
-            "デモ"
-          ],
-          "correctAnswer": 0,
-          "optionsTranslation": [
-            "活動",
-            "電影",
-            "電視節目",
-            "示威"
-          ],
-          "explanation": "這是一個舉行的活動。",
-          "translation": "聖誕LOVE SONG音樂節是什麼？"
-        },
-        {
-          "type": "choice",
-          "question": "多くの歌手が何をしますか？",
-          "options": [
-            "歌を披露します",
-            "踊ります",
-            "話します",
-            "絵を描きます"
-          ],
-          "correctAnswer": 0,
-          "optionsTranslation": [
-            "演唱歌曲",
-            "跳舞",
-            "交談",
-            "畫畫"
-          ],
-          "explanation": "根據文章，歌手將演唱歌曲。",
-          "translation": "很多歌手會做什麼？"
-        },
-        {
-          "type": "reorder",
-          "question": "請重組以下句子",
-          "words": [
-            "放送",
-            "今夜",
-            "があります"
-          ],
-          "correctAnswer": "今夜、放送があります。",
-          "explanation": "正確的句子結構是「今夜、放送があります」。",
-          "translation": "今晚會有播送。"
-        }
-      ],
-      "added_date": "2026-12-14"
     }
   ]
 }
