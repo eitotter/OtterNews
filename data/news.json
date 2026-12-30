@@ -1,7 +1,230 @@
 {
-  "last_updated": "2026-12-29T04:32:28.681172",
-  "date": "2026-12-29",
+  "last_updated": "2026-12-30T03:13:15.888063",
+  "date": "2026-12-30",
   "korean": [
+    {
+      "title": "K팝에 글로벌 팝스타까지…새해 `핫 콘서트` 잇따라 - 부산일보",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE51U2MzUlhSSUF6Z0k2QWZhOHhQcXRiUHZhMjluZm5xUi1FQi14T18yN2FadndYQy1ENG9CV3VOXzIzcHFmRVM2dVBqeUpZZTJEckZxaXQ1LVo1bGhNRVk3UTVRLTF3aW1SeWZOSFVDNVN2VFI5?oc=5",
+      "published": "Tue, 29 Dec 2026 04:31:38 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE51U2MzUlhSSUF6Z0k2QWZhOHhQcXRiUHZhMjluZm5xUi1FQi14T18yN2FadndYQy1ENG9CV3VOXzIzcHFmRVM2dVBqeUpZZTJEckZxaXQ1LVo1bGhNRVk3UTVRLTF3aW1SeWZOSFVDNVN2VFI5?oc=5\" target=\"_blank\">K팝에 글로벌 팝스타까지…새해 `핫 콘서트` 잇따라</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">부산일보</font>",
+      "source": "부산일보",
+      "fullContent": {
+        "beginner": "새해가 왔어요. K팝 콘서트가 많이 열립니다. 많은 사람들이 즐길 수 있어요.",
+        "intermediate": "2023년 새해에는 K팝과 글로벌 팝스타의 콘서트가 잇따라 열릴 예정입니다. 부산에서 열리는 핫 콘서트는 많은 팬들을 모을 것으로 보입니다. 다양한 아티스트들이 함께 해서 기대가 큽니다.",
+        "advanced": "새해를 맞이하여 K팝과 글로벌 팝스타들이 참여하는 핫 콘서트가 부산에서 연이어 개최될 예정입니다. 이 콘서트는 세계적으로 유명한 아티스트들이 함께 무대에 오르는 자리로 많은 팬들의 관심을 받고 있습니다. 특히, K팝의 인기가 높아져서 더 많은 해외 팬들이 참석할 것으로 기대하고 있습니다. 다양한 장르의 음악과 화려한 퍼포먼스를 통해 관객들에게 잊지 못할 경험을 선사할 것입니다.",
+        "original": "K팝에 글로벌 팝스타까지…새해 `핫 콘서트` 잇따라",
+        "titleTranslation": "K-pop和全球流行明星…新年“热演唱会”接连而至",
+        "translations": {
+          "beginner": [
+            "新年到了。",
+            "K-pop演唱会很多。",
+            "很多人可以享受。"
+          ],
+          "intermediate": [
+            "2023年新年将举行K-pop和全球流行明星的演唱会。",
+            "在釜山举行的热门演唱会预计将吸引许多粉丝。",
+            "许多不同的艺术家将一起演出，因此期待很大。"
+          ],
+          "advanced": [
+            "新年之际，将在釜山接连举行K-pop和全球流行明星的热门演唱会。",
+            "这场演唱会将汇聚世界知名的艺术家，吸引许多粉丝的关注。",
+            "特别是，K-pop的受欢迎程度上升，预计将吸引更多海外粉丝参加。",
+            "通过多种音乐类型和华丽的表演，将为观众带来难忘的体验。"
+          ]
+        }
+      },
+      "vocabulary": [
+        {
+          "word": "콘서트",
+          "reading": "konseoteu",
+          "meaning": "演唱会",
+          "example": "이번 주말에 콘서트가 있어요.",
+          "exampleTranslation": "这个周末有演唱会。",
+          "level": "3"
+        },
+        {
+          "word": "팬",
+          "reading": "paen",
+          "meaning": "粉丝",
+          "example": "그 가수의 팬이에요.",
+          "exampleTranslation": "我是那个歌手的粉丝。",
+          "level": "2"
+        },
+        {
+          "word": "글로벌",
+          "reading": "geulreobeol",
+          "meaning": "全球的",
+          "example": "그 회사는 글로벌 기업이에요.",
+          "exampleTranslation": "那家公司是全球企业。",
+          "level": "4"
+        },
+        {
+          "word": "아티스트",
+          "reading": "atiseuteu",
+          "meaning": "艺术家",
+          "example": "많은 아티스트가 공연해요.",
+          "exampleTranslation": "很多艺术家在表演。",
+          "level": "4"
+        },
+        {
+          "word": "무대",
+          "reading": "mudae",
+          "meaning": "舞台",
+          "example": "무대 위에 올라가고 싶어요.",
+          "exampleTranslation": "我想上舞台。",
+          "level": "2"
+        },
+        {
+          "word": "기대",
+          "reading": "gidae",
+          "meaning": "期待",
+          "example": "이번 콘서트에 기대돼요.",
+          "exampleTranslation": "我期待这次演唱会。",
+          "level": "2"
+        },
+        {
+          "word": "다양한",
+          "reading": "dayanghan",
+          "meaning": "多样的",
+          "example": "다양한 장르의 음악이 있어요.",
+          "exampleTranslation": "有多种类型的音乐。",
+          "level": "4"
+        },
+        {
+          "word": "퍼포먼스",
+          "reading": "peopeomeonseu",
+          "meaning": "表演",
+          "example": "그들의 퍼포먼스가 멋져요.",
+          "exampleTranslation": "他们的表演很棒。",
+          "level": "6"
+        },
+        {
+          "word": "즐기다",
+          "reading": "jeulgida",
+          "meaning": "享受",
+          "example": "음악을 즐기고 있어요.",
+          "exampleTranslation": "我在享受音乐。",
+          "level": "3"
+        },
+        {
+          "word": "연이어",
+          "reading": "yeonieo",
+          "meaning": "接连",
+          "example": "연이어 좋은 소식이 들려왔어요.",
+          "exampleTranslation": "接连传来了好消息。",
+          "level": "4"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "~고 있다",
+          "explanation": "表示正在进行的动作或状态。",
+          "example": "저는 음악을 듣고 있어요.",
+          "exampleTranslation": "我正在听音乐。",
+          "level": "2"
+        },
+        {
+          "pattern": "기 때문에",
+          "explanation": "表示原因或理由。",
+          "example": "비가 오기 때문에 집에 있어요.",
+          "exampleTranslation": "因为下雨所以呆在家里。",
+          "level": "4"
+        },
+        {
+          "pattern": "을/를 위해",
+          "explanation": "表示目的。",
+          "example": "콘서트를 위해 티켓을 샀어요.",
+          "exampleTranslation": "为了演唱会买了票。",
+          "level": "3"
+        },
+        {
+          "pattern": "아/어 보다",
+          "explanation": "表示尝试做某事。",
+          "example": "이 음식을 먹어 봤어요.",
+          "exampleTranslation": "尝试过吃这个食物。",
+          "level": "3"
+        },
+        {
+          "pattern": "~면서",
+          "explanation": "表示两个动作同时进行。",
+          "example": "음악을 들으면서 공부해요.",
+          "exampleTranslation": "一边听音乐一边学习。",
+          "level": "3"
+        }
+      ],
+      "quiz": [
+        {
+          "type": "choice",
+          "question": "K팝 콘서트는 언제 열리나요?",
+          "options": [
+            "내일",
+            "이번 주말",
+            "새해",
+            "지난 주"
+          ],
+          "correctAnswer": 2,
+          "optionsTranslation": [
+            "明天",
+            "这个周末",
+            "新年",
+            "上周"
+          ],
+          "explanation": "新闻提到演唱会将在新年期间举行。",
+          "translation": "K-pop演唱会什么时候举行？"
+        },
+        {
+          "type": "choice",
+          "question": "누가 콘서트에 참석해요?",
+          "options": [
+            "팬",
+            "가수",
+            "아티스트",
+            "모두"
+          ],
+          "correctAnswer": 3,
+          "optionsTranslation": [
+            "粉丝",
+            "歌手",
+            "艺术家",
+            "所有人"
+          ],
+          "explanation": "文章提到有很多艺术家和粉丝参加演唱会。",
+          "translation": "谁会参加演唱会？"
+        },
+        {
+          "type": "choice",
+          "question": "콘서트에서 어떤 음악을 들을 수 있나요?",
+          "options": [
+            "클래식",
+            "K팝",
+            "재즈",
+            "모든 장르"
+          ],
+          "correctAnswer": 1,
+          "optionsTranslation": [
+            "古典音乐",
+            "K-pop",
+            "爵士乐",
+            "所有类型"
+          ],
+          "explanation": "文章提到演唱会将包括K-pop音乐。",
+          "translation": "在演唱会上可以听到什么音乐？"
+        },
+        {
+          "type": "reorder",
+          "question": "다음 문장을 재조합하세요.",
+          "words": [
+            "콘서트",
+            "이번",
+            "기대돼요"
+          ],
+          "correctAnswer": "이번 콘서트 기대돼요.",
+          "explanation": "正确的句子顺序是 '이번 콘서트 기대돼요.'",
+          "translation": "请重组以下句子。"
+        }
+      ],
+      "added_date": "2026-12-30"
+    },
     {
       "title": "창원 청소년 K-POP 콘서트 ‘피스 온 스테이지’ 12월 28일 개최 - 진주인터넷뉴스",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5FUHk1YlJoVDdmZFNYSU0xSnY2eFZoQlZkWEs5MFJhbU4zSTVHaEx2b3U4SUxiOGJCQnctQVY5NG9JTG1TX21vSmxjSUY5OUtjM0d0M0VXTlJ3R3ZtTDNnTlVMT2UzRWk0Z05Yc3FQbnN5ZUt3T2tz?oc=5",
@@ -2617,237 +2840,234 @@
         }
       ],
       "added_date": "2026-12-17"
-    },
+    }
+  ],
+  "japanese": [
     {
-      "title": "강호동 농협중앙회장, 한국협동조합협의회장 취임 - 연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zSTQ0Ukx2ZkdndG5seHpzS1Y4X3RvNk03UWloWFhfaUd3dE5NQ1Z0dzdpdzNmZzZaYnF0ZTI1VkJmaUZwNHQ4V3RsdzNTSTRUb2pERUxSWW1ScVHSAWBBVV95cUxOZ2ZZbEZkblJoMUszWGo0c0pVU2pCZWtCYVd5Tnd4aHBnTy1YSFZ6WkQ2MUFFYW1od2o2eG1VcENkZTZNUUVOTzREMGZES2VRek9GVTlSc0M4TVpjbGhzc3I?oc=5",
-      "published": "Tue, 15 Dec 2026 11:48:36 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zSTQ0Ukx2ZkdndG5seHpzS1Y4X3RvNk03UWloWFhfaUd3dE5NQ1Z0dzdpdzNmZzZaYnF0ZTI1VkJmaUZwNHQ4V3RsdzNTSTRUb2pERUxSWW1ScVHSAWBBVV95cUxOZ2ZZbEZkblJoMUszWGo0c0pVU2pCZWtCYVd5Tnd4aHBnTy1YSFZ6WkQ2MUFFYW1od2o2eG1VcENkZTZNUUVOTzREMGZES2VRek9GVTlSc0M4TVpjbGhzc3I?oc=5\" target=\"_blank\">강호동 농협중앙회장, 한국협동조합협의회장 취임</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스</font>",
-      "source": "연합뉴스",
+      "title": "稲葉浩志 - rockinon.com",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1BSkFLWkJ5alB0dEozNVo4TzVxT01uMFNEUU5uYnhteDIzRmczU1FkQkVSZHM2RmVuRnozRWZJSGZTTmk1YzFGRVltR050QmY5MFNTNmVmUDdmZFlD?oc=5",
+      "published": "Tue, 29 Dec 2026 08:35:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE1BSkFLWkJ5alB0dEozNVo4TzVxT01uMFNEUU5uYnhteDIzRmczU1FkQkVSZHM2RmVuRnozRWZJSGZTTmk1YzFGRVltR050QmY5MFNTNmVmUDdmZFlD?oc=5\" target=\"_blank\">稲葉浩志</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">rockinon.com</font>",
+      "source": "rockinon.com",
       "fullContent": {
-        "beginner": "강호동 회장이 농협중앙회장으로 취임했습니다. 한국협동조합협의회장도 맡았습니다. 그는 많은 일을 할 것입니다.",
-        "intermediate": "강호동 농협중앙회장이 한국협동조합협의회장에 취임했습니다. 그는 협동조합의 발전을 위해 노력할 것입니다. 강 회장은 농업과 협동조합에 대한 깊은 이해를 가지고 있습니다. 앞으로 많은 계획을 세울 예정입니다. 한국의 농업 발전에 기여할 것입니다.",
-        "advanced": "강호동 농협중앙회장이 한국협동조합협의회장으로 취임하게 되었습니다. 그는 농업과 협동조합의 중요성을 깊이 인식하고 있으며, 이를 바탕으로 다양한 정책을 추진할 계획입니다. 강 회장은 농민과 협동조합의 목소리를 대변하기 위해 최선을 다할 것입니다. 그의 리더십 아래 한국의 농업과 협동조합이 더욱 발전할 것이라는 기대가 큽니다. 또한, 그는 국제적인 협력도 강화하여 한국의 농업을 세계에 알릴 예정입니다.",
-        "original": "강호동 농협중앙회장, 한국협동조합협의회장 취임",
-        "titleTranslation": "강호동農協中央會長，韓國協同組合協議會長就任",
+        "beginner": "稲葉浩志（いなばこうし）は、日本の有名なミュージシャンです。彼は音楽を作るのが得意です。たくさんの人が彼の音楽が好きです。",
+        "intermediate": "稲葉浩志は、日本で非常に人気のあるアーティストです。彼はバンドのリーダーでもあり、数多くのヒット曲を持っています。最近、彼は新しいアルバムを発表しました。多くのファンが期待しています。",
+        "advanced": "稲葉浩志は、1990年代から活動している日本の音楽シーンの重要な人物です。彼は、バンド「B'z」のボーカリストとして知られています。音楽だけでなく、作詞や作曲にも積極的に関わっています。最新のアルバムは、彼の音楽的成長を示す作品として注目されています。ファンからの支持も厚く、ライブパフォーマンスは常に高い評価を受けています。",
+        "original": "稲葉浩志 - rockinon.com",
+        "titleTranslation": "稲葉浩志 - rockinon.com",
         "translations": {
           "beginner": [
-            "強浩東會長就任農協中央會長。",
-            "他還擔任韓國協同合作社協議會長。",
-            "他將會做很多的事情。"
+            "稲葉浩志是日本有名的音樂家。",
+            "他擅長創作音樂。",
+            "很多人喜歡他的音樂。"
           ],
           "intermediate": [
-            "強浩東農協中央會長就任韓國協同合作社協議會長。",
-            "他將努力發展協同合作社。",
-            "強會長對農業和協同合作社有深刻的理解。",
-            "他未來將計畫很多計劃。",
-            "將會對韓國的農業發展作出貢獻。"
+            "稲葉浩志是日本非常受歡迎的藝術家。",
+            "他也是樂隊的領導者，擁有很多熱門歌曲。",
+            "最近，他發表了新專輯。",
+            "許多粉絲都在期待。"
           ],
           "advanced": [
-            "強浩東農協中央會長就任韓國協同合作社協議會長。",
-            "他深刻認識到農業和協同合作社的重要性，",
-            "並計劃根據此推動各種政策。",
-            "強會長將全力以赴代表農民和協同合作社的聲音。",
-            "在他的領導下，韓國的農業和協同合作社將更為發展。",
-            "此外，他還計劃加強國際合作，",
-            "以使韓國的農業在全球得到認可。"
+            "稲葉浩志是自1990年代以來，日本音樂界的重要人物。",
+            "他以樂隊「B'z」的主唱而聞名。",
+            "他不僅在音樂上，還積極參與作詞和作曲。",
+            "最新的專輯被視為他音樂成長的作品，備受關注。",
+            "他擁有厚實的粉絲支持，現場表演總是受到高度評價。"
           ]
         }
       },
       "vocabulary": [
         {
-          "word": "취임",
-          "reading": "chwim",
-          "meaning": "就任",
-          "example": "그는 회장으로 취임했다.",
-          "exampleTranslation": "他就任了會長。",
-          "level": "4"
+          "word": "稲葉浩志",
+          "reading": "Inaba Kōshi",
+          "meaning": "稲葉浩志（人名）",
+          "example": "稲葉浩志は有名なミュージシャンです。",
+          "exampleTranslation": "稲葉浩志是著名的音樂家。"
         },
         {
-          "word": "농협",
-          "reading": "nonghyup",
-          "meaning": "農協",
-          "example": "농협은 농민을 돕는다.",
-          "exampleTranslation": "農協幫助農民。",
-          "level": "3"
+          "word": "音楽",
+          "reading": "ongaku",
+          "meaning": "音樂",
+          "example": "彼は音楽が好きです。",
+          "exampleTranslation": "他喜歡音樂。",
+          "level": "N5"
         },
         {
-          "word": "협동조합",
-          "reading": "hyeobdongjoahp",
-          "meaning": "協同合作社",
-          "example": "협동조합은 중요한 역할을 한다.",
-          "exampleTranslation": "協同合作社扮演著重要角色。",
-          "level": "5"
+          "word": "アルバム",
+          "reading": "arubamu",
+          "meaning": "專輯",
+          "example": "新しいアルバムが発売されました。",
+          "exampleTranslation": "新的專輯已經發行。",
+          "level": "N3"
         },
         {
-          "word": "발전",
-          "reading": "baljeon",
-          "meaning": "發展",
-          "example": "농업 발전이 필요하다.",
-          "exampleTranslation": "需要農業發展。",
-          "level": "3"
+          "word": "ファン",
+          "reading": "fan",
+          "meaning": "粉絲",
+          "example": "ファンがたくさんいます。",
+          "exampleTranslation": "有很多粉絲。",
+          "level": "N1"
         },
         {
-          "word": "계획",
-          "reading": "gyehoeg",
-          "meaning": "計劃",
-          "example": "그는 많은 계획이 있다.",
-          "exampleTranslation": "他有很多計劃。",
-          "level": "3"
+          "word": "バンド",
+          "reading": "bando",
+          "meaning": "樂隊",
+          "example": "彼はバンドのリーダーです。",
+          "exampleTranslation": "他是樂隊的領導者。",
+          "level": "N2"
         },
         {
-          "word": "중요성",
-          "reading": "jungyoseong",
-          "meaning": "重要性",
-          "example": "협동조합의 중요성을 알고 있다.",
-          "exampleTranslation": "知道協同合作社的重要性。",
-          "level": "4"
+          "word": "ヒット",
+          "reading": "hitto",
+          "meaning": "熱門",
+          "example": "彼のヒット曲がたくさんあります。",
+          "exampleTranslation": "他的熱門歌曲有很多。"
         },
         {
-          "word": "정책",
-          "reading": "jeongchaek",
-          "meaning": "政策",
-          "example": "새로운 정책을 발표했다.",
-          "exampleTranslation": "發布了新的政策。",
-          "level": "4"
+          "word": "作詞",
+          "reading": "sakushi",
+          "meaning": "作詞",
+          "example": "彼は作詞もしています。",
+          "exampleTranslation": "他也在作詞。"
         },
         {
-          "word": "농민",
-          "reading": "nongmin",
-          "meaning": "農民",
-          "example": "농민의 목소리를 들어야 한다.",
-          "exampleTranslation": "必須聽取農民的聲音。",
-          "level": "3"
+          "word": "作曲",
+          "reading": "sakkyo",
+          "meaning": "作曲",
+          "example": "作曲が得意です。",
+          "exampleTranslation": "他擅長作曲。",
+          "level": "N3"
         },
         {
-          "word": "리더십",
-          "reading": "lideosip",
-          "meaning": "領導力",
-          "example": "그의 리더십이 필요하다.",
-          "exampleTranslation": "需要他的領導力。",
-          "level": "4"
+          "word": "評価",
+          "reading": "hyōka",
+          "meaning": "評價",
+          "example": "ライブパフォーマンスは高い評価を受けています。",
+          "exampleTranslation": "現場表演受到高度評價。",
+          "level": "N3"
         },
         {
-          "word": "협력",
-          "reading": "hyeobnyeok",
-          "meaning": "合作",
-          "example": "국제 협력이 중요하다.",
-          "exampleTranslation": "國際合作是重要的。",
-          "level": "4"
+          "word": "成長",
+          "reading": "seichō",
+          "meaning": "成長",
+          "example": "音楽的成長を示す作品です。",
+          "exampleTranslation": "這是顯示音樂成長的作品。",
+          "level": "N3"
         }
       ],
       "grammar": [
         {
-          "pattern": "으로/로 취임하다",
-          "explanation": "表示以某種身份或職位就任。",
-          "example": "강호동 씨는 회장으로 취임했다.",
-          "exampleTranslation": "強浩東以會長的身份就任。",
-          "level": "4"
+          "pattern": "は",
+          "explanation": "主題標記助詞，用於表示句子的主題。",
+          "example": "稲葉浩志はミュージシャンです。",
+          "exampleTranslation": "稲葉浩志是音樂家。",
+          "level": "N5"
         },
         {
-          "pattern": "을/를 위해",
-          "explanation": "表示為了某個目的。",
-          "example": "농업 발전을 위해 노력한다.",
-          "exampleTranslation": "為了農業發展而努力。",
-          "level": "3"
+          "pattern": "が",
+          "explanation": "主格助詞，用於表示主語。",
+          "example": "彼が音楽を作ります。",
+          "exampleTranslation": "他創作音樂。",
+          "level": "N5"
         },
         {
-          "pattern": "에 대해",
-          "explanation": "表示對某事物的看法或看法。",
-          "example": "협동조합에 대해 깊이 이해하고 있다.",
-          "exampleTranslation": "對協同合作社有深刻的理解。",
-          "level": "3"
+          "pattern": "も",
+          "explanation": "也，用於表示附加的意思。",
+          "example": "彼は作詞もします。",
+          "exampleTranslation": "他也作詞。",
+          "level": "N5"
         },
         {
-          "pattern": "기 위해",
-          "explanation": "表示為了達成某個目的。",
-          "example": "미래를 위해 많은 계획을 세운다.",
-          "exampleTranslation": "為了未來制定許多計劃。",
-          "level": "3"
+          "pattern": "の",
+          "explanation": "名詞連接助詞，用於表示所屬或性質。",
+          "example": "B'zのボーカリストです。",
+          "exampleTranslation": "他是B'z的主唱。",
+          "level": "N5"
         },
         {
-          "pattern": "에 따라",
-          "explanation": "表示根據某事物。",
-          "example": "그의 리더십에 따라 변화가 필요하다.",
-          "exampleTranslation": "根據他的領導力需要變化。",
-          "level": "4"
+          "pattern": "がある",
+          "explanation": "表示存在或擁有的意思。",
+          "example": "ヒット曲がたくさんあります。",
+          "exampleTranslation": "有很多熱門歌曲。",
+          "level": "N5"
         }
       ],
       "quiz": [
         {
           "type": "choice",
-          "question": "강호동 회장은 무엇으로 취임했습니까?",
+          "question": "稲葉浩志は何のミュージシャンですか？",
           "options": [
-            "협동조합 회장",
-            "농협 회장",
-            "부회장",
-            "사무총장"
-          ],
-          "correctAnswer": 1,
-          "optionsTranslation": [
-            "協同合作社會長",
-            "農協會長",
-            "副會長",
-            "秘書長"
-          ],
-          "explanation": "강호동 회장은 농협중앙회장으로 취임했습니다.",
-          "translation": "強浩東會長是以什麼身份就任的？"
-        },
-        {
-          "type": "choice",
-          "question": "그는 어떤 발전을 위해 노력할까요?",
-          "options": [
-            "농업 발전",
-            "산업 발전",
-            "교육 발전",
-            "문화 발전"
+            "ロック",
+            "ポップ",
+            "ジャズ",
+            "クラシック"
           ],
           "correctAnswer": 0,
           "optionsTranslation": [
-            "農業發展",
-            "產業發展",
-            "教育發展",
-            "文化發展"
+            "搖滾",
+            "流行",
+            "爵士",
+            "古典"
           ],
-          "explanation": "그는 농업 발전을 위해 노력할 것입니다.",
-          "translation": "他將為哪個發展努力？"
+          "explanation": "稲葉浩志はロックミュージシャンとして知られています。",
+          "translation": "稲葉浩志是什麼類型的音樂家？"
         },
         {
           "type": "choice",
-          "question": "강호동 회장은 무엇을 알겠습니까?",
+          "question": "彼は何のアルバムを最近発表しましたか？",
           "options": [
-            "농민의 목소리",
-            "정책",
-            "협력",
-            "리더십"
+            "新しい",
+            "古い",
+            "人気のある",
+            "特別な"
           ],
           "correctAnswer": 0,
           "optionsTranslation": [
-            "農民的聲音",
-            "政策",
-            "合作",
-            "領導力"
+            "新的",
+            "舊的",
+            "受歡迎的",
+            "特別的"
           ],
-          "explanation": "그는 농민의 목소리를 대변할 것입니다.",
-          "translation": "強浩東會長會了解什麼？"
+          "explanation": "彼は新しいアルバムを最近発表しました。",
+          "translation": "他最近發表了什麼樣的專輯？"
+        },
+        {
+          "type": "choice",
+          "question": "稲葉浩志のバンドは何ですか？",
+          "options": [
+            "B'z",
+            "X Japan",
+            "SMAP",
+            "Arashi"
+          ],
+          "correctAnswer": 0,
+          "optionsTranslation": [
+            "B'z",
+            "X Japan",
+            "SMAP",
+            "嵐"
+          ],
+          "explanation": "彼はB'zのボーカリストです。",
+          "translation": "稲葉浩志的樂隊是什麼？"
         },
         {
           "type": "reorder",
-          "question": "다음 문장을 재배열하세요.",
+          "question": "以下の文を重組してください。",
           "words": [
-            "농협중앙회장",
-            "강호동",
-            "취임했다"
+            "新しい",
+            "アルバム",
+            "最近",
+            "発表",
+            "を",
+            "しました"
           ],
-          "correctAnswer": "강호동 농협중앙회장 취임했다.",
-          "explanation": "문장의 올바른 순서입니다.",
+          "correctAnswer": "最近新しいアルバムを発表しました。",
+          "explanation": "正しい順序は、時制と動詞の位置に注意することです。",
           "translation": "請重組以下句子。"
         }
       ],
-      "added_date": "2026-12-16"
-    }
-  ],
-  "japanese": [
+      "added_date": "2026-12-30"
+    },
     {
       "title": "トータス松本、14年ぶりのソロツアーで魅せた音楽愛と60年の人生 還暦記念ライブを振り返る - ぴあエンタメ情報",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9WWExEaXhMTUViLXR1aHZ1YUN4SHAza0EwSlFJdjc0MENkUkpZVXVHTHZZSU1UbXhGN2tlQ0pCamxrUTM2VUF0ZVlCbVpoUU0zRDBBVzBLYVY5d1d2aHRNaG9ablVYblY2V1o4dTNzMA?oc=5",
